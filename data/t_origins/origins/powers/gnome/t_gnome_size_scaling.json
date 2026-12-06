@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Short",
+  "description": "Gnomes are just under 1 block tall.",
+  "attribute": "minecraft:generic.scale",
+  "amount": -0.5,
+  "operation": "add_value"
+}

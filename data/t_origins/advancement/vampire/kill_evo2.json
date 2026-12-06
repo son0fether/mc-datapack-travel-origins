@@ -1,0 +1,30 @@
+{
+  "parent": "t_origins:vampire/vampire_greater",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "potion_contents": {
+          "comment": "#dd4422",
+          "weblink": "https://minecraft.wiki/w/Data_component_format",
+          "custom_color": 14500898
+        }
+      }
+    },
+    "title": {
+      "text": "Fangs in the Night"
+    },
+    "description": {
+      "text": "Kill 1200 more victims"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "parent": "t_origins:vampire/vampire_ascended",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "potion_contents": {
+          "comment": "#880603",
+          "weblink": "https://minecraft.wiki/w/Data_component_format",
+          "custom_color": 8914435
+        }
+      }
+    },
+    "title": {
+      "text": "Death in Crimson"
+    },
+    "description": {
+      "text": "Kill 2000 more victims"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

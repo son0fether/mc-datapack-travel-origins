@@ -1,0 +1,32 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Strength of the Moon",
+  "description": "In all forms, werewolves deal more damage during three days around the Full Moon and much less on the night on the New Moon.",
+  "full": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:attack_damage",
+    "condition": {
+      "type": "neoorigins:or",
+      "conditions": [
+          { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 0 },
+          { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 1 },
+          { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 7 }
+      ]
+    },
+    "amount": 2.0,
+    "operation": "add_value"
+  },
+  "new": {
+    "type": "neoorigins:persistent_effect",
+    "effect": "minecraft:weakness",
+    "toggleable": false,
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 4 },
+        { "type": "neoorigins:not", "condition": { "type": "neoorigins:daytime" } }
+      ]
+    }
+
+  }
+}

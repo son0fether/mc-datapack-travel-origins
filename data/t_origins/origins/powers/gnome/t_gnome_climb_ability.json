@@ -1,0 +1,48 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Climing Ability",
+  "description": "Gnomes can climb walls and trees easily. (Can be toggled.)",
+  "always_show_icon": true,
+  "cooldown_ticks": 10,
+  "cooldown_icon": "minecraft:oak_log",
+  "entity_action": { "type": "neoorigins:toggle", "power": "t_origins:gnome/t_gnome_climb_toggle" },
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:gnome/t_gnome_climb_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:gnome/t_gnome_climb_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.05
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:gnome/t_gnome_climb_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.5
+        }
+      ]
+    }
+  }
+}

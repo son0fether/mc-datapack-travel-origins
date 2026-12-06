@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Tall Steps",
+  "description": "Ogres can step up full blocks.",
+  "condition": {
+    "type": "neoorigins:power_active",
+	  "inverted": true,
+    "power": "t_origins:ogre/t_ogre_squeeze_toggle"
+  },
+  "attribute": "minecraft:generic.step_height",
+  "amount": 1.0,
+  "operation": "add_multiplied_base"
+}

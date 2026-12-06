@@ -1,0 +1,66 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Apex Healing Power",
+  "description": "Apex Unicorns can heal a nearby target 3.5 hearts and cleanse it of poison and wither, with a much faster cooldown.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:end_crystal",
+  "cooldown_ticks": 600,
+  "entity_action": {
+    "type": "neoorigins:spawn_projectile",
+    "entity_type": "neoorigins:magic_orb",
+    "orb_color": "#FFFFFF",
+    "glow_color": "#FFFF55",
+    "glow_opacity": 183,
+    "shape": "ring",
+    "speed": 0.4,
+    "trail_particle": "minecraft:underwater",
+    "count": 0,
+    "on_hit_action": {
+      "type": "neoorigins:area_of_effect",
+      "radius": 3.0,
+      "include_source": false,
+      "ignore_friendly_fire": true,
+      "entity_action": {
+        "type": "neoorigins:if_else",
+        "condition": {
+          "type": "neoorigins:entity_type",
+          "entity_type": "#minecraft:undead"
+        },
+        "else_action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:execute_command",
+              "command": "execute at @s run particle minecraft:heart ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+            },
+            {
+              "type": "neoorigins:heal",
+              "amount": 7
+            },
+            {
+              "type": "neoorigins:clear_effect",
+              "effect": "minecraft:poison"
+            },
+            {
+              "type": "neoorigins:clear_effect",
+              "effect": "minecraft:wither"
+            }
+          ]
+        },
+        "if_action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:execute_command",
+              "command": "execute at @s run particle minecraft:damage_indicator ~ ~1 ~ 0.5 0.5 0.5 0.1 5"
+            },
+            {
+              "type": "neoorigins:damage",
+              "amount": 5
+            }
+          ]
+        }
+      }
+    }
+  }
+}

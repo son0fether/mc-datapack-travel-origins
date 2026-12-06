@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:dodge_chance",
+  "name": "Dodge Chance",
+  "description": "Chance to dodge non-projectile attacks: 15%.",
+  "chance": 0.15
+}

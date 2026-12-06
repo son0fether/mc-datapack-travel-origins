@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:model_color",
+  "hidden": true,
+  "name": "HIDDEN Wolf shape",
+  "description": "HIDDEN When active, has a grey-brown skin.",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+  },
+  "red": 0.85,
+  "green": 0.7,
+  "blue": 0.65
+}

@@ -1,0 +1,26 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Cursed to Flee the Sun",
+  "description": "Nosferatu Vampires burn in the sun without a helmet. Sunlight slowly damages helmets except netherite. You start with a gold helmet. (Umbrellas from mods also work.)",
+  "burn": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:exposed_to_sun" },
+        { "type": "neoorigins:not", "condition": { "type": "neoorigins:in_water" } }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:damage",
+      "amount": 0.5,
+      "source": { "name": "in_fire" }
+    },
+    "interval": 50
+  },
+  "give": {
+    "type": "neoorigins:starting_equipment",
+    "grant_id": "nosferatu_vampire_helmet",
+    "item": "minecraft:golden_helmet"
+  }
+}

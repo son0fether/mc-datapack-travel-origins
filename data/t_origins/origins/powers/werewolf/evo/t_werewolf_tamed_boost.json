@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:tamed_animal_boost",
+  "name": "Pack Leader",
+  "description": "In all forms, tamed animals owned by evolved werewolves have greater health and speed.",
+  "health_bonus": 10.0,
+  "speed_bonus": 0.1,
+  "radius": 8.0
+}

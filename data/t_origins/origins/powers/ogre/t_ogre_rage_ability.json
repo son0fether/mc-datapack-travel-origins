@@ -1,0 +1,29 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Rage Ability",
+  "description": "Ogres can rage, giving them Strength I and Resistance I for 10 seconds at the cost of some hunger.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:magma_cream",
+  "cooldown_ticks": 400,
+  "hunger_cost": 4,
+  "entity_action": {
+    "type": "neoorigins:apply_effect",
+    "effects": [
+      {
+        "effect": "minecraft:strength",
+        "amplifier": 0,
+        "duration": 200
+      },
+      {
+        "effect": "minecraft:speed",
+        "amplifier": 0,
+        "duration": 200
+      },
+      {
+        "effect": "minecraft:resistance",
+        "amplifier": 0,
+        "duration": 200
+      }
+    ]
+  }
+}

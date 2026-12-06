@@ -1,0 +1,4 @@
+{
+  "targeted_by": ["minecraft:iron_golem"],
+  "feared_by": ["minecraft:villager", "minecraft:wandering_trader"]
+}

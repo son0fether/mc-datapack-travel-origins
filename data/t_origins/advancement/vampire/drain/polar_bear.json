@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/wolf",
+  "display": {
+    "icon": {
+      "id": "minecraft:cod"
+    },
+    "title": {
+      "text": "Served Chilled"
+    },
+    "description": {
+      "text": "Drain blood from a Polar Bear"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

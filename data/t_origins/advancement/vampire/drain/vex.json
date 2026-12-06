@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "Target Practice"
+    },
+    "description": {
+      "text": "Drain blood from a Vex summoned by an Evoker"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:werewolf/kill_evo1",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "Greater Werewolf"
+    },
+    "description": {
+      "text": "Complete the First Hunt and earn 'A Seedy Place' by harvesting a crop, then howl at the full moon"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

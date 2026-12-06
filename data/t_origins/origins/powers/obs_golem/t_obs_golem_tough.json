@@ -1,0 +1,30 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Tough",
+  "description": "Obsidian Golems resist damage and knockback. They are immune to explosions and take less damage from falls.",
+  "damage": {
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "effect": "minecraft:resistance",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false,
+    "show_icon": true
+  },
+  "knockback":{
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:knockback_resistance",
+    "amount": 0.4,
+    "operation": "add_value"
+  },
+  "no_explosion":{
+    "type": "neoorigins:invulnerability",
+    "damage_types": ["minecraft:explosion"]
+  },
+  "less_fall": {
+    "type": "neoorigins:modify_damage",
+    "damage_type": "fall",
+    "direction": "in",
+    "multiplier": 0.6
+  }
+}

@@ -1,0 +1,5 @@
+{
+  "type": "neoorigins:simple",
+  "name": "Hypnosis Details",
+  "description": "Costs 10 blood. Only works on human-like targets. Slows and Weakens the target. Nearby entities will be alerted unless sleeping or hypnotized. Does not work on unicorns. Does not work on werewolves or vampires of equal or greater evolution."
+}

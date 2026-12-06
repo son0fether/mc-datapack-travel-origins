@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Wolf Toggle",
+  "description": "HIDDEN: When active, werewolf is in wolf form.",
+  "default": false
+}

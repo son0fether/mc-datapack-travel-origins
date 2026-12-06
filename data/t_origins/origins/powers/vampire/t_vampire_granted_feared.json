@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:entity_group",
+  "hidden": true,
+  "name": "HIDDEN GRANTED feared TODO hide",
+  "description": "HIDDEN GRANTED feared by villagers and attacked by iron golems",
+  "group": "t_origins:feared"
+}

@@ -1,0 +1,45 @@
+{
+  "name": "Werewolf, Greater",
+  "description": {
+    "text": "A Greater Werewolf can also turn into a wolf-human hybrid, and is forced into it during the full moon. While in Hybrid form, villagers are afraid and iron golems are hostile. To evolve to an Alpha werewolf and make peace with villagers, kill 1200 mobs and earn 'Hero of the Village' by beating a village raid, then howl at the full moon."
+  },
+  "unchoosable": true,
+  "icon": "minecraft:snowball",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:werewolf/evo/t_werewolf_scores_greater",
+
+    "t_origins:werewolf/t_werewolf_moon_strength",
+    "t_origins:werewolf/evo/t_werewolf_tamed_boost",
+
+    "t_origins:werewolf/t_werewolf_wolf_ability",
+    "t_origins:werewolf/t_werewolf_wolf_toggle",
+	  "t_origins:werewolf/t_werewolf_wolf_model",
+	  "t_origins:werewolf/t_werewolf_wolf_howl_ability",
+	  "t_origins:werewolf/evo/t_werewolf_wolf_howl_evo2",
+
+    "t_origins:werewolf/evo/t_werewolf_hybrid_ability",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_ability_forced",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_feared",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_skin",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_world_of_smells",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_strength",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_movement",
+
+ 	  "t_origins:werewolf/t_werewolf_wolf_world_of_smells",
+	  "t_origins:werewolf/t_werewolf_wolf_dig",
+	  "t_origins:werewolf/t_werewolf_wolf_movement",
+	  "t_origins:werewolf/t_werewolf_wolf_diet",
+
+    "t_origins:all_evo/t_all_1_evolved_hp"
+  ],
+  "upgrades": [
+    {
+      "advancement": "t_origins:werewolf/werewolf_alpha",
+      "origin": "t_origins:t_werewolf_alpha",
+      "announcement": "You have become an Alpha Werewolf! You are no longer forced Hybrid form and no longer scare villagers or iron golems in Hybrid form. Press 'o' for details."
+    }
+  ]
+}

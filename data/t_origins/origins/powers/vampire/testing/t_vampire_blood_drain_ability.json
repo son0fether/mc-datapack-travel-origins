@@ -1,0 +1,79 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Blood Drain Ability",
+  "description": "Nosferatu Vampires can drain blood from any creature except undead. Nearby non-sleeping entities will be alerted. A non-player target will not notice if they are asleep or if they are Weakened and Slowed, such as from Hypnosis. The cooldown is short if the target does not notice.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ominous_bottle",
+  "cooldown_ticks": 40,
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:raycast",
+        "distance": 3,
+        "block": false,
+        "entity": true,
+        "shape_type": "outline",
+        "bientity_action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:actor_action",
+              "action": {
+                "type": "neoorigins:play_sound",
+                "sound": "minecraft:block.note_block.bass",
+                "volume": 1.0,
+                "pitch": 1.1
+              }
+            },
+            {
+              "type": "neoorigins:target_action",
+              "action": {
+                "type": "neoorigins:add_to_set",
+                "set": "t_origins:vampire/current_victim"
+              }
+            },
+            {
+              "type": "neoorigins:delay",
+              "ticks": 40,
+              "action": {
+                "type": "neoorigins:and",
+                "actions": [
+                  {
+                    "type": "neoorigins:target_action",
+                    "action": {
+                      "type": "neoorigins:remove_from_set",
+                      "set": "t_origins:vampire/current_victim"
+                    }
+                  },
+                  {
+                    "type": "neoorigins:play_sound",
+                    "sound": "minecraft:block.note_block.bass",
+                    "volume": 1.0,
+                    "pitch": 0.8
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "neoorigins:change_resource",
+        "resource": "t_origins:vampire/t_vampire_blood_pool",
+        "operation": "add",
+        "change": 25
+      },
+      {
+        "type": "neoorigins:trigger_cooldown",
+        "power": "t_origins:vampire/t_vampire_notice_cooldown",
+        "cooldown": 300
+      },
+      {
+        "type": "neoorigins:trigger_cooldown",
+        "power": "t_origins:vampire/t_vampire_hypnosis_ability",
+        "cooldown": 300
+      }
+    ]  
+  }
+}

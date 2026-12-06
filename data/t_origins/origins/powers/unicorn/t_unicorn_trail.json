@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Trail of Light",
+  "description": "Unicorns make a trail as they move.",
+  "particles": {
+    "type": "neoorigins:action_over_time",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "particle minecraft:falling_dust{block_state:{Name:white_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 1 force"
+    },
+    "interval": 1.2,
+    "condition": {
+        "type": "neoorigins:moving"
+    }
+  }
+}

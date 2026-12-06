@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/villager",
+  "display": {
+    "icon": {
+      "id": "minecraft:crossbow"
+    },
+    "title": {
+      "text": "High Stakes"
+    },
+    "description": {
+      "text": "Drain blood from a Pillager"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

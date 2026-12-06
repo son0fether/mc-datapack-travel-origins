@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:modify_food_nutrition",
+  "name": "Food Turns to Ash",
+  "description": "Nosferatu Vampires can eat regular foods but gain almost no sustenance. [Compatibility: Neo Origins sends this value to AppleSkin.]",
+  "nutrition": 1
+}

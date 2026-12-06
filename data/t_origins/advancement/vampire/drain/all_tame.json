@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/mooshroom",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Sustainable Ranching"
+    },
+    "description": {
+      "text": "Drain horse or donkey or mule, camel, mooshroom, goat, rabbit, frog, and dolphin, then sleep. Reduces daily hunger."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

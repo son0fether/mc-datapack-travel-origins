@@ -1,0 +1,40 @@
+{
+  "type": "neoorigins:action_on_event",
+  "hidden": true,
+  "name": "HIDDEN Wolf Howl evo to Alpha Werewolf by granting upgrade advancement",
+  "description": "HIDDEN triggered by howl, but only at night of full moon with correct advancements",
+  "event": "power_activated",
+  "power": "t_origins:werewolf/t_werewolf_wolf_howl_ability",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 0 },
+      { "type": "neoorigins:not", "condition": { "type": "neoorigins:daytime" } },
+      {
+        "type": "neoorigins:or",
+        "conditions": [
+          {
+            "type": "neoorigins:origin",
+            "origin": "t_origins:t_werewolf_greater"
+          },
+          {
+            "type": "neoorigins:origin",
+            "origin": "t_origins:origins/t_werewolf_greater"
+          }
+        ]
+      },
+      {
+        "type": "neoorigins:advancement",
+        "advancement": "t_origins:werewolf/kill_evo2"
+      },
+      {
+        "type": "neoorigins:advancement",
+        "advancement": "minecraft:adventure/hero_of_the_village"
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:execute_command",
+    "command": "advancement grant @s only t_origins:werewolf/werewolf_alpha"
+  }
+}

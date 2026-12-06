@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN Climing toggle",
+  "description": "HIDDEN When active, gnome can wall climb"
+}

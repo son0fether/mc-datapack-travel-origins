@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/villager",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion"
+    },
+    "title": {
+      "text": "Surprisingly Easy"
+    },
+    "description": {
+      "text": "Drain blood from a Witch"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

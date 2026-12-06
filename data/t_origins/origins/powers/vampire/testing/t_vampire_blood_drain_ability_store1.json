@@ -1,0 +1,64 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "TEST Blood Drain Ability using delay",
+  "description": "TEST Nosferatu Vampires must look at an entity while using this power. Nearby entities will be alerted.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ominous_bottle",
+  "cooldown_ticks": 40,
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:raycast",
+        "distance": 3,
+        "block": false,
+        "entity": true,
+        "shape_type": "outline",
+        "bientity_action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:actor_action",
+              "action": {
+                "type": "neoorigins:play_sound",
+                "sound": "minecraft:block.note_block.bass",
+                "volume": 1.0,
+                "pitch": 1.1
+              }
+            },
+            {
+              "type": "neoorigins:add_to_set",
+              "set": "t_origins:vampire/current_victim",
+              "time_limit": 300
+            },
+            {
+              "type": "neoorigins:delay",
+              "ticks": 100,
+              "action": {
+                "type": "neoorigins:and",
+                "actions": [
+                  {
+                    "type": "neoorigins:remove_from_setxxxx",
+                    "set": "t_origins:vampire/current_victim"
+                  },
+                  {
+                    "type": "neoorigins:play_sound",
+                    "sound": "minecraft:block.note_block.bass",
+                    "volume": 1.0,
+                    "pitch": 0.8
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "neoorigins:change_resource",
+        "resource": "t_origins:vampire/t_vampire_blood_pool",
+        "operation": "add",
+        "change": 25
+      }
+    ]  
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:magma_cream"
+    },
+    "title": {
+      "text": "Armored Flames"
+    },
+    "description": {
+      "text": "Drain blood from a Magma Cube"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

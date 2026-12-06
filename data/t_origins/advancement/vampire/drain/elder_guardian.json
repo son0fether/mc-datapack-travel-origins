@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:wet_sponge"
+    },
+    "title": {
+      "text": "Aquatic Fortification"
+    },
+    "description": {
+      "text": "Drain blood from an Elder Guardian (the boss)"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

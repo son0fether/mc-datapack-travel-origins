@@ -1,0 +1,30 @@
+{
+  "parent": "t_origins:vampire/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:potion",
+      "components": {
+        "potion_contents": {
+          "comment": "#ff9933",
+          "weblink": "https://minecraft.wiki/w/Data_component_format",
+          "custom_color": 16750899
+        }
+      }
+    },
+    "title": {
+      "text": "Gnawing Horror"
+    },
+    "description": {
+      "text": "Kill 800 victims"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": false,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "hidden": true,
+  "name": "HIDDEN: Squeeze Slow",
+  "description": "HIDDEN: When active, much slower.",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:ogre/t_ogre_squeeze_toggle"
+  },
+  "attribute": "minecraft:movement_speed",
+  "amount": -0.5,
+  "operation": "add_multiplied_base"
+}

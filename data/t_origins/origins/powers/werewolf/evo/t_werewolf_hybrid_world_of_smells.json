@@ -1,0 +1,34 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "[Hybrid] World of Smells",
+  "description": "In Hybrid form, werewolves can smell close creatures, highlighting them, but they see a little poorly.",
+  "glow": {
+    "type": "neoorigins:entity_glow",
+    "bientity_condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "actor_condition",
+          "condition": {
+            "type": "neoorigins:power_active",
+            "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+          }
+        },
+        {
+          "type": "neoorigins:distance",
+          "comparison": "<=",
+          "compare_to": 12
+        }
+      ]
+    }
+  },
+  "overlay": {
+    "type": "neoorigins:overlay",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "texture": "minecraft:textures/misc/pumpkinblur.png",
+    "strength": 0.24
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Bat Toggle",
+  "description": "HIDDEN: When active, Nosferatu is in bat form.",
+  "default": false
+}

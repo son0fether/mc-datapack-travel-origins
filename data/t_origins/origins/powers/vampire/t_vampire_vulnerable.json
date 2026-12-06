@@ -1,0 +1,37 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "The Fire or the Stake",
+  "description": "Nosferatu Vampires take 50% extra damage from arrows and fire.",
+  "stake": {
+    "type": "neoorigins:modify_damage",
+    "direction": "in",
+    "multiplier": 1.5,
+    "damage_type": "arrow"
+  },
+  "in_fire": {
+    "type": "neoorigins:modify_damage",
+    "condition": {
+      "type": "neoorigins:not",
+      "condition": {
+        "type": "neoorigins:advancement",
+        "advancement": "t_origins:vampire/drain/all_mystic"
+      }
+    },
+    "direction": "in",
+    "multiplier": 1.5,
+    "damage_type": "in_fire"
+  },
+  "on_fire": {
+    "type": "neoorigins:modify_damage",
+    "condition": {
+      "type": "neoorigins:not",
+      "condition": {
+        "type": "neoorigins:advancement",
+        "advancement": "t_origins:vampire/drain/all_mystic"
+      }
+    },
+    "direction": "in",
+    "multiplier": 1.5,
+    "damage_type": "on_fire"
+  }
+}

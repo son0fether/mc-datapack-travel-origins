@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/elder_guardian",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Fire Walker"
+    },
+    "description": {
+      "text": "Drain iron golem, snow golem, elder guardian, blaze, shulker, magma cube, and vex, then sleep. Removes your extra vulnerability to fire."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

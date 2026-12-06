@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:werewolf/werewolf_greater",
+  "display": {
+    "icon": {
+      "id": "minecraft:iron_sword"
+    },
+    "title": {
+      "text": "Second Hunt"
+    },
+    "description": {
+      "text": "Kill 1200 more enemies"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

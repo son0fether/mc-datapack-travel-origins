@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:shulker_shell"
+    },
+    "title": {
+      "text": "Mint in Box"
+    },
+    "description": {
+      "text": "Drain blood from a Shulker"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

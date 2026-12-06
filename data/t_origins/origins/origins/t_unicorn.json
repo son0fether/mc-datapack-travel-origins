@@ -1,0 +1,66 @@
+{
+  "name": "Unicorn",
+  "description": "Unicorns are mythical creatures of light with bodies like horses.",
+  "icon": "minecraft:breeze_rod",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:unicorn/t_unicorn_model",
+    "t_origins:unicorn/t_unicorn_heal_ray_ability",
+    "t_origins:unicorn/t_unicorn_affinities",
+    "t_origins:unicorn/t_unicorn_movement",
+    "t_origins:unicorn/t_unicorn_bulwark",
+    "t_origins:unicorn/t_unicorn_base_health",
+    "t_origins:unicorn/t_unicorn_diet",
+    "t_origins:unicorn/t_unicorn_trail"
+  ],
+  "comments": [
+    "A fantasy origin that is always a non-human shape.",
+    "Negatives:",
+    "1. Horse model that is 2 blocks wide, blocking a lot of movement including most spawned structures - 2 pt",
+    "2. Cannot eat meat - 1 pt",
+    "3. Weakness while in the nether - 1 pt",
+    "Positives:",
+    "1. Can heal others and damage undead at will, deal more damage to undead with all attacks - 2 pt together",
+    "2. 12 hp - 1 pt",
+    "3. Fast (but wider so blocked by more), step up full blocks, more jump height - 1 pt together",
+    "4. Less fall damage, less knockback, immune to poison - 1 pt together",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, drop back to normal 10 hp."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:unicorn/evo/t_unicorn_2_ascended_heal_ray_ability",
+        "t_origins:unicorn/evo/t_unicorn_2_ascended_bulwark",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:unicorn/t_unicorn_bulwark",
+        "t_origins:unicorn/t_unicorn_heal_ray_ability",
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:unicorn/evo/t_unicorn_3_apex_heal_ray_ability",
+        "t_origins:all_evo/t_all_3_apex_hp"
+	  ],
+      "remove": [
+        "t_origins:unicorn/evo/t_unicorn_2_ascended_heal_ray_ability",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ]
+    }
+  ]
+}

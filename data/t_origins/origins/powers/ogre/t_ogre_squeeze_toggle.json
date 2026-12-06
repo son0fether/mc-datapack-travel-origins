@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Squeeze Toggle",
+  "description": "HIDDEN: When active, ogre is shorter and slower.",
+  "default": false
+}

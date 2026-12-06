@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:tamed_animal_boost",
+  "hidden": true,
+  "name": "HIDDEN Apex Pack Leader",
+  "description": "HIDDEN In all forms, tamed animals owned by Apex Werewolves have even greater health and speed.",
+  "health_bonus": 10.0,
+  "speed_bonus": 0.1,
+  "radius": 8.0
+}

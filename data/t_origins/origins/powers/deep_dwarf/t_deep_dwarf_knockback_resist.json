@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Keep Your Feet on the Ground",
+  "description": "Deep Dwarves resist being knocked back by attacks.",
+  "attribute": "minecraft:knockback_resistance",
+  "amount": 0.3,
+  "operation": "add_value"
+}

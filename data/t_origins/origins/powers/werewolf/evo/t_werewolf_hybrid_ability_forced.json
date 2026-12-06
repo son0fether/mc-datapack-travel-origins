@@ -1,0 +1,27 @@
+{
+  "type": "neoorigins:condition_passive",
+  "name": "Uncontrolled Transformation",
+  "description": "A Greater Werewolf transforms into hybrid form each night of the full moon. Evolve further to control your power.",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      { "type": "neoorigins:moon_phase", "comparison": "==", "compare_to": 0 },
+      { "type": "neoorigins:not", "condition": { "type": "neoorigins:daytime" } }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:toggle",
+        "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+        "value": true
+      },
+      {
+        "type": "neoorigins:toggle",
+        "power": "t_origins:werewolf/t_werewolf_wolf_toggle",
+        "value": false
+      }
+    ]
+  }
+}

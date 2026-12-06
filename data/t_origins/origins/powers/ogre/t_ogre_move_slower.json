@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Big and Slow",
+  "description": "Ogres are 10% slower than humans.",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "inverted": true,
+    "power": "tac_origins:tac_ogre_squeeze_toggle"
+  },
+  "attribute": "minecraft:movement_speed",
+  "amount": -0.1,
+  "operation": "add_multiplied_base"
+}

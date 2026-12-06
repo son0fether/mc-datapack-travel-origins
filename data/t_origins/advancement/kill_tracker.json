@@ -1,0 +1,10 @@
+{
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:player_killed_entity"
+    }
+  },
+  "rewards": {
+    "function": "t_origins:kill_tracker"
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Wolf-Man Hybrid Toggle",
+  "description": "HIDDEN: When active, werewolf is in wolf-man hybrid form.",
+  "default": false
+}

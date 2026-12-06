@@ -1,0 +1,89 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Hypnosis Ability",
+  "description": "Costs 10 blood. Nosferatu Vampires can stun a human-like entity within 6 blocks by looking at them. (tag #t_origins:vampire_humanlike, includes players, villagers, illagers, piglins, add more as appropriate)",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ender_eye",
+  "cooldown_ticks": 900,
+  "resource_cost": "t_origins:vampire/t_vampire_blood_pool",
+  "resource_cost_amount": 10,
+  "entity_action": {
+    "type": "neoorigins:raycast",
+    "distance": 6,
+    "block": false,
+    "entity": true,
+    "shape_type": "outline",
+    "bientity_action": {
+
+      "type": "neoorigins:if_else",
+      "condition": {
+        "type": "neoorigins:or",
+        "conditions": [
+          {
+            "type": "neoorigins:target_condition",
+            "condition": {
+              "type": "neoorigins:entity_type",
+              "entity_type": "#t_origins:vampire_can_hypnotize"
+            }
+          }
+        ]
+      },
+
+      "if_action": {
+        "type": "neoorigins:and",
+        "actions": [
+          {
+            "type": "neoorigins:target_action",
+            "action": {
+              "type": "neoorigins:apply_effect",
+              "effect": "minecraft:weakness",
+              "duration": 120,
+              "amplifier": 1
+            }
+          },
+          {
+            "type": "neoorigins:target_action",
+            "action": {
+              "type": "neoorigins:apply_effect",
+              "effect": "minecraft:slowness",
+              "duration": 120,
+              "amplifier": 4
+            }
+          },
+          {
+            "type": "neoorigins:actor_action",
+            "action": {
+              "type": "neoorigins:play_sound",
+              "sound": "minecraft:block.note_block.bass",
+              "volume": 1.0,
+              "pitch": 1.1
+            }
+          },
+          {
+            "type": "neoorigins:delay",
+            "ticks": 120,
+            "action": {
+              "type": "neoorigins:and",
+              "actions": [
+                {
+                  "type": "neoorigins:play_sound",
+                  "sound": "minecraft:block.note_block.bass",
+                  "volume": 1.0,
+                  "pitch": 0.8
+                }
+              ]
+            }
+          }
+        ]
+      },
+
+      "else_action": {
+        "type": "neoorigins:play_sound",
+        "sound": "minecraft:block.note_block.bass",
+        "volume": 1.0,
+        "pitch": 0.5
+      }
+
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "[Hybrid] Powerful",
+  "description": "In Hybrid forms, werewolves deal more damage and resist attacks.",
+  "attack": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "attribute": "minecraft:attack_damage",
+    "amount": 4.0,
+    "operation": "add_value"
+  },
+  "resist": {
+    "type": "neoorigins:persistent_effect",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "effect": "minecraft:resistance",
+    "toggleable": false
+  }
+}

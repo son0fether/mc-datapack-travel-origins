@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/root_livestock",
+  "display": {
+    "icon": {
+      "id": "minecraft:emerald"
+    },
+    "title": {
+      "text": "Did Anyone Notice?"
+    },
+    "description": {
+      "text": "Drain blood from a Villager"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

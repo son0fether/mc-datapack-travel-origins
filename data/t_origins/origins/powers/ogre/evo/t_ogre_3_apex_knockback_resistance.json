@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Apex Ready for Impact",
+  "description": "Increased knockback resistance.",
+  "attribute": "minecraft:knockback_resistance",
+  "amount": 0.3,
+  "operation": "add_value"
+}

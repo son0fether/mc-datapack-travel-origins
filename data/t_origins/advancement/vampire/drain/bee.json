@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/bat",
+  "display": {
+    "icon": {
+      "id": "minecraft:honeycomb"
+    },
+    "title": {
+      "text": "Sting the Stinger"
+    },
+    "description": {
+      "text": "Drain blood from a Bee"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

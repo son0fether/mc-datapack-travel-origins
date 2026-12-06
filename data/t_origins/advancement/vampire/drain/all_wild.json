@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/sniffer",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Wild Blood"
+    },
+    "description": {
+      "text": "Drain wolf, spider or cave spider, polar bear, enderman, creeper, ravager, and sniffer, then sleep. Increases blood drain for non-human mobs."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Obsidian Golem",
+  "description": "Obsidian Golems are tough, slow, heavy, and do not breathe. They are comfortable in lava and immune to explosions.",
+  "icon": "minecraft:obsidian",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:obs_golem/t_obs_golem_tough",
+    "t_origins:obs_golem/t_obs_golem_lava_proof",
+    "t_origins:obs_golem/t_obs_golem_no_drown",
+    "t_origins:obs_golem/t_obs_golem_sink",
+    "t_origins:obs_golem/t_obs_golem_slow"
+  ],
+  "comments": [
+    "A bit of a mix between dwarf concepts and automatons. Suprisingly simple, and allows living in lava.",
+    "Negatives:",
+    "1. Sink in water and lava, but don't have to breathe and can see well in lava - 1 pt",
+    "2. 10% slow - 1 pt",
+    "Positives:",
+    "1. Immune to fire and lava, can see in lava but sink in it - 1 pt together",
+    "2. Immune to explosions, don't have to breathe - 1 pt together",
+    "3. 20% damage resistance, take less knockback, take less fall damage - 1 pt together",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, drop to 9 hp."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:obs_golem/evo/t_obs_golem_2_ascended_sharp",
+        "t_origins:obs_golem/evo/t_obs_golem_2_ascended_less_fall",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:obs_golem/t_obs_golem_tough_less_fall",
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:obs_golem/evo/t_obs_golem_3_apex_no_fall_damage",
+        "t_origins:all_evo/t_all_3_apex_hp"
+	  ],
+      "remove": [
+        "t_origins:obs_golem/evo/t_obs_golem_2_ascended_less_fall",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ]
+    }
+  ]
+}

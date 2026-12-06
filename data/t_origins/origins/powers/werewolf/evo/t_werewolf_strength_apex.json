@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Apex Strength",
+  "description": "An Apex Werewolf deals more damage in all forms.",
+  "attribute": "minecraft:attack_damage",
+  "amount": 2.0,
+  "operation": "add_value"
+}

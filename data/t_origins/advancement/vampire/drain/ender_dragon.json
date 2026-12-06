@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/bee",
+  "display": {
+    "icon": {
+      "id": "minecraft:dragon_head"
+    },
+    "title": {
+      "text": "Of Course You Need To"
+    },
+    "description": {
+      "text": "Drain blood from the Ender Dragon"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

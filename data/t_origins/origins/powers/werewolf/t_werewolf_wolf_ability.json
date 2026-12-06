@@ -1,0 +1,52 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Wolf Transformation",
+  "description": "Can turn into a large wolf and back at will.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:dirt",
+  "cooldown_ticks": 10,
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+    "inverted": true
+  },
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:werewolf/t_werewolf_wolf_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.3
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:werewolf/t_werewolf_wolf_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 0.6
+        }
+      ]
+    }
+  }
+}

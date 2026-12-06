@@ -1,0 +1,39 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "[Wolf] Free Runner",
+  "description": "In Wolf form, werewolves sprint faster on land, step up full blocks, and don't take damage from powder snow.",
+  "sprint": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:power_active", "power": "t_origins:werewolf/t_werewolf_wolf_toggle" },
+        { "type": "neoorigins:sprinting" },
+        { "type": "neoorigins:fall_flying", "inverted": true },
+        { "type": "neoorigins:creative_flying", "inverted": true },
+        { "type": "neoorigins:in_water", "inverted": true }
+      ]
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  },
+  "step": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "attribute": "minecraft:generic.step_height",
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  },
+  "snow": {
+    "type": "neoorigins:prevent_action",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "action": "freeze"
+  }    
+}

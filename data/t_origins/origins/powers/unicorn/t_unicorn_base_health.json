@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Healthy as a Horse",
+  "description": "Unicorns have 12 hearts of health.",
+  "attribute": "minecraft:max_health",
+  "amount": 4.0,
+  "operation": "add_value"
+}

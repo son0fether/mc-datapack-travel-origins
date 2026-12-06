@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/wolf",
+  "display": {
+    "icon": {
+      "id": "minecraft:ender_pearl"
+    },
+    "title": {
+      "text": "Wear Your PPE"
+    },
+    "description": {
+      "text": "Drain blood from an Enderman"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

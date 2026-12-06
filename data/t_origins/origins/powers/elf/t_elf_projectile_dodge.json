@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:projectile_immunity",
+  "name": "Extra Dodge Chance for Projectiles",
+  "description": "Total dodge chance for projectiles: ~30%.",
+  "chance": 0.15,
+  "teleport": false
+}

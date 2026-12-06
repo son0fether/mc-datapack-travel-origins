@@ -1,0 +1,93 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "[Wolf] Look Up and Howl",
+  "description": "In Wolf form (and Hybrid), werewolves can Howl to stun enemies within 8 blocks. Must look up to howl.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:goat_horn",
+  "cooldown_ticks": 200,
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:or",
+        "conditions": [
+          {
+            "type": "neoorigins:power_active",
+            "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+          },
+          {
+            "type": "neoorigins:power_active",
+            "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+          }
+        ]
+      },  
+      {
+        "type": "neoorigins:command",
+        "command": "data get entity @s[x_rotation=-90..-70]"
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:area_of_effect",
+        "radius": 8.0,
+        "include_source": false,
+        "entity_action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:apply_effect",
+              "effect": "minecraft:weakness",
+              "duration": 80,
+              "amplifier": 1
+            },
+            {
+              "type": "neoorigins:apply_effect",
+              "effect": "minecraft:slowness",
+              "duration": 80,
+              "amplifier": 4
+            }
+          ]
+        }
+      },
+      {
+        "type": "neoorigins:play_sound",
+        "sound": "minecraft:block.note_block.bass",
+        "volume": 1.0,
+        "pitch": 1.7
+      },
+      {
+        "type": "neoorigins:delay",
+        "ticks": 3,
+        "action": {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 1.0,
+          "pitch": 1.6
+        }
+      },
+      {
+        "type": "neoorigins:delay",
+        "ticks": 6,
+        "action": {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 1.0,
+          "pitch": 1.5
+        }
+      },
+      {
+        "type": "neoorigins:delay",
+        "ticks": 9,
+        "action": {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 1.0,
+          "pitch": 1.4
+        }
+      }
+    ]
+  }
+}

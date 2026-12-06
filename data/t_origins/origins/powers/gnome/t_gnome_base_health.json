@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Small Body",
+  "description": "Gnomes have 7 hearts of health.",
+  "attribute": "minecraft:max_health",
+  "amount": -6.0,
+  "operation": "add_value"
+}

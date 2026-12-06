@@ -1,0 +1,10 @@
+{
+  "type": "neoorigins:action_on_event",
+  "name": "Eats Less",
+  "description": "Gnomes eat 30% less food than a human.",
+  "event": "mod_exhaustion",
+  "modifier": {
+    "operation": "multiplication",
+    "value": 0.7
+  }
+}

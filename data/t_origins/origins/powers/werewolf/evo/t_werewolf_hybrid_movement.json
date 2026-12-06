@@ -1,0 +1,48 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "[Hybrid] Strong Legs",
+  "description": "In Hybrid form, werewolves move slightly faster on land, jump higher, step up full blocks, and don't take damage from powder snow.",
+  "sprint": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:power_active", "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle" },
+        { "type": "neoorigins:fall_flying", "inverted": true },
+        { "type": "neoorigins:creative_flying", "inverted": true },
+        { "type": "neoorigins:in_water", "inverted": true }
+      ]
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.15,
+    "operation": "add_multiplied_base"
+  },
+  "jump": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "attribute": "minecraft:generic.jump_strength",
+    "amount": 0.4,
+    "operation": "add_multiplied_base"
+  },
+  "step": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "attribute": "minecraft:generic.step_height",
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  },
+  "snow": {
+    "type": "neoorigins:prevent_action",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "action": "freeze"
+  }    
+}

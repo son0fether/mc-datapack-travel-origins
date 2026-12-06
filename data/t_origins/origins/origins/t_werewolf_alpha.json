@@ -1,0 +1,44 @@
+{
+  "name": "Werewolf, Alpha",
+  "description": {
+    "text": "An Alpha Werewolf has learned to control their abilities. They are no longer forced into hybrid form during the full moon and no longer make villagers and iron golems afraid in that form. To evolve to an Apex Werewolf, kill 2000 mobs and earn 'The Whole Pack' by taming all wolf varieties, then howl at the full moon."
+  },
+  "unchoosable": true,
+  "icon": "minecraft:snowball",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:werewolf/evo/t_werewolf_scores_alpha",
+    "t_origins:werewolf/evo/t_werewolf_movement_alpha",
+
+    "t_origins:werewolf/t_werewolf_moon_strength",
+    "t_origins:werewolf/evo/t_werewolf_tamed_boost",
+
+    "t_origins:werewolf/t_werewolf_wolf_ability",
+    "t_origins:werewolf/t_werewolf_wolf_toggle",
+	  "t_origins:werewolf/t_werewolf_wolf_model",
+	  "t_origins:werewolf/t_werewolf_wolf_howl_ability",
+	  "t_origins:werewolf/evo/t_werewolf_wolf_howl_evo3",
+
+    "t_origins:werewolf/evo/t_werewolf_hybrid_ability_alpha",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_skin",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_world_of_smells",
+	  "t_origins:werewolf/evo/t_werewolf_hybrid_strength",
+    "t_origins:werewolf/evo/t_werewolf_hybrid_movement",
+
+ 	  "t_origins:werewolf/t_werewolf_wolf_world_of_smells",
+	  "t_origins:werewolf/t_werewolf_wolf_dig",
+	  "t_origins:werewolf/t_werewolf_wolf_movement",
+	  "t_origins:werewolf/t_werewolf_wolf_diet",
+
+    "t_origins:all_evo/t_all_2_ascended_hp"
+  ],
+  "upgrades": [
+    {
+      "advancement": "t_origins:werewolf/werewolf_apex",
+      "origin": "t_origins:t_werewolf_apex",
+      "announcement": "You have become an Apex Werewolf, the greatest werewolf ever! You can change to and from Hybrid form easily and lead your pack to victory. Press 'o' for details."
+    }
+  ]
+}

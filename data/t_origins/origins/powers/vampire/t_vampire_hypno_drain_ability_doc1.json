@@ -1,0 +1,5 @@
+{
+  "type": "neoorigins:simple",
+  "name": "Blood Drain Details",
+  "description": "Human-like targets provide more blood. Does not work on undead or allays. If the target is sleeping or Weakened and Slowed, such as from Hypnosis, the target will not notice. If the target notices, the cooldown is longer. Nearby entities will be alerted regardless unless they are sleeping or hypnotized."
+}

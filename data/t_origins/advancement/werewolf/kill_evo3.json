@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:werewolf/werewolf_alpha",
+  "display": {
+    "icon": {
+      "id": "minecraft:diamond_sword"
+    },
+    "title": {
+      "text": "Third Hunt"
+    },
+    "description": {
+      "text": "Kill 2000 more enemies"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

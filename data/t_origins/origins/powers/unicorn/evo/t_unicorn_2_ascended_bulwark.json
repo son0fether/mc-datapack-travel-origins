@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Greater Bulwark",
+  "description": "Ascended and Apex Unicorns are immune to both poison and wither and have higher resistance to knockback.",
+  "poison": {
+    "type": "neoorigins:effect_immunity",
+    "hidden": true,
+    "effects": ["minecraft:poison", "minecraft:wither"]
+  },
+  "knockback_resist": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:knockback_resistance",
+    "amount": 0.6,
+    "operation": "add_value"
+  }
+}

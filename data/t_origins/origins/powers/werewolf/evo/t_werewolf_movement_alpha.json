@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Alpha Speed",
+  "description": "An Alpha Werewolf is 15% faster on land in all forms.",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      { "type": "neoorigins:fall_flying", "inverted": true },
+      { "type": "neoorigins:creative_flying", "inverted": true },
+      { "type": "neoorigins:in_water", "inverted": true }
+    ]
+  },
+  "attribute": "minecraft:generic.movement_speed",
+  "amount": 0.15,
+  "operation": "add_multiplied_base"
+}

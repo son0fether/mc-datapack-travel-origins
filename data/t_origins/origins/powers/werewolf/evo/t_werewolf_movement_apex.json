@@ -1,0 +1,15 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Apex Speed",
+  "description": "An Apex Werewolf is 20% faster on land in all forms.",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      { "type": "neoorigins:on_ground" },
+      { "type": "neoorigins:in_water", "inverted": true }
+    ]
+  },
+  "attribute": "minecraft:generic.movement_speed",
+  "amount": 0.20,
+  "operation": "add_multiplied_base"
+}

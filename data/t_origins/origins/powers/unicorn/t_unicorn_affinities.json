@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Holy Affinity",
+  "description": "Unicorns deal more damage to undead but are weaker in the Nether.",
+  "smite": {
+    "type": "neoorigins:modify_damage",
+    "direction": "out",
+    "target_group": "undead",
+    "multiplier": 1.5
+  },
+  "nether_weak": {
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "show_icon": false,
+    "condition": {
+      "type": "neoorigins:dimension",
+      "dimension": "minecraft:the_nether"
+    },
+    "effect": "minecraft:weakness",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false
+  }
+}

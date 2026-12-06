@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:effect_immunity",
+  "name": "Immune to Darkness",
+  "description": "An elf\u0027s clear eyes are immune to the Darkness effect from Wardens.",
+  "effects": [
+    "minecraft:darkness"
+  ]
+}

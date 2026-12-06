@@ -1,0 +1,18 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Majestic Being",
+  "description": "A large horse model. 2 blocks wide and 2 blocks tall. Reach is increased by 1 block.",
+  "shape": {
+    "type": "neoorigins:entity_model",
+    "entity_type": "minecraft:horse",
+    "nbt": { "Variant": 7 },
+    "render_held_item": false,
+    "scale": 1.0
+  },
+  "size": {
+    "type": "neoorigins:size_scaling",
+    "scale": 1.1,
+    "modify_reach": false,
+    "reach_bonus": 1.0
+  }
+}

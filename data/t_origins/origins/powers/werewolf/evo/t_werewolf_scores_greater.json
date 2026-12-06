@@ -1,0 +1,34 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Greater Werewolf init scores",
+  "description": "HIDDEN: When granted, create and init scoreboard objectives, separate from wolf to init again.",
+  "hunt": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard objectives add t_origins_werewolf_hunt totalKillCount \"Werewolf Hunt\""
+    }
+  },
+  "div": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard objectives add t_origins_werewolf_hunt_div dummy"
+    }
+  },
+  "zero": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "condition": {
+      "type": "neoorigins:power",
+      "power": "t_origins:werewolf/evo/t_werewolf_scores_greater_hunt"
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard players set @s t_origins_werewolf_hunt 0"
+    }
+  }
+}

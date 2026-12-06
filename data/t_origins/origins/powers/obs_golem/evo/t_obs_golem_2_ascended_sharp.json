@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:thorns_on_hit",
+  "name": "Sharp Edges",
+  "description": "Ascended Obsidian Golems deal damage back to their attackers when hit.",
+  "damage": 2.0
+}

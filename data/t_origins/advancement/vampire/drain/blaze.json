@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/iron_golem",
+  "display": {
+    "icon": {
+      "id": "minecraft:blaze_rod"
+    },
+    "title": {
+      "text": "Face Your Fear"
+    },
+    "description": {
+      "text": "Drain blood from a Blaze"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

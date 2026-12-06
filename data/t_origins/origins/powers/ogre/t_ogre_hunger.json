@@ -1,0 +1,10 @@
+{
+  "type": "neoorigins:action_on_event",
+  "name": "Ogre-Sized Belly",
+  "description": "Ogres eat 50% more food than a human.",
+  "event": "mod_exhaustion",
+  "modifier": {
+    "operation": "multiplication",
+    "value": 1.5
+  }
+}

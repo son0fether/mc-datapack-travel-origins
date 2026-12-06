@@ -1,0 +1,14 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Trees Are For Burning",
+  "description": "Deep Dwarves can break stone into cobble by hand. They mine faster with and without a pickaxe.",
+  "speed": {
+    "type": "neoorigins:break_speed_modifier",
+    "block_tag": "#minecraft:mineable\/pickaxe",
+    "multiplier": 1.65
+  },
+  "wood_tier": {
+    "type": "neoorigins:bare_hand_tool",
+    "tool": "minecraft:wooden_pickaxe"
+  }
+}

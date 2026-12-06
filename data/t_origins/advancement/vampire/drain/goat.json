@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/horse_donkey_mule",
+  "display": {
+    "icon": {
+      "id": "minecraft:goat_horn"
+    },
+    "title": {
+      "text": "El Chupacabra"
+    },
+    "description": {
+      "text": "Drain blood from a Goat"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

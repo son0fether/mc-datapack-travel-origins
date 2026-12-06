@@ -1,0 +1,14 @@
+{
+  "type": "neoorigins:entity_model",
+  "hidden": true,
+  "name": "HIDDEN Wolf shape",
+  "description": "HIDDEN When active, has a wolf model.",
+  "comment": "Relies on a fix in NeoOrigins version v2.2.37+1.21.1",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+  },
+  "entity_type": "minecraft:wolf",
+  "scale": 1.5,
+  "nbt": { "variant": "chestnut" }
+}

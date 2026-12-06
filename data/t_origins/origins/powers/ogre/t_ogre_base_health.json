@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Thick Body",
+  "description": "Ogres have 15 hearts of health.",
+  "attribute": "minecraft:max_health",
+  "amount": 10.0,
+  "operation": "add_value"
+}

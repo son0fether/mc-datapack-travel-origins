@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:werewolf/kill_evo3",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "Apex Werewolf"
+    },
+    "description": {
+      "text": "Complete the Third Hunt and earn 'The Whole Pack' by taming all varieties of wolf, then howl at the full moon"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

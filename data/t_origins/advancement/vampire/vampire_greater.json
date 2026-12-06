@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/kill_evo1",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Greater Nosferatu Vampire"
+    },
+    "description": {
+      "text": "Gain a blood boost power by draining a witch, a creeper, and a rabbit, earning 'Gnawing Horror', and earning 'Zombie Doctor' by curing a zombie villager, then sleeping"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

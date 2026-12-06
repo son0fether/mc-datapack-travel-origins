@@ -1,0 +1,15 @@
+{
+  "origins": [
+    "t_origins:t_deep_dwarf",
+    "t_origins:t_elf",
+    "t_origins:t_gnome",
+    "t_origins:t_obs_golem",
+    "t_origins:t_ogre",
+    "t_origins:t_unicorn",
+    "t_origins:t_vampire",
+    "t_origins:t_werewolf",
+    "t_origins:t_werewolf_greater",
+    "t_origins:t_werewolf_alpha",
+    "t_origins:t_werewolf_apex"
+  ]
+}

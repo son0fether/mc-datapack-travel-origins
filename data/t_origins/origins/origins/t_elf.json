@@ -1,0 +1,65 @@
+{
+  "name": "Elf Archer",
+  "description": {
+    "text": "Elegant humanoids with good eyesight and a flair for archery.  They dodge some attacks, especially ranged attacks.  Slightly shorter than humans."
+  },
+  "icon": "minecraft:bow",
+  "impact": "low",
+  "order": 0,
+  "powers": [
+    "t_origins:elf/t_elf_no_projectile_divergence",
+    "t_origins:elf/t_elf_sneaky",
+    "t_origins:elf/t_elf_dodge_chance",
+    "t_origins:elf/t_elf_projectile_dodge",
+    "t_origins:elf/t_elf_darkness_immune",
+    "t_origins:elf/t_elf_base_health",
+    "t_origins:elf/t_elf_size_scaling"
+  ],
+  "comments": [
+    "A simple origin, a little more powerful than human but not excessively.",
+    "Negatives:",
+    "1. 9 hp - 1 pt",
+    "Positives:",
+    "1. Minor dodge chances, better for projectiles - 1 pt",
+    "2. Lower detection range, perfect accuracy, and immune to the rare darkness effect - 1 pt together",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "This origin has less obvious 'what could be changed to balance with human' choices than others.",
+    "The base hp could drop to 8.5 or 8 for even balance with human, but that feels rough in the early days.",
+    "It could have 8 hp and start with a bow and arrows, but then it would be fairly high power early on and less so later.",
+    "Also if the player died and lost their bow it would be really rough for them.",
+    "Instead I've left it fairly even at the start and slightly more powerful than human once they have good gear.",
+    "That power curves aligns with origins having evolutions and getting more powerful later, so it fits with others."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:elf/evo/t_elf_2_ascended_speed",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:elf/evo/t_elf_3_apex_dodge",
+	       "t_origins:all_evo/t_all_3_apex_hp"
+   ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:elf/t_elf_dodge_chance"
+      ]
+    }
+  ]
+}

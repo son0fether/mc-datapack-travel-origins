@@ -1,0 +1,32 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Dig Beneath the Ocean",
+  "description": "Deep Dwarves sink in water, but have greater lung capacity. (Creative mode flying skips the sinking.)",
+  "sink": {
+    "condition": {
+      "type": "neoorigins:creative_flying",
+      "inverted": true
+    },
+    "type": "neoorigins:prevent_action",
+    "action": "swim"
+  },
+  "breathe": {
+    "type": "neoorigins:breath_in_fluid",
+    "fluid": "water",
+    "air_loss_per_second": 10
+  },
+  "normal": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.water_movement_efficiency",
+    "condition": { "type": "neoorigins:submerged_in", "at": "feet" },
+    "amount": -1.0,
+    "operation": "add_value"
+  },
+  "step": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.step_height",
+    "condition": { "type": "neoorigins:submerged_in", "at": "feet" },
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  }
+}

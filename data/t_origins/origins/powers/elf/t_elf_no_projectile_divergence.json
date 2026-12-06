@@ -1,0 +1,5 @@
+{
+  "type": "neoorigins:no_projectile_divergence",
+  "name": "Deadeye Shots",
+  "description": "Elves shoot arrows and other projectiles accurately, with no random spread."
+}

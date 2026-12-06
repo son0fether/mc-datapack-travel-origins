@@ -1,0 +1,16 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Bulwark",
+  "description": "Unicorns are immune to poison and have high resistance to knockback.",
+  "poison": {
+    "type": "neoorigins:effect_immunity",
+    "hidden": true,
+    "effects": ["minecraft:poison"]
+  },
+  "knockback_resist": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:knockback_resistance",
+    "amount": 0.5,
+    "operation": "add_value"
+  }
+}

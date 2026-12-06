@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:cooldown",
+  "hidden": false,
+  "name": "HIDDEN extra cooldown for blood drain",
+  "description": "HIDDEN Nosferatu Vampires have an extra cooldown for blood drain when noticed.",
+  "cooldown": 100,
+  "hud_render": {
+    "label": "Noticed Cooldown",
+    "color": "#0000FF",
+    "always_render": true
+  }
+}

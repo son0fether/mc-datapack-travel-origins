@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Tall and a Little Wide",
+  "description": "Ogres are 3 blocks tall. They can fit through 1-block wide spaces, but cannot use ladders easily.",
+  "condition": {
+    "type": "neoorigins:power_active",
+  	"inverted": true,
+    "power": "t_origins:ogre/t_ogre_squeeze_toggle"
+  },
+  "attribute": "minecraft:generic.scale",
+  "amount": 0.6,
+  "operation": "add_value"
+}

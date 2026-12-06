@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/root_livestock",
+  "display": {
+    "icon": {
+      "id": "minecraft:apple"
+    },
+    "title": {
+      "text": "The Path of Peace"
+    },
+    "description": {
+      "text": "Earn 'A Balanced Diet' by eating all regular edible items, then sleep. Allows eating golden foods to gain blood"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

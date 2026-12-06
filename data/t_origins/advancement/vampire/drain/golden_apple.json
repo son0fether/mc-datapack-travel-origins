@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/path_of_peace",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_apple"
+    },
+    "title": {
+      "text": "Just Right"
+    },
+    "description": {
+      "text": "Gain 10 blood from eating a Golden Apple after earning 'The Path of Peace'"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

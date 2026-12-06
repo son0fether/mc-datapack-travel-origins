@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:break_speed_modifier",
+  "name": "Treecutter",
+  "description": "Gnomes break wooden blocks faster, with and without an axe.",
+  "block_tag": "#minecraft:mineable\/axe",
+  "multiplier": 1.5
+}

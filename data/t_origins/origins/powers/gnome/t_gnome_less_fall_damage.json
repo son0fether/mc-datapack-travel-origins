@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:modify_damage",
+  "name": "Less Fall Damage",
+  "description": "Gnomes weigh less and are accustomed to falling from trees, so they take less falling damage.",
+  "damage_type": "fall",
+  "direction": "in",
+  "multiplier": 0.5
+}

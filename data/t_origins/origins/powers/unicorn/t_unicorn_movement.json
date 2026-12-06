@@ -1,0 +1,52 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Four Legs",
+  "description": "Unicorns move slightly faster, sprint quickly, jump higher, and step up full blocks.  They take less fall damage.",
+  "move": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:fall_flying", "inverted": true },
+        { "type": "neoorigins:creative_flying", "inverted": true },
+        { "type": "neoorigins:in_water", "inverted": true }
+      ]
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.15,
+    "operation": "add_multiplied_base"
+  },
+  "sprint": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:sprinting" },
+        { "type": "neoorigins:fall_flying", "inverted": true },
+        { "type": "neoorigins:creative_flying", "inverted": true },
+        { "type": "neoorigins:in_water", "inverted": true }
+      ]
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.5,
+    "operation": "add_multiplied_base"
+  },
+  "jump": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.jump_strength",
+    "amount": 0.4,
+    "operation": "add_multiplied_base"
+  },
+  "step": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.step_height",
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  },
+  "fall": {
+    "type": "neoorigins:modify_damage",
+    "damage_type": "fall",
+    "direction": "in",
+    "multiplier": 0.5
+  }
+}

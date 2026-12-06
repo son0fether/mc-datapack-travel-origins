@@ -1,0 +1,128 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "The Hunger",
+  "description": "Nosferatu Vampires feel a supernatural hunger. It drains their blood pool by about 5 points each morning and evening.",
+  "hunger": {
+    "type": "neoorigins:persistent_effect",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:creative_mode"
+          }
+        },
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:advancement",
+            "advancement": "t_origins:vampire/drain/all_tame"
+          }
+        },
+        {
+          "type": "neoorigins:or",
+          "conditions": [
+            {
+              "type": "neoorigins:and",
+              "conditions": [
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": ">=",
+                  "comment": "3 seconds after the time you wake up from a bed",
+                  "compare_to": 60
+                },
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": "<=",
+                  "comment": "6 seconds later",
+                  "compare_to": 180
+                }
+              ]
+            },
+            {
+              "type": "neoorigins:and",
+              "conditions": [
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": ">=",
+                  "comment": "3 seconds after the time you wake up from a Comforts hammock",
+                  "compare_to": 12060
+                },
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": "<=",
+                  "comment": "6 seconds later",
+                  "compare_to": 12180
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "effect": "minecraft:hunger",
+    "amplifier": 32,
+    "toggleable": false
+  },
+  "hunger_reduced": {
+    "type": "neoorigins:persistent_effect",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:creative_mode"
+          }
+        },
+        {
+          "type": "neoorigins:advancement",
+          "advancement": "t_origins:vampire/drain/all_tame"
+        },
+        {
+          "type": "neoorigins:or",
+          "conditions": [
+            {
+              "type": "neoorigins:and",
+              "conditions": [
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": ">=",
+                  "comment": "3 seconds after the time you wake up from a bed",
+                  "compare_to": 60
+                },
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": "<=",
+                  "comment": "6 seconds later",
+                  "compare_to": 180
+                }
+              ]
+            },
+            {
+              "type": "neoorigins:and",
+              "conditions": [
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": ">=",
+                  "comment": "3 seconds after the time you wake up from a Comforts hammock",
+                  "compare_to": 12060
+                },
+                {
+                  "type": "neoorigins:time_of_day",
+                  "comparison": "<=",
+                  "comment": "6 seconds later",
+                  "compare_to": 12180
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    "effect": "minecraft:hunger",
+    "amplifier": 8,
+    "toggleable": false
+  }
+}

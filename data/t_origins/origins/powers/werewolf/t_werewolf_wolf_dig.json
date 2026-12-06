@@ -1,0 +1,32 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "[Wolf] Digging But not Mining",
+  "description": "In Wolf form, werewolves can dig easily but cannot mine or chop trees quickly.",
+  "shovel": {
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "type": "neoorigins:break_speed_modifier",
+    "block_tag": "#minecraft:mineable\/shovel",
+    "multiplier": 3.0
+  },
+  "pickaxe": {
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "type": "neoorigins:break_speed_modifier",
+    "block_tag": "#minecraft:mineable\/pickaxe",
+    "multiplier": 0.3
+  },
+  "axe": {
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+    },
+    "type": "neoorigins:break_speed_modifier",
+    "block_tag": "#minecraft:mineable\/axe",
+    "multiplier": 0.3
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "name": "Werewolf",
+  "description": {
+    "text": "A mythic beast tied to the moon. This lesser werewolf can only turn into a wolf. To evolve to a Greater Werewolf, kill 800 mobs and earn 'A Seedy Place' by harvesting a crop, then howl at the full moon."
+  },
+
+  "icon": "minecraft:snowball",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:werewolf/t_werewolf_advancement",
+    "t_origins:werewolf/t_werewolf_scores",
+
+    "t_origins:werewolf/t_werewolf_moon_strength",
+
+    "t_origins:werewolf/t_werewolf_wolf_ability",
+    "t_origins:werewolf/t_werewolf_wolf_toggle",
+	  "t_origins:werewolf/t_werewolf_wolf_model",
+	  "t_origins:werewolf/t_werewolf_wolf_howl_ability",
+	  "t_origins:werewolf/t_werewolf_wolf_howl_evo",
+
+	  "t_origins:werewolf/t_werewolf_wolf_world_of_smells",
+	  "t_origins:werewolf/t_werewolf_wolf_dig",
+	  "t_origins:werewolf/t_werewolf_wolf_movement",
+	  "t_origins:werewolf/t_werewolf_wolf_diet"
+  ],
+  "comments": [
+    "My personal homage to the classic Witchery mod for 1.7.10 by Emoniph.",
+    "An origin which transforms and has a stage with uncontrollable powers.",
+    "Also based on older werewolf legends in which they were protectors of crops, so evolution requires village-related advancements.",
+    "Negatives:",
+    "1. Weakened during the night of the full moon - 1 pt",
+    "2. Sprint speed as a wolf is high enough to make accidents likely - 1 pt",
+    "3. Wolf form darkens the screen with an overlay, can only eat meat as wolf - 1 pt together",
+    "Positives:",
+    "1. Bonus damage on three days around full moon - 1 pt",
+    "2. In wolf form: area stun attack, but must look up (away from enemies) - 1 pt",
+    "3. In wolf form: faster, full step height - 1 pt together",
+    "4. In wolf form: enemies are highlighted, shovel mining speed is faster - 1 pt together",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, drop to 9 hp.",
+    "",
+    "The evolutions add significantly more power, but also problems.",
+    "The evolutions are also harder than normal, so they're allowed to provide slightly more power as a result.",
+    "The first evolution provides a hybrid form (just a model tint), which has combat bonuses.",
+    "However, it also forces the player into that form during the night of the full moon, and that form scares villagers.",
+    "The second evolution gives control over that form, peace with villagers, and bonuses to tamed animals.",
+    "The third evolution gives further bonuses to tamed animals.",
+    "These are more profound changes at evolution than most origins, but do not seem notably more powerful.",
+    "They are a bit more powerful, but the evolutions do have special requirements that make them harder."
+  ],
+  "upgrades": [
+    {
+      "advancement": "t_origins:werewolf/werewolf_greater",
+      "origin": "t_origins:t_werewolf_greater",
+      "announcement": "You have become a Greater Werewolf! You will be forced into a fearsome Hybrid form every night of the full moon, including RIGHT NOW. Press 'o' for details."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Too Heavy to Swim",
+  "description": "Obsidian Golems sink in liquids. (Creative mode flying skips the sinking.)",
+  "sink_water": {
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:creative_flying",
+          "inverted": true
+        },
+        {
+          "type": "neoorigins:submerged_in",
+          "at": "feet"
+        }
+      ]
+    },
+    "type": "neoorigins:prevent_action",
+    "action": "swim"
+  },
+  "sink_lava_swim": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:submerged_in",
+          "at": "feet",
+          "fluid": "minecraft:lava"
+        },
+        {
+          "type": "neoorigins:on_ground",
+          "inverted": true
+        },
+        {
+          "type": "neoorigins:creative_flying",
+          "inverted": true
+        }
+      ]
+    },
+    "interval": 1,
+    "entity_action": {
+      "type": "neoorigins:add_velocity",
+      "y": -0.20,
+      "set": false
+    }
+  },
+  "sink_lava_jump": {
+    "type": "neoorigins:action_on_event",
+    "event": "jump",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:submerged_in",
+          "at": "feet",
+          "fluid": "minecraft:lava"
+        },
+        {
+          "type": "neoorigins:creative_flying",
+          "inverted": true
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:add_velocity",
+      "y": -1.25,
+      "set": false
+    }
+  },
+  "faster_lava": {
+    "type": "neoorigins:modify_lava_speed",
+    "operation": "multiply_base",
+    "value": 1.5
+  },
+  "medium_water": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.water_movement_efficiency",
+    "condition": { "type": "neoorigins:submerged_in", "at": "feet" },
+    "amount": -0.9,
+    "operation": "add_value"
+  },
+  "step": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:generic.step_height",
+    "condition": { "type": "neoorigins:submerged_in", "at": "feet" },
+    "amount": 1.0,
+    "operation": "add_multiplied_base"
+  }
+}

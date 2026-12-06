@@ -1,0 +1,10 @@
+{
+  "type": "neoorigins:entity_group",
+  "name": "[Hybrid] Feared By Villagers",
+  "description": "In Hybrid form, villagers fear the player and iron golems will attack. Travel 128+ blocks away and change forms for them to forget.",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+  },
+  "group": "t_origins:feared"
+}

@@ -1,0 +1,64 @@
+{
+  "name": "Deep Dwarf",
+  "description": "Deep Dwarves are short and live underground. Excellent miners but cannot handle the sun without a helmet. Put on your helmet! It's up to you if you dig too deep.",
+  "icon": "minecraft:netherite_pickaxe",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:deep_dwarf/t_deep_dwarf_pickaxe_mining",
+    "t_origins:deep_dwarf/t_deep_dwarf_sunburn",
+    "t_origins:deep_dwarf/t_deep_dwarf_sink",
+    "t_origins:deep_dwarf/t_deep_dwarf_size_scaling",
+    "t_origins:deep_dwarf/t_deep_dwarf_night_vision",
+    "t_origins:deep_dwarf/t_deep_dwarf_eat_mushrooms",
+    "t_origins:deep_dwarf/t_deep_dwarf_less_fall_damage",
+    "t_origins:deep_dwarf/t_deep_dwarf_knockback_resist",
+    "t_origins:deep_dwarf/t_deep_dwarf_base_health"
+  ],
+  "comments": [
+    "My take on a short dwarf, trying to be distinct from the others out there while borrowing some from them.",
+    "Negatives:",
+    "1. Sink in water, but with 1.5x longer air supply, expected to walk out or tunnel down to air - 2 pt",
+    "2. Burn in the sun, but helmets work - 1 pt",
+    "Positives:",
+    "1. 12 hp - 1 pt",
+    "2. Better mining, empty hand mines stone - 1 pt",
+    "3. Night vision underground (and not in water, but water is bad anyway) - 1 pt",
+    "4. Takes less knockback, takes less fall damage, can eat raw mushrooms - 1 pt",
+    "5. 1 block tall, both a positive and a negative - 0 pt",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, the 12 hp could be removed."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:deep_dwarf/evo/t_deep_dwarf_2_ascended_armor",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:deep_dwarf/evo/t_deep_dwarf_3_apex_no_fall_damage",
+        "t_origins:all_evo/t_all_3_apex_hp"
+	  ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:deep_dwarf/t_deep_dwarf_less_fall_damage"
+      ]
+    }
+  ]
+}

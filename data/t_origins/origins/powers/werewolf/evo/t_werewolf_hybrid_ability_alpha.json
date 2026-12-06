@@ -1,0 +1,52 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Wolf-Human Hybrid Transformation, Alpha",
+  "description": "Can turn into a wolf-human hybrid and back, but are stuck as that form for a little while (10 sec). Werewolves can also howl as hybrids.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:clock",
+  "cooldown_ticks": 200,
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:werewolf/t_werewolf_wolf_toggle",
+    "inverted": true
+  },
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.35
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 0.55
+        }
+      ]
+    }
+  }
+}

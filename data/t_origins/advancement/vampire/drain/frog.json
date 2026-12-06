@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/horse_donkey_mule",
+  "display": {
+    "icon": {
+      "id": "minecraft:ochre_froglight"
+    },
+    "title": {
+      "text": "Check Out This Frog"
+    },
+    "description": {
+      "text": "Drain blood from a Frog"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

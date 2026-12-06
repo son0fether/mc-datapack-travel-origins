@@ -1,0 +1,43 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "The Fiery Eye in the Mouth of the Cave",
+  "description": "Deep Dwarves are weakened in the sun and burn in the sun without a helmet. Sunlight slowly damages helmets except netherite. You start with a gold helmet. (Umbrellas from mods also work.)",
+  "weak": {
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "show_icon": false,
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:exposed_to_sky", "at": "eyes" },
+        { "type": "neoorigins:daytime" }
+      ]
+    },
+    "effect": "minecraft:weakness",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false
+
+  },
+  "burn": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:exposed_to_sun" },
+        { "type": "neoorigins:not", "condition": { "type": "neoorigins:in_water" } }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:damage",
+      "amount": 0.5,
+      "source": { "name": "in_fire" }
+    },
+    "interval": 50
+  },
+  "give": {
+    "type": "neoorigins:starting_equipment",
+    "grant_id": "deep_dwarf_helmet",
+    "item": "minecraft:golden_helmet"
+  }
+}

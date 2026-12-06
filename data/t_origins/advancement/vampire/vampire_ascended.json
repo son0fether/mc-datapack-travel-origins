@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/kill_evo2",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Ascended Nosferatu Vampire"
+    },
+    "description": {
+      "text": "Gain the power to cheat death by draining a vindicator, a polar bear, and a dolphin, earning 'Fangs in the Night', and earning 'War Pigs' by looting a nether bastion, then sleeping"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

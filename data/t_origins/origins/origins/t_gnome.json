@@ -1,0 +1,63 @@
+{
+  "name": "Gnome",
+  "description": "Gnomes are short and magical. They have powers over nature and can climb easily.",
+  "icon": "minecraft:oxeye_daisy",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:gnome/t_gnome_size_scaling",
+    "t_origins:gnome/t_gnome_axe_mining",
+    "t_origins:gnome/t_gnome_climb",
+    "t_origins:gnome/t_gnome_climb_ability",
+    "t_origins:gnome/t_gnome_climb_toggle",
+    "t_origins:gnome/t_gnome_less_fall_damage",
+    "t_origins:gnome/t_gnome_bonemeal_ability",
+    "t_origins:gnome/t_gnome_eat_mushrooms",
+    "t_origins:gnome/t_gnome_less_hunger",
+    "t_origins:gnome/t_gnome_base_health"
+  ],
+  "comments": [
+    "A gnome themed on forest magic.",
+    "Negatives:",
+    "1. 7 hp - 2 pt",
+    "Positives:",
+    "1. Can bonemeal ground at the cost of hunger, can eat raw mushrooms - 1 pt together",
+    "2. Climb toggle, takes less fall damage along with that climbing ability - 1 pt",
+    "4. Faster axe mining, eats less food - 1 pt",
+    "5. 1 block tall, both a positive and a negative - 0 pt",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, the 7 hp could be 5 hp instead."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:gnome/evo/t_gnome_2_ascended_speed",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:gnome/evo/t_gnome_3_apex_no_fall_damage",
+        "t_origins:all_evo/t_all_3_apex_hp"
+	  ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:gnome/t_gnome_less_fall_damage"
+      ]
+    }
+  ]
+}

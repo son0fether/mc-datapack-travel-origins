@@ -1,0 +1,23 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Undead",
+  "description": "Nosferatu Vampires are undead. They are vulnerable to Smite, are healed by Harm potions and harmed by Heal potions, and are immune to Poison and Regeneration. They should also respond as undead to other powers. They also do not breathe and cannot drown.",
+  "group": {
+    "type": "neoorigins:entity_group",
+    "group": "undead"
+  },
+  "breath":{
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "condition": { "type": "neoorigins:in_water" },
+    "effect": "minecraft:water_breathing",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false,
+    "show_icon": false
+  },
+  "hide_ui": {
+    "type": "neoorigins:hide_hud_bar",
+    "bar": "air"
+  }
+}

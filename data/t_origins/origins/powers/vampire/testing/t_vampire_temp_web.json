@@ -1,0 +1,52 @@
+{
+  "type": "neoorigins:action_on_hit",
+  "name": "TEMP web cooldown test",
+  "description": "TEMP remove after testing",
+  "bientity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:target_action",
+        "action": {
+          "type": "neoorigins:execute_command",
+          "command": "execute at @s run particle minecraft:heart ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+        }
+      },
+      {
+        "type": "neoorigins:target_action",
+        "action": {
+          "type": "neoorigins:set_block",
+          "block": "neoorigins:temporary_cobweb",
+          "keep": false
+        }
+      },
+      {
+        "type": "neoorigins:target_action",
+        "action": {
+          "type": "neoorigins:block_action_at",
+          "action": {
+            "type": "neoorigins:set_block",
+            "block": "neoorigins:temporary_cobweb",
+            "keep": false
+          }
+        }
+      },
+      {
+        "type": "neoorigins:actor_action",
+        "action": {
+          "type": "neoorigins:set_block",
+          "block": "neoorigins:temporary_cobweb",
+          "keep": false
+        }
+      },
+      {
+        "type": "neoorigins:actor_action",
+        "action": {
+          "type": "neoorigins:trigger_cooldown",
+          "power": "t_origins:vampire/testing/t_vampire_temp_web",
+          "cooldown": 300
+        }
+      }
+    ]
+  }
+}

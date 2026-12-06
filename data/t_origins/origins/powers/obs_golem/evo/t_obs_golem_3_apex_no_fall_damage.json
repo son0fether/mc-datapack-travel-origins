@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:invulnerability",
+  "name": "No Fall Damage",
+  "description": "Apex Obsidian Golems take no falling damage.",
+  "damage_type": "fall"
+}

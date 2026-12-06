@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:edible_item",
+  "name": "Mushroom Identification Skill",
+  "description": "Deep Dwarves (and Gnomes) can eat raw mushrooms because they can safely identify them. (Slightly glitchy)",
+  "tags": ["c:mushrooms"],
+  "nutrition": 3,
+  "saturation": 0.5,
+  "always_edible": false
+}

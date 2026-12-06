@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/horse_donkey_mule",
+  "display": {
+    "icon": {
+      "id": "minecraft:sand"
+    },
+    "title": {
+      "text": "Now to Find Some Shade"
+    },
+    "description": {
+      "text": "Drain blood from a Camel"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

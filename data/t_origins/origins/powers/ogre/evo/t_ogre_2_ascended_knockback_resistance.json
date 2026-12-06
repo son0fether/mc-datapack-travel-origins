@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Ascended Ready for Impact",
+  "description": "Some knockback resistance.",
+  "attribute": "minecraft:knockback_resistance",
+  "amount": 0.15,
+  "operation": "add_value"
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/horse_donkey_mule",
+  "display": {
+    "icon": {
+      "id": "minecraft:rabbit_foot"
+    },
+    "title": {
+      "text": "Stay Still!"
+    },
+    "description": {
+      "text": "Drain blood from a Rabbit"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

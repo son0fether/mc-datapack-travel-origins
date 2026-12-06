@@ -1,0 +1,14 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Lava Proof",
+  "description": "Obsidian Golems are immune to fire and lava and can see clearly inside lava.",
+  "damage": {
+    "type": "neoorigins:invulnerability",
+    "damage_tags": ["minecraft:is_fire"]
+  },
+  "knockback":{
+    "type": "neoorigins:lava_vision",
+    "start": 2.0,
+    "end": 24.0
+  }
+}

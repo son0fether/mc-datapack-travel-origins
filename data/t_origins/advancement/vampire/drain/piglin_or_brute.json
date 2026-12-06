@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/villager",
+  "display": {
+    "icon": {
+      "id": "minecraft:gold_ingot"
+    },
+    "title": {
+      "text": "Stealth is Optional"
+    },
+    "description": {
+      "text": "Drain blood from a Piglin or Piglin Brute"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

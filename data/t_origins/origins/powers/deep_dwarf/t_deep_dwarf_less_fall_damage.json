@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:modify_damage",
+  "name": "Everything Suddenly Went Upward",
+  "description": "Deep Dwarves are take less falling damage when underground.",
+  "condition": { "type": "neoorigins:exposed_to_sky", "inverted": true },
+  "damage_type": "fall",
+  "direction": "in",
+  "multiplier": 0.5
+}

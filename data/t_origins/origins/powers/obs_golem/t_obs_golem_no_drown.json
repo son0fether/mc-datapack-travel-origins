@@ -1,0 +1,19 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "No Need to Breathe",
+  "description": "Obsidian Golems do not breathe and cannot drown.",
+  "breath":{
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "condition": { "type": "neoorigins:in_water" },
+    "effect": "minecraft:water_breathing",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false,
+    "show_icon": false
+  },
+  "hide_ui": {
+    "type": "neoorigins:hide_hud_bar",
+    "bar": "air"
+  }
+}

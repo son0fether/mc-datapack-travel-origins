@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/evoker",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Connoisseur of Blood"
+    },
+    "description": {
+      "text": "Drain villager, wandering trader, pillager, vindicator, evoker, witch, and piglin or piglin brute, then sleep. Increases blood drain for human-like mobs."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

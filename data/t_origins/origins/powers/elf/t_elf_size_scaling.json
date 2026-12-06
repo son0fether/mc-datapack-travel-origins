@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:size_scaling",
+  "name": "Shorter Elves",
+  "description": "Elves are 10% shorter than humans.",
+  "scale": 0.9
+}

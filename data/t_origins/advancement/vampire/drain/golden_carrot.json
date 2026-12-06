@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/path_of_peace",
+  "display": {
+    "icon": {
+      "id": "minecraft:golden_carrot"
+    },
+    "title": {
+      "text": "A little small"
+    },
+    "description": {
+      "text": "Gain 2 blood from eating a Golden Carrot after earning 'The Path of Peace'"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

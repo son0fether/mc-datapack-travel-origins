@@ -1,0 +1,87 @@
+{
+  "name": "Vampire Nosferatu",
+  "description": {
+    "text": "A mythic blood-drinking vampire. They are undead and burn in the sun. Strong and fast, they are almost impossible to kill when their blood pool is full but vulnerable when it is low. This lesser vampire has blood drain, hypnosis, some basic buffs, a way to lure villagers, and night vision. To evolve to a Greater Nosferatu, TODO evolve method. [Note: This origin has a lot of features and greatly changes gameplay. Mod recommendation: Use hammocks from the Comforts mod to sleep during the day.] TODO upgrades half normal kills 1. Zombie Doctor, drain villager + witch + creeper (gain toggle strength) 2. War Pigs, drain wanddering trader + polar bear + dolphin (all buffs improve) 3. Star Trader, drain bat + ghast + ender dragon (gain bat form) :Unused: Beaconator (note regen won't work) TODO evo copies and updated blood pool references"
+  },
+  "icon": "minecraft:ominous_bottle",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:vampire/t_vampire_advancement",
+    "t_origins:vampire/t_vampire_scores",
+
+    "t_origins:vampire/t_vampire_sunburn",
+
+    "t_origins:vampire/t_vampire_blood_pool",
+    "t_origins:vampire/t_vampire_blood_pool_respawn",
+    "t_origins:vampire/t_vampire_hypno_drain_ability",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc1",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc2",
+    "t_origins:vampire/t_vampire_strong",
+    "t_origins:vampire/t_vampire_blood_food_health",
+    "t_origins:vampire/t_vampire_lead_villagers",
+    "t_origins:vampire/t_vampire_night_vision",
+
+    "t_origins:vampire/t_vampire_hunger",
+    "t_origins:vampire/t_vampire_blood_empty_feared",
+    "t_origins:vampire/t_vampire_food_to_ash",
+    "t_origins:vampire/t_vampire_undead",
+    "t_origins:vampire/t_vampire_vulnerable",
+    "t_origins:vampire/t_vampire_golden_food",
+
+    "t_origins:vampire/evo1/t_vampire_evo1_buff_ability",
+    "t_origins:vampire/evo1/t_vampire_evo1_buff_toggle",
+    "t_origins:vampire/evo1/t_vampire_evo1_buff_bonuses",
+
+    "t_origins:vampire/evo2/t_vampire_evo2_cheat_death",
+
+    "t_origins:vampire/evo3/t_vampire_evo3_bat_ability",
+    "t_origins:vampire/evo3/t_vampire_evo3_bat_toggle",
+    "t_origins:vampire/evo3/t_vampire_evo3_bat_model",
+    "t_origins:vampire/evo3/t_vampire_evo3_bat_movement"
+  ],
+  "comments": [
+    "Keeping this origin balanced is tricky.",
+    "Negatives:",
+    "1. Burn in the sun, but helmets work - 1 pt",
+    "2. Forced by hunger effect to eat regularly, and villagers (best food) fear if you get too low - 1 pt",
+    "3. Barely any bonus from regular food, although cheap foods don't change - 1 pt",
+    "4. Undead vulnerabilities, particularly regen not working - 1 pt",
+    "5. Vulnerable to fire and arrows - 1 pt",
+    "Positives:",
+    "1. Access to massive regeneration with preperation - 2 pt",
+    "2. Various minor combat buffs, but they depend on non-empty blood - 1 pt",
+    "3. Lengthy hypnosis in combat against illagers, piglin, and players, but you have to aim it - 1 pt",
+    "4. Night vision with no limit (and nosferatu need to be outdoors in villages a lot) - 1 pt",
+    "5. Advancement paths to remove two negatives and improve a positive in two cases - 1 pt",
+    "6. A way to lead villagers, but it requires a golden apple and they depend on villager blood anyway - 0 pt",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "The above all sort of balances out, but there's a lot going on.",
+    "The result is an extremely altered playstyle, where managing the blood pool is critical.",
+    "There's also a whole page of advancements to play with about draining different creatures.",
+    "The whole point of origins is to have new gameplay experiences, and I hope people will enjoy this.",
+    "The 'equal power to humans' option would be to remove the advancement tracks, but they're a big part of the fun.",
+    "",
+    "The evolutions for Nosferatu are also unusual.",
+    "The first evolution usually provides a single heart.",
+    "Vampire evolutions don't give hearts - they give a bigger blood pool in similarly marginal increments - 120, 150, 200.",
+    "The evolutions are also harder than normal, so they're allowed to provide slightly more power as a result.",
+    "The first evolution additionally gives a tradeoff ability to spend more blood for more combat power.",
+    "The second evolution gives a save from death costing 50 blood plus increased passive and toggled bonuses.",
+    "The third evolution gives creative flight (costing some blood) as the capstone ability.",
+    "Those aren't particularly out of line with base origins, but on the high side of power, hopefully not too high.",
+    "",
+    "There are also special advancements that grant additional bonuses, which is unlike any other origin.",
+    "However, vampires are complex creatutes, and it seems appropriate to allow them to work to remove some drawbacks.",
+    "root advancement for draining: livestock: cow or pig or sheep or chicken",
+    "Drain all hypnotizeable mobs: more blood (8 vs 5) from hypnotized mobs - villager, wandering trader, pillager, vindicator, evoker, witch, piglin or piglin brute",
+    "Drain some of the neutral/aggressive mobs: more blood (3 vs 2) from non-hypnotized mobs (but still not as good as hypnotized) - wolf, spider or cave spider, polar bear, enderman, creeper, ravager, sniffer",
+    "Drain many of the passive mobs that give food: reduce daily hunger (2x2 vs 5x2) - horse or donkey or mule, camel, mooshroom, goat, rabbit, frog, dolphin",
+    "Drain most of the magical/non-blood mobs: remove fire vulnerability - iron golem, snow golem, elder guardian, blaze, shulker, magma cube, vex",
+    "Drain for apex: bat, bee, ender dragon",
+    "Eat all foods (vanilla advancement): can eat golden foods for blood, reducing the 'food restriction'"
+  ],
+  "upgrades": [
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/wolf",
+  "display": {
+    "icon": {
+      "id": "minecraft:saddle"
+    },
+    "title": {
+      "text": "Mess With the Horns"
+    },
+    "description": {
+      "text": "Drain blood from a Ravager"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

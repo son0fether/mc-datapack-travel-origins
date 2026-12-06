@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:wall_climbing",
+  "hidden": true,
+  "name": "HIDDEN Climing power",
+  "description": "HIDDEN When condition is true, gnome can wall climb",
+  "condition": { "type": "neoorigins:power_active", "power": "t_origins:gnome/t_gnome_climb_toggle" }
+}

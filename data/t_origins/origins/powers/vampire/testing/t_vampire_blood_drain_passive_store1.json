@@ -1,0 +1,20 @@
+{
+  "type": "neoorigins:condition_passive",
+  "hidden": true,
+  "name": "HIDDEN: Vampire drain",
+  "description": "HIDDEN: When target is in view, reduce its hp, gain blood, and 0-damage others nearby.",
+  "entity_action": {
+    "type": "neoorigins:raycast",
+    "distance": 5.0,
+    "block": false,
+    "entity": true,
+    "shape_type": "outline",
+    "bientity_action": {
+      "type": "neoorigins:target_action",
+      "action": {
+        "type": "neoorigins:execute_command",
+        "command": "function t_origins:vampire/reduce_hp_by_1"
+      }
+    }
+  }
+}

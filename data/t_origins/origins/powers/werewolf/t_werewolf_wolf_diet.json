@@ -1,0 +1,28 @@
+{
+  "type": "neoorigins:action_on_event",
+  "name": "[Wolf] Obligate Carnivore",
+  "description": "In Wolf form (and Hybrid), werewolves must eat meat.",
+  "condition": {
+    "type": "neoorigins:or",
+    "conditions": [
+      {
+        "type": "neoorigins:power_active",
+        "power": "t_origins:werewolf/t_werewolf_wolf_toggle"
+      },
+      {
+        "type": "neoorigins:power_active",
+        "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle"
+      }
+    ]
+  },
+  "event": "food_eaten",
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:food_item_in_tag",
+      "tag": "#neoorigins:meat_foods",
+      "inverted": true
+    },
+    "if_action": { "type": "neoorigins:cancel_event" }
+  }
+}

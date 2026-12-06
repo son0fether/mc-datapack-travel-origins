@@ -1,0 +1,67 @@
+{
+  "name": "Ogre",
+  "description": "Ogres are tall, strong, and tough. They are a bit slow and have to eat a lot. Evolution gives more HP than usual bit little else.",
+  "icon": "minecraft:poisonous_potato",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:ogre/t_ogre_size_scaling",
+	  "t_origins:ogre/t_ogre_step_height",
+    "t_origins:ogre/t_ogre_base_health",
+    "t_origins:ogre/t_ogre_more_damage",
+    "t_origins:ogre/t_ogre_rage_ability",
+    "t_origins:ogre/t_ogre_squeeze_ability",
+    "t_origins:ogre/t_ogre_squeeze_toggle",
+    "t_origins:ogre/t_ogre_squeeze_size_scaling",
+    "t_origins:ogre/t_ogre_squeeze_move_slower",
+	  "t_origins:ogre/t_ogre_effect_immunity",
+    "t_origins:ogre/t_ogre_move_slower",
+    "t_origins:ogre/t_ogre_hunger"
+  ],
+  "comments": [
+    "A three-block tall origin, with more hp than most origins.",
+    "Negatives:",
+    "1. 3 blocks tall which makes mining take more work, can 'squeeze' to fit in 2-block spaces but very slow - 1.5 pt",
+    "2. Eats 50% more - 1.5 pt",
+    "3. 10% slow - 1 pt",
+    "Positives:",
+    "1. 15 hp - 2 pt",
+    "1. Step up full blocks, extra height gives slight reach bonus - 1 pt together",
+    "2. All attacks +1 heart of damage, immune to poison + hunger - 1 pt together",
+    "3. Ability for temporary combat bonuses that work well with other bonuses - 1 pt",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, drop to 12 hp."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:ogre/evo/t_ogre_1_evolved_extra_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:ogre/evo/t_ogre_2_ascended_extra_hp",
+        "t_origins:ogre/evo/t_ogre_2_ascended_knockback_resistance"
+      ],
+      "remove": [
+        "t_origins:ogre/evo/t_ogre_1_evolved_extra_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:ogre/evo/t_ogre_3_apex_extra_hp",
+        "t_origins:ogre/evo/t_ogre_3_apex_knockback_resistance"
+	  ],
+      "remove": [
+        "t_origins:ogre/evo/t_ogre_2_ascended_extra_hp",
+        "t_origins:ogre/evo/t_ogre_2_ascended_knockback_resistance"
+      ]
+    }
+  ]
+}

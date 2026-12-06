@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:effect_immunity",
+  "name": "Shrug it Off",
+  "description": "Ogres are immune to Poison and Hunger.",
+  "effects": [
+    "minecraft:poison",
+    "minecraft:hunger"
+  ]
+}

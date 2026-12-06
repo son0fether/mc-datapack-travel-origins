@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Home is Where the Food is",
+  "description": "Deep Dwarves have 12 hearts of health.",
+  "attribute": "minecraft:max_health",
+  "amount": 4.0,
+  "operation": "add_value"
+}

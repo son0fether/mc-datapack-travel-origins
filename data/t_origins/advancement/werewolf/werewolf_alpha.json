@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:werewolf/kill_evo2",
+  "display": {
+    "icon": {
+      "id": "minecraft:clock"
+    },
+    "title": {
+      "text": "Alpha Werewolf"
+    },
+    "description": {
+      "text": "Complete the Second Hunt and earn 'Hero of the Village' by defeating a village raid, then howl at the full moon"
+    },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Werewolf advancement and toggle resets",
+  "description": "HIDDEN: When granted, grant Werewolf root advancement and reset hybrid toggles to let wolf form work.",
+  "root": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:werewolf/root"
+    }
+  },
+  "revoke_evos": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "condition": {
+      "type": "neoorigins:power",
+      "power": "t_origins:werewolf/t_werewolf_advancement_root"
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "/advancement revoke @s from t_origins:werewolf/kill_evo1"
+    }
+  },
+  "reset_gain_hybrid": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "condition": {
+      "type": "neoorigins:power",
+      "power": "t_origins:werewolf/t_werewolf_advancement_root"
+    },
+    "entity_action": {
+      "type": "neoorigins:toggle",
+      "power": "t_origins:werewolf/evo/t_werewolf_hybrid_toggle",
+      "value": false
+    }
+  },
+  "reset_lose_wolf": {
+    "type": "neoorigins:action_on_event",
+    "event": "lost",
+    "condition": {
+      "type": "neoorigins:power",
+      "power": "t_origins:werewolf/t_werewolf_advancement_root"
+    },
+    "entity_action": {
+      "type": "neoorigins:toggle",
+      "power": "t_origins:werewolf/t_werewolf_wolf_toggle",
+      "value": false
+    }
+  }
+}

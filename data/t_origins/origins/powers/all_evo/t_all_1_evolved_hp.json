@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Evolved Vitality",
+  "description": "+2 max health (1 heart).",
+  "attribute": "minecraft:max_health",
+  "amount": 2.0,
+  "operation": "add_value"
+}

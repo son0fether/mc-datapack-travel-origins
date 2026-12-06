@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Hit Harder",
+  "description": "Ogres hit for 2 points more damage.",
+  "attribute": "minecraft:attack_damage",
+  "amount": 2.0,
+  "operation": "add_value"
+}

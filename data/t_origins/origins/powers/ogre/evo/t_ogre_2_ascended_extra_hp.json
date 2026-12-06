@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Ascended Vitality",
+  "description": "+6 max health (3 hearts).",
+  "attribute": "minecraft:max_health",
+  "amount": 6.0,
+  "operation": "add_value"
+}

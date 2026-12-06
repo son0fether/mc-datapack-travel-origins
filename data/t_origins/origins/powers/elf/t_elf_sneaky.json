@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:sneaky",
+  "name": "Sneaky Steps",
+  "description": "Hostile beings have to be closer to elves to detect them.",
+  "detection_multiplier": 0.7
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Skin Made of Iron",
+  "description": "+4 points of natural armor (2 icons).",
+  "attribute": "minecraft:armor",
+  "amount": 4.0,
+  "operation": "add_value"
+}

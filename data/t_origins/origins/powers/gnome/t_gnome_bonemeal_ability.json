@@ -1,0 +1,23 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Natural Growth Ability",
+  "description": "Gnomes can cause natural growth, as if using bonemeal, at the cost of some hunger.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:bone_meal",
+  "cooldown_ticks": 40,
+  "hunger_cost": 4,
+  "condition": {
+    "type": "neoorigins:raycast",
+    "distance": 5.0,
+    "shape_type": "outline",
+    "block_condition": { "type": "neoorigins:bonemealable" }
+  },
+  "entity_action": {
+    "type": "neoorigins:raycast",
+    "distance": 5.0,
+    "shape_type": "outline",
+    "block_action": {
+      "type": "neoorigins:grow"
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/drain/villager",
+  "display": {
+    "icon": {
+      "id": "minecraft:totem_of_undying"
+    },
+    "title": {
+      "text": "An Esoteric Vintage"
+    },
+    "description": {
+      "text": "Drain blood from an Evoker"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "kill_mob": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:dodge_chance",
+  "name": "Apex Dodging",
+  "description": "Improved dodging to ~45% (projectiles) and 30% (other).",
+  "chance": 0.3
+}

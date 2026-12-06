@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "hidden": true,
+  "name": "HIDDEN: TaC Ogre Squeeze Size",
+  "description": "HIDDEN: Squeeze down to slightly taller than human when squeezing.",
+  "condition": {
+    "type": "neoorigins:power_active",
+    "power": "t_origins:ogre/t_ogre_squeeze_toggle"
+  },
+  "attribute": "minecraft:generic.scale",
+  "amount": 0.1,
+  "operation": "add_value"
+}

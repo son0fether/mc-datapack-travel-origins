@@ -1,0 +1,23 @@
+{
+  "parent": "t_origins:vampire/kill_evo3",
+  "display": {
+    "icon": {
+      "id": "minecraft:ominous_bottle"
+    },
+    "title": {
+      "text": "Apex Noseferatu Vampire"
+    },
+    "description": {
+      "text": "Gain a creative flight bat form by draining a bat, a bee, and the ender dragon, earning 'Death in Crimson', and earning 'Star Trader' by trading at the build height, then sleeping"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "command": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}
