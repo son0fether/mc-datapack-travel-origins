@@ -54,7 +54,7 @@ I recommend this for any modpack creator.
 
 
 # Special Thanks
-A big thank you to CyberDay1 for updating the NeoOrigins mod quite a lot as I worked on this pack.
+A big thank you to [CyberDay1](https://github.com/CyberDay1) for updating the [NeoOrigins](https://modrinth.com/mod/neo-origins) mod quite a lot as I worked on this pack.
 I found bugs and also submitted feature requests while working on it, and they were all handled rapidly, usually in a day.
 
 Ongoing list of issues fixed, listed by origin they benefited, in the order I created the origin:
