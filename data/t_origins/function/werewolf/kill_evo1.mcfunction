@@ -1,10 +1,10 @@
 # This function is executed from an advancement with minecraft:player_killed_entity trigger for this mob
 # That advancement needs to have announce_to_chat: false to avoid messages at each kill
 
-#say "DEBUG in kill_evo1"
+#say "DEBUG in werewolf kill_evo1"
 
 # Safety check: exit early if player does not have the appropriate origin, should already be checked
-# Skipped because origin can also be t_origins:origins/werewolf/t_werewolf, checked by caller
+# Skipped because origin can also be t_origins:origins/t_werewolf, checked by caller
 #say "DEBUG safety check of origin"
 #execute unless data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:t_werewolf" } run return fail
 
@@ -42,4 +42,4 @@ execute unless score @s t_origins_werewolf_hunt matches 800.. run return fail
 tellraw @s [{"text":"You've earned the First Hunt advancement for killing 800 enemies! Earn 'A Seedy Place' and howl at the full moon to become a Greater Werewolf!"}]
 advancement grant @s only t_origins:werewolf/kill_evo1
 
-#say "DEBUG end kill_evo1"
+#say "DEBUG end werewolf kill_evo1"

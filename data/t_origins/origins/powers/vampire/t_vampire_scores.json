@@ -8,7 +8,7 @@
     "event": "gained",
     "entity_action": {
       "type": "neoorigins:execute_command",
-      "command": "scoreboard objectives add t_origins_vampire_victim totalKillCount \"Vampire Victims\""
+      "command": "scoreboard objectives add t_origins_vampire_victim dummy \"Vampire Victims\""
     }
   },
   "div": {

@@ -8,7 +8,7 @@
     "event": "gained",
     "entity_action": {
       "type": "neoorigins:execute_command",
-      "command": "scoreboard objectives add t_origins_werewolf_hunt totalKillCount \"Werewolf Hunt\""
+      "command": "scoreboard objectives add t_origins_werewolf_hunt dummy \"Werewolf Hunt\""
     }
   },
   "div": {

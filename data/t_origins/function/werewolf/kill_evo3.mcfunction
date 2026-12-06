@@ -5,7 +5,7 @@
 
 # Safety check: exit early if player does not have the appropriate origin, should already be checked
 #say "DEBUG safety check of origin"
-# Skipped because origin can also be t_origins:origins/werewolf/t_werewolf_alpha, checked by caller
+# Skipped because origin can also be t_origins:origins/t_werewolf_alpha, checked by caller
 #execute unless data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:t_werewolf_alpha" } run return fail
 
 # Exit early if player already has advancement that would be granted
