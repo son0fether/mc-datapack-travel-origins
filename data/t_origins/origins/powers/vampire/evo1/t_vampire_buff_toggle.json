@@ -1,0 +1,10 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Blood Boost Toggle",
+  "description": "HIDDEN: When active, nosferatu vampire's blood boost is active.",
+  "default": false,
+  "resource_cost": "t_origins:vampire/evo1/t_vampire_blood_pool",
+  "resource_cost_amount": 1,
+  "upkeep_interval": 100
+}

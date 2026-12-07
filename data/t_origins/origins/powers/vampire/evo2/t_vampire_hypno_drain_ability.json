@@ -1,0 +1,898 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Hypnosis and Blood Drain Ability",
+  "description": "Up close (1.5 blocks), this drains blood. Farther away, this attempts to hypnotize the target.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ominous_bottle",
+  "cooldown_ticks": 20,
+  "entity_action": {
+    "type": "neoorigins:raycast",
+    "distance": 6,
+    "block": false,
+    "entity": true,
+    "shape_type": "outline",
+    "bientity_action": {
+
+      "type": "neoorigins:if_else",
+      "condition": {
+        "type": "neoorigins:distance",
+        "comparison": "<=",
+        "compare_to": 1.5
+      },
+
+      "if_action": {
+        "comment": "Blood Drain branch",
+        "type": "neoorigins:if_else",
+        "condition": {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:target_condition",
+                "condition": {
+                  "type": "neoorigins:entity_type",
+                  "entity_type": "#minecraft:undead"
+                }
+              },
+              {
+                "type": "neoorigins:target_condition",
+                "condition": {
+                  "type": "neoorigins:entity_type",
+                  "entity_type": "minecraft:allay"
+                }
+              }
+            ]
+          }
+        },
+        "if_action": {
+          "comment": "Blood Drain branch - valid target (not undead)",
+          "type": "neoorigins:and",
+          "actions": [
+
+            {
+              "comment": "Blood Drain branch - valid target (not undead) - blood drain",
+              "type": "neoorigins:if_else",
+              "condition": {
+                "comment": "either asleep or hypnotized",
+                "type": "neoorigins:or",
+                "conditions": [
+                  {
+                    "comment": "test for asleep",
+                    "type": "neoorigins:target_condition",
+                    "condition": {
+                      "type": "neoorigins:command",
+                      "comment1": "Tests for the 'SleepingY' nbt, only present on sleeping villagers",
+                      "comment2": "'return 1' and functions that return a value don't work here for some reason",
+                      "comment3": "So this uses 'seed' as the simplest no-op success command",
+                      "comment4": "Output is suppressed, so no one sees the seed",
+                      "comment5": "Teleporting the entity to its current position also works",
+                      "command": "execute if data entity @s SleepingY run seed",
+                      "command_store_hack2": "execute if data entity @s SleepingY run tp ~ ~ ~",
+                      "command_store_fails": "execute if data entity @s SleepingY run return 1",
+                      "comparison": "==",
+                      "compare_to": 1
+                    }
+                  },
+                  {
+                    "type": "neoorigins:and",
+                    "conditions": [
+                      {
+                        "type": "neoorigins:target_condition",
+                        "condition": {
+                          "type": "neoorigins:status_effect",
+                          "effect": "minecraft:weakness",
+                          "min_amplifier": 1
+                        }
+                      },
+                      {
+                        "type": "neoorigins:target_condition",
+                        "condition": {
+                          "type": "neoorigins:status_effect",
+                          "effect": "minecraft:slowness",
+                          "min_amplifier": 4
+                        }
+                      }
+                    ]
+                  }
+                ]
+              },
+
+              "if_action": {
+                "comment": "Blood Drain - valid target - is hynotized branch",
+                "type": "neoorigins:and",
+                "actions": [
+
+                  {
+                    "type": "neoorigins:target_action",
+                    "action": {
+                      "type": "neoorigins:execute_command",
+                      "command": "execute at @s run particle minecraft:soul_fire_flame ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:target_action",
+                    "action": {
+                      "type": "neoorigins:execute_command",
+                      "command": "function t_origins:vampire/reduce_hp_by_1"
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:if_else",
+                    "condition": {
+                      "type": "neoorigins:target_condition",
+                      "condition": {
+                        "type": "neoorigins:entity_type",
+                        "entity_type": "#t_origins:vampire_can_hypnotize"
+                      }
+                    },
+                    "if_action": {
+                      "type": "neoorigins:if_else",
+                      "condition": {
+                        "type": "neoorigins:actor_condition",
+                        "condition": {
+                          "type": "neoorigins:advancement",
+                          "advancement": "t_origins:vampire/drain/all_hypnotize"
+                        }
+                      },
+                      "if_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 8
+                      },
+                      "else_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 5
+                      }
+                    },
+                    "else_action": {
+                      "type": "neoorigins:if_else",
+                      "condition": {
+                        "type": "neoorigins:actor_condition",
+                        "condition": {
+                          "type": "neoorigins:advancement",
+                          "advancement": "t_origins:vampire/drain/all_wild"
+                        }
+                      },
+                      "if_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 3
+                      },
+                      "else_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 2
+                      }
+                    }
+                  }
+
+                ]
+              },
+              
+              "else_action": {
+                "comment": "Blood Drain - valid target - is not hynotized branch",
+                "type": "neoorigins:and",
+                "actions": [
+
+                  {
+                    "type": "neoorigins:target_action",
+                    "action": {
+                      "type": "neoorigins:execute_command",
+                      "command": "execute at @s run particle minecraft:angry_villager ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:actor_action",
+                    "comment": "notify surrounding non-sleeping, non-hypnotized entities using damage 0",
+                    "action": {
+                      "type": "neoorigins:area_of_effect",
+                      "radius": 6.0,
+                      "shape": "sphere",
+                      "include_source": false,
+                      "ignore_friendly_fire": true,
+                      "entity_condition": {
+                        "type": "neoorigins:and",
+                        "conditions": [
+                          {
+                            "comment": "test for awake",
+                            "type": "neoorigins:not",
+                            "condition": {
+                              "type": "neoorigins:target_condition",
+                              "condition": {
+                                "type": "neoorigins:command",
+                                "comment": "see notes above for why this uses 'seed'",
+                                "command": "execute if data entity @s SleepingY run seed"
+                              }
+                            }
+                          },
+                          {
+                            "type": "neoorigins:not",
+                            "condition": {
+                              "type": "neoorigins:target_condition",
+                              "condition": {
+                                "type": "neoorigins:status_effect",
+                                "effect": "minecraft:weakness",
+                                "min_amplifier": 1
+                              }
+                            }
+                          },
+                          {
+                            "type": "neoorigins:not",
+                            "condition": {
+                              "type": "neoorigins:target_condition",
+                              "condition": {
+                                "type": "neoorigins:status_effect",
+                                "effect": "minecraft:slowness",
+                                "min_amplifier": 4
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      "entity_action": {
+                        "type": "neoorigins:and",
+                        "actions": [
+                          {
+                              "type": "neoorigins:execute_command",
+                              "command": "execute at @s run particle minecraft:angry_villager ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+                          },
+                          {
+                              "type": "neoorigins:damage",
+                              "damage_type": "player_attack",
+                              "amount": 0
+                          }
+                        ]
+                      }
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:target_action",
+                    "action": {
+                      "type": "neoorigins:damage",
+                      "damage_type": "minecraft:player_attack",
+                      "amount": 2
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:if_else",
+                    "condition": {
+                      "type": "neoorigins:target_condition",
+                      "condition": {
+                        "type": "neoorigins:entity_type",
+                        "entity_type": "#t_origins:vampire_can_hypnotize"
+                      }
+                    },
+                    "if_action": {
+                      "type": "neoorigins:if_else",
+                      "condition": {
+                        "type": "neoorigins:actor_condition",
+                        "condition": {
+                          "type": "neoorigins:advancement",
+                          "advancement": "t_origins:vampire/drain/all_hypnotize"
+                        }
+                      },
+                      "if_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 16
+                      },
+                      "else_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 10
+                      }
+                    },
+                    "else_action": {
+                      "type": "neoorigins:if_else",
+                      "condition": {
+                        "type": "neoorigins:actor_condition",
+                        "condition": {
+                          "type": "neoorigins:advancement",
+                          "advancement": "t_origins:vampire/drain/all_wild"
+                        }
+                      },
+                      "if_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 6
+                      },
+                      "else_action": {
+                        "type": "neoorigins:change_resource",
+                        "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                        "operation": "add",
+                        "change": 4
+                      }
+                    }
+                  },
+
+                  {
+                    "type": "neoorigins:actor_action",
+                    "action": {
+                      "type": "neoorigins:trigger_cooldown",
+                      "power": "t_origins:vampire/evo2/t_vampire_hypno_drain_ability",
+                      "cooldown": 200
+                    }
+                  }
+
+                ]
+              }
+            },
+            
+            {
+              "comment": "Blood Drain branch - valid target (not undead) - drain advancements",
+              "type": "neoorigins:if_else_list",
+              "actions": [
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": {
+                      "type": "neoorigins:or",
+                      "conditions": [
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:cow" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:chicken" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:pig" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:sheep" }
+                      ]
+                    }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/root_livestock"
+                  }
+                },
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:villager" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/villager"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:wandering_trader" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/wandering_trader"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:pillager" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/pillager"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:vindicator" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/vindicator"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:evoker" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/evoker"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:witch" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/witch"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": {
+                      "type": "neoorigins:or",
+                      "conditions": [
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:piglin" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:piglin_brute" }
+                      ]
+                    }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/piglin_or_brute"
+                  }
+                },
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:wolf" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/wolf"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": {
+                      "type": "neoorigins:or",
+                      "conditions": [
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:spider" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:cave_spider" }
+                      ]
+                    }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/spider_or_cave"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:polar_bear" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/polar_bear"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:enderman" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/enderman"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:creeper" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/creeper"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:ravager" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/ravager"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:sniffer" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/sniffer"
+                  }
+                },
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": {
+                      "type": "neoorigins:or",
+                      "conditions": [
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:horse" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:donkey" },
+                        { "type": "neoorigins:entity_type", "entity_type": "minecraft:mule" }
+                      ]
+                    }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/horse_donkey_mule"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:camel" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/camel"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:mooshroom" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/mooshroom"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:goat" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/goat"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:rabbit" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/rabbit"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:frog" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/frog"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:dolphin" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/dolphin"
+                  }
+                },
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:iron_golem" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/iron_golem"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:snow_golem" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/snow_golem"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:elder_guardian" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/elder_guardian"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:blaze" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/blaze"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:shulker" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/shulker"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:magma_cube" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/magma_cube"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:vex" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/vex"
+                  }
+                },
+
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:bat" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/bat"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:bee" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/bee"
+                  }
+                },
+                {
+                  "condition": {
+                    "type": "neoorigins:target_condition",
+                    "condition": { "type": "neoorigins:entity_type", "entity_type": "minecraft:ender_dragon" }
+                  },
+                  "action": {
+                    "type": "neoorigins:execute_command",
+                    "command": "advancement grant @s only t_origins:vampire/drain/ender_dragon"
+                  }
+                }
+
+              ]
+            }
+
+          ]
+        }
+      },
+
+      "else_action": {
+        "comment": "Hypnosis branch",
+        "type": "neoorigins:if_else",
+        "condition": {
+          "type": "neoorigins:and",
+          "conditions": [
+            {
+              "type": "neoorigins:actor_condition",
+              "condition": {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+                "comparison": ">=",
+                "compare_to": 10
+              }
+            },
+            {
+              "type": "neoorigins:target_condition",
+              "condition": {
+                "type": "neoorigins:entity_type",
+                "entity_type": "#t_origins:vampire_can_hypnotize"
+              }
+            },
+            {
+              "type": "neoorigins:not",
+              "condition": {
+                "type": "neoorigins:target_condition",
+                "condition": {
+                  "type": "neoorigins:status_effect",
+                  "effect": "minecraft:weakness",
+                  "min_amplifier": 1
+                }
+              }
+            },
+            {
+              "type": "neoorigins:not",
+              "condition": {
+                "type": "neoorigins:target_condition",
+                "condition": {
+                  "type": "neoorigins:status_effect",
+                  "effect": "minecraft:slowness",
+                  "min_amplifier": 4
+                }
+              }
+            },
+            {
+              "comment": "not the mystic origins that would be immune to this vampire's power - all unicorns, >= vampires/werewolves",
+              "type": "neoorigins:not",
+              "condition": {
+                "type": "neoorigins:or",
+                "conditions": [
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:t_unicorn" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:origins/t_unicorn" }
+                  },
+
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:t_werewolf_alpha" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:origins/t_werewolf_alpha" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:t_werewolf_apex" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:origins/t_werewolf_apex" }
+                  },
+
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:t_vampire_ascended" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:origins/t_vampire_ascended" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:t_vampire_apex" }
+                  },
+                  { "type": "neoorigins:target_condition", "condition":
+                    { "type": "neoorigins:origin", "origin": "t_origins:origins/t_vampire_apex" }
+                  }
+                ]
+              }
+            }
+          ]
+        },
+
+        "if_action": {
+        "comment": "Hypnosis branch - not already hypnotized, does have enough blood",
+          "type": "neoorigins:and",
+          "actions": [
+
+            {
+              "type": "neoorigins:target_action",
+              "action": {
+                "type": "neoorigins:execute_command",
+                "command": "execute at @s run particle minecraft:heart ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+              }
+            },
+
+            {
+              "type": "neoorigins:target_action",
+              "action": {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:weakness",
+                "duration": 240,
+                "amplifier": 1
+              }
+            },
+
+            {
+              "type": "neoorigins:target_action",
+              "action": {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:slowness",
+                "duration": 240,
+                "amplifier": 4
+              }
+            },
+
+            {
+              "type": "neoorigins:actor_action",
+              "comment": "notify surrounding non-sleeping, non-hypnotized entities using damage 0",
+              "action": {
+                "type": "neoorigins:area_of_effect",
+                "radius": 7.0,
+                "shape": "sphere",
+                "include_source": false,
+                "ignore_friendly_fire": true,
+                "entity_condition": {
+                  "type": "neoorigins:and",
+                  "conditions": [
+                    {
+                      "comment": "test for awake",
+                      "type": "neoorigins:not",
+                      "condition": {
+                        "type": "neoorigins:target_condition",
+                        "condition": {
+                          "type": "neoorigins:command",
+                          "comment": "see notes above for why this uses 'seed'",
+                          "command": "execute if data entity @s SleepingY run seed"
+                        }
+                      }
+                    },
+                    {
+                      "type": "neoorigins:not",
+                      "condition": {
+                        "type": "neoorigins:target_condition",
+                        "condition": {
+                          "type": "neoorigins:status_effect",
+                          "effect": "minecraft:weakness",
+                          "min_amplifier": 1
+                        }
+                      }
+                    },
+                    {
+                      "type": "neoorigins:not",
+                      "condition": {
+                        "type": "neoorigins:target_condition",
+                        "condition": {
+                          "type": "neoorigins:status_effect",
+                          "effect": "minecraft:slowness",
+                          "min_amplifier": 4
+                        }
+                      }
+                    }
+                  ]
+                },
+                "entity_action": {
+                  "type": "neoorigins:and",
+                  "actions": [
+                    {
+                        "type": "neoorigins:execute_command",
+                        "command": "execute at @s run particle minecraft:angry_villager ~ ~1 ~ 0.5 0.5 0.5 0.1 10"
+                    },
+                    {
+                        "type": "neoorigins:damage",
+                        "damage_type": "player_attack",
+                        "amount": 0
+                    }
+                  ]
+                }
+              }
+            },
+
+            {
+              "type": "neoorigins:change_resource",
+              "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+              "operation": "add",
+              "change": -10
+            }
+
+          ]
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Nosferatu Vampire advancement and toggle resets",
+  "description": "HIDDEN: When granted, grant Nosferatu Vampire root advancement and revoke the later evo advancements, plus triggers evolution advancement to greater.",
+  "root": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/root"
+    }
+  },
+  "revoke_evos": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "/advancement revoke @s from t_origins:vampire/kill_evo1"
+    }
+  },
+  "grant_greater": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/kill_evo1" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/villager" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/witch" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/creeper" },
+        { "type": "neoorigins:advancement", "advancement": "minecraft:story/cure_zombie_villager" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/vampire_greater"
+    }
+  }
+}

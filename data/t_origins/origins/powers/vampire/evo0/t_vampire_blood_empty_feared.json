@@ -1,0 +1,46 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Revealed Horror",
+  "description": "If a Nosferatu Vampire has less than 10 blood, their skin turns ashen and scarred, revealing their undead nature. Villagers fear the player and iron golems will attack. Travel 128+ blocks away and regain blood for them to forget. Note also that Hypnosis costs 10 blood, so a Nosferatu in this condition may be reduced to feeding on animals or monsters.",
+  "feared": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo0/t_vampire_blood_pool",
+      "comparison": "<",
+      "compare_to": 10
+    },
+    "entity_action": {
+      "type": "neoorigins:grant_power",
+      "power": "t_origins:vampire/t_vampire_granted_feared"
+    },
+    "else_action": {
+      "type": "neoorigins:revoke_power",
+      "power": "t_origins:vampire/t_vampire_granted_feared"
+    }
+  },
+  "skin": {
+    "type": "neoorigins:model_color",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo0/t_vampire_blood_pool",
+      "comparison": "<",
+      "compare_to": 10
+    },
+    "red": 0.85,
+    "green": 0.8,
+    "blue": 0.75,
+    "alpha": 0.7
+  },
+  "overlay": {
+    "type": "neoorigins:overlay",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo0/t_vampire_blood_pool",
+      "comparison": "<",
+      "compare_to": 10
+    },
+    "texture": "minecraft:textures/misc/pumpkinblur.png",
+    "strength": 0.36
+  }
+}

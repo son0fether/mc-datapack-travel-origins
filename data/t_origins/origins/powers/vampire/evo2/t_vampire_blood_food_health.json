@@ -1,0 +1,84 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Fed By Blood",
+  "description": "Nosferatu Vampires do not regenerate health naturally from food. They instead recover health automatically from blood. This effectively gives them an enormous amount of health when their blood pool is full. They also recover nutrition using blood. One icon of food is left unsatisfied so that regular food can be consumed.",
+  "no_food_regen": {
+    "type": "neoorigins:no_natural_regen"
+  },
+  "hp": {
+    "type": "neoorigins:condition_passive",
+    "interval": 5,
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:actor_condition",
+          "condition": {
+            "type": "neoorigins:resource",
+            "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        },
+        {
+          "type": "neoorigins:relative_health",
+          "comparison": "<",
+          "compare_to": 1.0
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:change_resource",
+          "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+          "operation": "add",
+          "change": -1
+        },
+        {
+          "type": "neoorigins:heal",
+          "amount": 1
+        }
+      ]
+    }
+  },
+  "food": {
+    "type": "neoorigins:condition_passive",
+    "interval": 10,
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:actor_condition",
+          "condition": {
+            "type": "neoorigins:resource",
+            "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+            "comparison": ">=",
+            "compare_to": 1
+          }
+        },
+        {
+          "type": "neoorigins:food_level",
+          "comparison": "<",
+          "compare_to": 18
+        }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:change_resource",
+          "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+          "operation": "add",
+          "change": -1
+        },
+        {
+          "type": "neoorigins:modify_food",
+          "food": 1
+        }
+      ]
+    }
+  }
+}

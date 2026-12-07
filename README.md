@@ -121,4 +121,6 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
     * Bug: 'heal' doesn't appear to work after canceling death
   * https://github.com/CyberDay1/NeoOrigins/issues/173
     * Feature request: skip totem of undying if death would be canceled, or catch and cancel totem of undying events
+  * https://github.com/CyberDay1/NeoOrigins/issues/174
+    * Bug: action_on_event + respawn triggers linger after losing power
 

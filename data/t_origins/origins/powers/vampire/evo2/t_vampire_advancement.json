@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Ascended Nosferatu Vampire advancement",
+  "description": "HIDDEN: triggers evolution advancement to apex.",
+  "grant_ascended": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/kill_evo3" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/bee" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/bat" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/ender_dragon" },
+        { "type": "neoorigins:advancement", "advancement": "minecraft:adventure/trade_at_world_height" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/vampire_apex"
+    }
+  }
+}

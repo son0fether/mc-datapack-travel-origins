@@ -1,0 +1,110 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Cheat Death",
+  "description": "Ascended and Apex Nosferatu Vampires can cheat death, teleporting away when they would die, for 50 blood. 2-second cooldown. Recovers to half health, brief fire resistance. Totems of Undying act first.",
+  "cheat_death": {
+    "type": "neoorigins:action_on_event",
+    "event": "death",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 50
+    },
+    "cooldown_ticks": 40,
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:cancel_event"
+        },
+        {
+          "comment": "normally we'd 'heal' here, but that's bugged for a canceled death - we use instant_damage because this is undead - this gives back about four hearts, plus 1/2 from the 1-hp fix in canceling the death, which is about half normal health",
+          "type": "neoorigins:apply_effect",
+          "effect": "minecraft:instant_damage",
+          "duration": 1,
+          "amplifier": 1
+        },
+        {
+          "type": "neoorigins:change_resource",
+          "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+          "operation": "add",
+          "change": -50
+        },
+        {
+          "type": "neoorigins:execute_command",
+          "command": "particle minecraft:falling_dust{block_state:{Name:gray_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 20 force"
+        },
+        {
+          "type": "neoorigins:apply_effect",
+          "effect": "minecraft:fire_resistance",
+          "duration": 200,
+          "amplifier": 0
+        },
+        {
+          "type": "neoorigins:grant_power",
+          "power": "t_origins:vampire/t_vampire_granted_wards_fall"
+        },
+        {
+          "type": "neoorigins:delay",
+          "ticks": 40,
+          "action": {
+            "type": "neoorigins:revoke_power",
+            "power": "t_origins:vampire/t_vampire_granted_wards_fall"
+          }
+        },
+        {
+          "comment": "this often teleports into the air - it doesn't seek a spot on the ground",
+          "type": "neoorigins:random_teleport",
+          "horizontal_range": 12.0,
+          "vertical_range": 6.0,
+          "attempts": 32
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.didgeridoo",
+          "volume": 1.5,
+          "pitch": 0.9
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.didgeridoo",
+          "volume": 1.5,
+          "pitch": 1.1
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.xylophone",
+          "volume": 1.5,
+          "pitch": 1.9
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.xylophone",
+          "volume": 1.5,
+          "pitch": 1.9
+        },
+        {
+          "type": "neoorigins:execute_command",
+          "command": "particle minecraft:falling_dust{block_state:{Name:gray_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 20 force"
+        }
+      ]
+    }
+  },
+  "revoke_ward_respawn": {
+    "type": "neoorigins:action_on_event",
+    "event": "respawn",
+    "entity_action": {
+      "type": "neoorigins:revoke_power",
+      "power": "t_origins:vampire/t_vampire_granted_wards_fall"
+    }
+  },
+  "revoke_ward_lost": {
+    "type": "neoorigins:action_on_event",
+    "event": "lost",
+    "entity_action": {
+      "type": "neoorigins:revoke_power",
+      "power": "t_origins:vampire/t_vampire_granted_wards_fall"
+    }
+  }
+}

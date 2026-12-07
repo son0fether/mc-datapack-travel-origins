@@ -1,0 +1,102 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Dark Seduction",
+  "description": "Nosferatu Vampires with at least 10 blood can lure Villagers by holding a golden apple. This costs some blood over time.",
+  "lead": {
+    "type": "neoorigins:attract_mobs",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:resource",
+          "resource": "t_origins:vampire/evo1/t_vampire_blood_pool",
+          "comparison": ">=",
+          "compare_to": 10
+        },
+        {
+          "type": "neoorigins:or",
+          "conditions": [
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": { "id": "minecraft:golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": { "id": "minecraft:golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": { "id": "minecraft:enchanted_golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": { "id": "minecraft:enchanted_golden_apple" }
+            }
+          ]
+        }
+      ]
+    },
+    "entity_types": [ "minecraft:villager" ],
+    "radius": 6,
+    "speed": 0.5
+  },
+  "cost": {
+    "type": "neoorigins:condition_passive",
+    "comment": "always-on power, no entity_action, upkeep_condition matching when above power is functioning + not creative mode",
+    "upkeep_condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:creative_mode"
+          }
+        },
+        {
+          "type": "neoorigins:resource",
+          "resource": "t_origins:vampire/evo1/t_vampire_blood_pool",
+          "comparison": ">=",
+          "compare_to": 10
+        },
+        {
+          "type": "neoorigins:or",
+          "conditions": [
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": { "id": "minecraft:golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": { "id": "minecraft:golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "mainhand",
+              "item_condition": { "id": "minecraft:enchanted_golden_apple" }
+            },
+            {
+              "type": "neoorigins:equipped_item",
+              "equipment_slot": "offhand",
+              "item_condition": { "id": "minecraft:enchanted_golden_apple" }
+            }
+          ]
+        },
+        {
+          "type": "neoorigins:near_entity",
+          "entity_type": "minecraft:villager",
+          "distance": 6
+        }
+      ]
+    },
+    "interval": 20,
+    "resource_cost": "t_origins:vampire/evo1/t_vampire_blood_pool",
+    "resource_cost_amount": 1,
+    "upkeep_interval": 200
+ }
+}

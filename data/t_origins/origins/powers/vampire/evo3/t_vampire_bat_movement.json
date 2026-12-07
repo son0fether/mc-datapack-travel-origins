@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN bat movement",
+  "description": "HIDDEN bats have creative flight.",
+  "flight": {
+    "type": "neoorigins:creative_flight",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:vampire/evo3/t_vampire_bat_toggle"
+    }
+  }    
+}

@@ -1,0 +1,39 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Nosferatu Vampire init scores",
+  "description": "HIDDEN: When granted, create and init scoreboard objectives.",
+  "victim": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard objectives add t_origins_vampire_victim dummy \"Vampire Victims\""
+    }
+  },
+  "div": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard objectives add t_origins_vampire_victim_div dummy"
+    }
+  },
+  "zero": {
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard players set @s t_origins_vampire_victim 0"
+    }
+  },
+  "health_temp": {
+    "comment": "for the function reduce_by_1_hp",
+    "type": "neoorigins:action_on_event",
+    "event": "gained",
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "scoreboard objectives add t_origins_vampire_health_temp dummy"
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "name": "Vampire Nosferatu, Greater",
+  "description": {
+    "text": "A Greater Vampire Nosferatu has a larger blood pool and can activate a Blood Boost ability that gives them greater bonuses at the cost of blood. See the Advancements tab for how to evolve to an Ascended Nosferatu and improve."
+  },
+  "unchoosable": true,
+  "icon": "minecraft:ominous_bottle",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:vampire/evo1/t_vampire_advancement",
+
+    "t_origins:vampire/t_vampire_side_quests",
+    "t_origins:vampire/evo1/t_vampire_scores",
+
+    "t_origins:vampire/t_vampire_sunburn",
+
+    "t_origins:vampire/evo1/t_vampire_blood_pool",
+    "t_origins:vampire/evo1/t_vampire_blood_pool_respawn",
+
+    "t_origins:vampire/evo1/t_vampire_hypno_drain_ability",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc1",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc2",
+
+    "t_origins:vampire/evo1/t_vampire_buff_ability",
+    "t_origins:vampire/evo1/t_vampire_buff_toggle",
+    "t_origins:vampire/evo1/t_vampire_buff_bonuses",
+
+    "t_origins:vampire/evo1/t_vampire_blood_strong",
+    "t_origins:vampire/evo1/t_vampire_blood_food_health",
+    "t_origins:vampire/evo1/t_vampire_blood_lead_villagers",
+    "t_origins:vampire/t_vampire_night_vision",
+
+    "t_origins:vampire/t_vampire_hunger",
+    "t_origins:vampire/evo1/t_vampire_blood_empty_feared",
+    "t_origins:vampire/t_vampire_food_to_ash",
+    "t_origins:vampire/t_vampire_undead",
+    "t_origins:vampire/t_vampire_vulnerable",
+
+    "t_origins:vampire/evo1/t_vampire_blood_golden_food"
+  ],
+  "upgrades": [
+    {
+      "advancement": "t_origins:vampire/vampire_ascended",
+      "origin": "t_origins:t_vampire_ascended",
+      "announcement": "You have become an Ascended Nosferatu Vampire! Your blood pool is larger and you can now cheat death. Press 'o' for details."
+    }
+  ]
+}

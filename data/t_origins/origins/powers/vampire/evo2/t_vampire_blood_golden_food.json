@@ -1,0 +1,110 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "The Path of Peace",
+  "description": "Nosferatu Vampires can move beyond their need to feed on living creatures. A Nosferatu who earns 'A Balanced Diet' by eating all regular edible items (and then sleeps once) can gain blood by eating golden carrots, golden apples, and enchanted golden apples, for 2, 10, and 50 points respectively.",
+  "golden_carrot": {
+    "type": "neoorigins:action_on_event",
+    "event": "food_finished",
+    "entity_action": {
+      "type": "neoorigins:if_else",
+      "condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:advancement",
+            "advancement": "t_origins:vampire/drain/path_of_peace"
+          },
+          {
+            "type": "neoorigins:food_item_id",
+            "id": "minecraft:golden_carrot"
+          }
+        ]
+      },
+      "if_action": {
+        "type": "neoorigins:and",
+        "actions": [
+          {
+            "type": "neoorigins:change_resource",
+            "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+            "operation": "add",
+            "change": 2
+          },
+          {
+            "type": "neoorigins:execute_command",
+            "command": "advancement grant @s only t_origins:vampire/drain/golden_carrot"
+          }
+        ]
+      }
+    }
+  },
+  "golden_apple": {
+    "type": "neoorigins:action_on_event",
+    "event": "food_finished",
+    "entity_action": {
+      "type": "neoorigins:if_else",
+      "condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:advancement",
+            "advancement": "t_origins:vampire/drain/path_of_peace"
+          },
+          {
+            "type": "neoorigins:food_item_id",
+            "id": "minecraft:golden_apple"
+          }
+        ]
+      },
+      "if_action": {
+        "type": "neoorigins:and",
+        "actions": [
+          {
+            "type": "neoorigins:change_resource",
+            "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+            "operation": "add",
+            "change": 10
+          },
+          {
+            "type": "neoorigins:execute_command",
+            "command": "advancement grant @s only t_origins:vampire/drain/golden_apple"
+          }
+        ]
+      }
+    }
+  },
+  "ench_golden_apple": {
+    "type": "neoorigins:action_on_event",
+    "event": "food_finished",
+    "entity_action": {
+      "type": "neoorigins:if_else",
+      "condition": {
+        "type": "neoorigins:and",
+        "conditions": [
+          {
+            "type": "neoorigins:advancement",
+            "advancement": "t_origins:vampire/drain/path_of_peace"
+          },
+          {
+            "type": "neoorigins:food_item_id",
+            "id": "minecraft:enchanted_golden_apple"
+          }
+        ]
+      },
+      "if_action": {
+        "type": "neoorigins:and",
+        "actions": [
+          {
+            "type": "neoorigins:change_resource",
+            "resource": "t_origins:vampire/evo2/t_vampire_blood_pool",
+            "operation": "add",
+            "change": 50
+          },
+          {
+            "type": "neoorigins:execute_command",
+            "command": "advancement grant @s only t_origins:vampire/drain/ench_golden_apple"
+          }
+        ]
+      }
+    }
+  }
+}

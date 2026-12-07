@@ -1,0 +1,97 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Nosferatu Vampire advancements for side quests",
+  "description": "HIDDEN: triggers side quest improvement advancements.",
+  "grant_all_hypnotize": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/villager" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/wandering_trader" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/pillager" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/vindicator" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/evoker" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/witch" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/piglin_or_brute" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/drain/all_hypnotize"
+    }
+  },
+  "grant_all_non_hypnotize": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/wolf" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/spider_or_cave" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/polar_bear" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/enderman" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/creeper" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/ravager" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/sniffer" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/drain/all_wild"
+    }
+  },
+  "grant_all_tame": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/horse_donkey_mule" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/camel" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/mooshroom" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/goat" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/rabbit" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/frog" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/dolphin" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/drain/all_tame"
+    }
+  },
+  "grant_all_mystic": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/iron_golem" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/snow_golem" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/elder_guardian" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/blaze" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/shulker" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/magma_cube" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/vex" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/drain/all_mystic"
+    }
+  },
+  "grant_peace": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:advancement", "advancement": "minecraft:husbandry/balanced_diet"
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/drain/path_of_peace"
+    }
+  }
+}

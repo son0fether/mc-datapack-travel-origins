@@ -1,0 +1,11 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Nosferatu Vampire init gear",
+  "description": "HIDDEN: When granted, give the starting gold helmet.",
+  "helmet": {
+    "type": "neoorigins:starting_equipment",
+    "grant_id": "nosferatu_vampire_helmet",
+    "item": "minecraft:golden_helmet"
+  }
+}

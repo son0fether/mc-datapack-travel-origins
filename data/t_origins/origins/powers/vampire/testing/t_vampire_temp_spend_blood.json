@@ -5,7 +5,7 @@
   "always_show_icon": true,
   "cooldown_icon": "minecraft:bone_meal",
   "cooldown_ticks": 40,
-  "resource_cost": "t_origins:vampire/t_vampire_blood_pool",
+  "resource_cost": "t_origins:vampire/evo0/t_vampire_blood_pool",
   "resource_cost_amount": 10,
   "entity_action": {
     "type": "neoorigins:raycast",

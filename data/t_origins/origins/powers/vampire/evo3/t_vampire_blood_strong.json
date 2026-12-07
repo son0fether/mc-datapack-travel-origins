@@ -1,0 +1,54 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Vampiric Strength",
+  "description": "As long as they have at least 10 blood, Nosferatu Vampires move more quickly, hit a little harder, break blocks a little faster, and resist damage.",
+  "damage": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo3/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 10
+    },
+    "attribute": "minecraft:attack_damage",
+    "amount": 2.0,
+    "operation": "add_value"
+  },
+  "blocks": {
+    "type": "neoorigins:break_speed_modifier",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo3/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 10
+    },
+    "multiplier": 1.25
+  },
+  "movement": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo3/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 10
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.125,
+    "operation": "add_multiplied_base"
+  },
+  "tough": {
+    "type": "neoorigins:persistent_effect",
+    "toggleable": false,
+    "show_icon": true,
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo3/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 10
+    },
+    "effect": "minecraft:resistance",
+    "amplifier": 0,
+    "ambient": true,
+    "show_particles": false
+  }
+}

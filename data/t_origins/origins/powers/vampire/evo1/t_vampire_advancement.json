@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN: Greater Nosferatu Vampire advancement",
+  "description": "HIDDEN: triggers evolution advancement to ascended.",
+  "grant_ascended": {
+    "type": "neoorigins:action_on_event",
+    "event": "wake_up",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/kill_evo2" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/vindicator" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/polar_bear" },
+        { "type": "neoorigins:advancement", "advancement": "t_origins:vampire/drain/dolphin" },
+        { "type": "neoorigins:advancement", "advancement": "minecraft:nether/loot_bastion" }
+      ]
+    },
+    "entity_action": {
+      "type": "neoorigins:execute_command",
+      "command": "advancement grant @s only t_origins:vampire/vampire_ascended"
+    }
+  }
+}

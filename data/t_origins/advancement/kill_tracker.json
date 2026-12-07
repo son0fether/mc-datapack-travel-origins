@@ -1,4 +1,5 @@
 {
+  "comment": "This is used by various origins to accomplish kill counting",
   "criteria": {
     "kill_mob": {
       "trigger": "minecraft:player_killed_entity"

@@ -2,7 +2,7 @@
   "parent": "t_origins:vampire/drain/horse_donkey_mule",
   "display": {
     "icon": {
-      "id": "minecraft:tropical_fish"
+      "id": "minecraft:heart_of_the_sea"
     },
     "title": {
       "text": "Faster Than Lightning"

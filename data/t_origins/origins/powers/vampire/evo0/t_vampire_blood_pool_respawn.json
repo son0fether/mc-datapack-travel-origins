@@ -1,0 +1,21 @@
+{
+  "type": "neoorigins:action_on_event",
+  "hidden": true,
+  "name": "HIDDEN Blood Pool respawn value",
+  "description": "HIDDEN Nosferatu Vampires respawn with 50 blood (1/2 full of base).",
+  "event": "respawn",
+  "comment": "bug fix: prevent action_on_event + respawn from triggering after losing the power",
+  "condition": {
+    "type": "neoorigins:or",
+    "conditions": [
+      { "type": "neoorigins:origin", "origin": "t_origins:t_vampire" },
+      { "type": "neoorigins:origin", "origin": "t_origins:origins/t_vampire" }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:change_resource",
+    "resource": "t_origins:vampire/evo0/t_vampire_blood_pool",
+    "operation": "set",
+    "change": 50
+  }
+}

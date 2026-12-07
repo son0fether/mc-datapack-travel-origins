@@ -1,44 +1,39 @@
 {
   "name": "Vampire Nosferatu",
   "description": {
-    "text": "A mythic blood-drinking vampire. They are undead and burn in the sun. Strong and fast, they are almost impossible to kill when their blood pool is full but vulnerable when it is low. This lesser vampire has blood drain, hypnosis, some basic buffs, a way to lure villagers, and night vision. To evolve to a Greater Nosferatu, TODO evolve method. [Note: This origin has a lot of features and greatly changes gameplay. Mod recommendation: Use hammocks from the Comforts mod to sleep during the day.] TODO upgrades half normal kills 1. Zombie Doctor, drain villager + witch + creeper (gain toggle strength) 2. War Pigs, drain wanddering trader + polar bear + dolphin (all buffs improve) 3. Star Trader, drain bat + ghast + ender dragon (gain bat form) :Unused: Beaconator (note regen won't work) TODO evo copies and updated blood pool references"
+    "text": "A mythic blood-drinking vampire. They are undead and burn in the sun. Strong and fast, with high blood they are almost impossible to kill. This lesser vampire has blood drain, hypnosis, some basic buffs, a way to lure villagers, and night vision. See the Advancements tab for how to evolve to a Greater Nosferatu and improve. [Notes: This origin greatly changes gameplay, focusing on the blood pool. Tested with Comforts mod for hammocks to sleep during the day.]"
   },
   "icon": "minecraft:ominous_bottle",
   "impact": "high",
   "order": 0,
   "powers": [
-    "t_origins:vampire/t_vampire_advancement",
-    "t_origins:vampire/t_vampire_scores",
+    "t_origins:vampire/evo0/t_vampire_advancement",
+
+    "t_origins:vampire/t_vampire_side_quests",
+    "t_origins:vampire/evo0/t_vampire_scores",
 
     "t_origins:vampire/t_vampire_sunburn",
+    "t_origins:vampire/evo0/t_vampire_gear",
 
-    "t_origins:vampire/t_vampire_blood_pool",
-    "t_origins:vampire/t_vampire_blood_pool_respawn",
-    "t_origins:vampire/t_vampire_hypno_drain_ability",
+    "t_origins:vampire/evo0/t_vampire_blood_pool",
+    "t_origins:vampire/evo0/t_vampire_blood_pool_respawn",
+
+    "t_origins:vampire/evo0/t_vampire_hypno_drain_ability",
     "t_origins:vampire/t_vampire_hypno_drain_ability_doc1",
     "t_origins:vampire/t_vampire_hypno_drain_ability_doc2",
-    "t_origins:vampire/t_vampire_strong",
-    "t_origins:vampire/t_vampire_blood_food_health",
-    "t_origins:vampire/t_vampire_lead_villagers",
+
+    "t_origins:vampire/evo0/t_vampire_blood_strong",
+    "t_origins:vampire/evo0/t_vampire_blood_food_health",
+    "t_origins:vampire/evo0/t_vampire_blood_lead_villagers",
     "t_origins:vampire/t_vampire_night_vision",
 
     "t_origins:vampire/t_vampire_hunger",
-    "t_origins:vampire/t_vampire_blood_empty_feared",
+    "t_origins:vampire/evo0/t_vampire_blood_empty_feared",
     "t_origins:vampire/t_vampire_food_to_ash",
     "t_origins:vampire/t_vampire_undead",
     "t_origins:vampire/t_vampire_vulnerable",
-    "t_origins:vampire/t_vampire_golden_food",
 
-    "t_origins:vampire/evo1/t_vampire_evo1_buff_ability",
-    "t_origins:vampire/evo1/t_vampire_evo1_buff_toggle",
-    "t_origins:vampire/evo1/t_vampire_evo1_buff_bonuses",
-
-    "t_origins:vampire/evo2/t_vampire_evo2_cheat_death",
-
-    "t_origins:vampire/evo3/t_vampire_evo3_bat_ability",
-    "t_origins:vampire/evo3/t_vampire_evo3_bat_toggle",
-    "t_origins:vampire/evo3/t_vampire_evo3_bat_model",
-    "t_origins:vampire/evo3/t_vampire_evo3_bat_movement"
+    "t_origins:vampire/evo0/t_vampire_blood_golden_food"
   ],
   "comments": [
     "Keeping this origin balanced is tricky.",
@@ -83,5 +78,10 @@
     "Eat all foods (vanilla advancement): can eat golden foods for blood, reducing the 'food restriction'"
   ],
   "upgrades": [
+    {
+      "advancement": "t_origins:vampire/vampire_greater",
+      "origin": "t_origins:t_vampire_greater",
+      "announcement": "You have become a Greater Nosferatu Vampire! Your blood pool is larger and you have gained a power that uses blood for additional combat bonuses. Press 'o' for details."
+    }
   ]
 }

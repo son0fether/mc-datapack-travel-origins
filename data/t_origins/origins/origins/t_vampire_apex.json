@@ -1,0 +1,47 @@
+{
+  "name": "Vampire Nosferatu, Apex",
+  "description": {
+    "text": "An Apex Nosferatu Vampire has a maximized blood pool and can turn into a bat. See the Advancements tab for how to improve."
+  },
+  "unchoosable": true,
+  "icon": "minecraft:ominous_bottle",
+  "impact": "high",
+  "order": 0,
+  "powers": [
+    "t_origins:vampire/t_vampire_side_quests",
+    "t_origins:vampire/evo3/t_vampire_scores",
+
+    "t_origins:vampire/evo3/t_vampire_cheat_death",
+
+    "t_origins:vampire/t_vampire_sunburn",
+
+    "t_origins:vampire/evo3/t_vampire_blood_pool",
+    "t_origins:vampire/evo3/t_vampire_blood_pool_respawn",
+
+    "t_origins:vampire/evo3/t_vampire_hypno_drain_ability",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc1",
+    "t_origins:vampire/t_vampire_hypno_drain_ability_doc2",
+
+    "t_origins:vampire/evo3/t_vampire_buff_ability",
+    "t_origins:vampire/evo3/t_vampire_buff_toggle",
+    "t_origins:vampire/evo3/t_vampire_buff_bonuses",
+
+    "t_origins:vampire/evo3/t_vampire_bat_ability",
+    "t_origins:vampire/evo3/t_vampire_bat_toggle",
+    "t_origins:vampire/evo3/t_vampire_bat_model",
+    "t_origins:vampire/evo3/t_vampire_bat_movement",
+
+    "t_origins:vampire/evo3/t_vampire_blood_strong",
+    "t_origins:vampire/evo3/t_vampire_blood_food_health",
+    "t_origins:vampire/evo3/t_vampire_blood_lead_villagers",
+    "t_origins:vampire/t_vampire_night_vision",
+
+    "t_origins:vampire/t_vampire_hunger",
+    "t_origins:vampire/evo3/t_vampire_blood_empty_feared",
+    "t_origins:vampire/t_vampire_food_to_ash",
+    "t_origins:vampire/t_vampire_undead",
+    "t_origins:vampire/t_vampire_vulnerable",
+
+    "t_origins:vampire/evo3/t_vampire_blood_golden_food"
+  ]
+}

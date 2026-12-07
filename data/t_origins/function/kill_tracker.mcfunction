@@ -20,4 +20,16 @@ execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origi
 execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:origins/t_werewolf_alpha" } run function t_origins:werewolf/kill_evo3
 
 
+#say "DEBUG about to run vampire evos"
+
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:t_vampire" } run function t_origins:vampire/kill_evo1
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:origins/t_vampire" } run function t_origins:vampire/kill_evo1
+
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:t_vampire_greater" } run function t_origins:vampire/kill_evo2
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:origins/t_vampire_greater" } run function t_origins:vampire/kill_evo2
+
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:t_vampire_ascended" } run function t_origins:vampire/kill_evo3
+execute if data entity @s "neoforge:attachments"."neoorigins:origin_data"."origins"{ "neoorigins:origin": "t_origins:origins/t_vampire_ascended" } run function t_origins:vampire/kill_evo3
+
+
 #say "DEBUG end kill_tracker"

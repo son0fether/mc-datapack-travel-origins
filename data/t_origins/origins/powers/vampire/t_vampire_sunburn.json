@@ -17,10 +17,5 @@
       "source": { "name": "in_fire" }
     },
     "interval": 50
-  },
-  "give": {
-    "type": "neoorigins:starting_equipment",
-    "grant_id": "nosferatu_vampire_helmet",
-    "item": "minecraft:golden_helmet"
   }
 }

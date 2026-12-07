@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:resource",
+  "name": "Blood Pool",
+  "description": "Nosferatu Vampires use the blood of others as sustenance and power. An Ascended Nosferatu Vampire has a max of 150 points.",
+  "min": 0,
+  "max": 150,
+  "regen_rate": 0,
+  "hud_render": {
+    "label": "Blood Pool",
+    "color": "#771100",
+    "always_render": true
+  }
+}

@@ -60,7 +60,7 @@
       },
       {
         "type": "neoorigins:change_resource",
-        "resource": "t_origins:vampire/t_vampire_blood_pool",
+        "resource": "t_origins:vampire/evo0/t_vampire_blood_pool",
         "operation": "add",
         "change": 25
       },

@@ -8,9 +8,9 @@
       "text": "Greater Nosferatu Vampire"
     },
     "description": {
-      "text": "Gain a blood boost power by draining a witch, a creeper, and a rabbit, earning 'Gnawing Horror', and earning 'Zombie Doctor' by curing a zombie villager, then sleeping"
+      "text": "Evolution: Gain a blood boost power by draining a witch, a creeper, and a rabbit, earning 'Gnawing Horror', and earning 'Zombie Doctor' by curing a zombie villager, then sleeping"
     },
-    "frame": "goal",
+    "frame": "challenge",
     "show_toast": true,
     "announce_to_chat": true,
     "hidden": false
