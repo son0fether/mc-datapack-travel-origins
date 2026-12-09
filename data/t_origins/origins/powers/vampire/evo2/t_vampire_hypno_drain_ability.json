@@ -26,23 +26,11 @@
         "condition": {
           "type": "neoorigins:not",
           "condition": {
-            "type": "neoorigins:or",
-            "conditions": [
-              {
-                "type": "neoorigins:target_condition",
-                "condition": {
-                  "type": "neoorigins:entity_type",
-                  "entity_type": "#minecraft:undead"
-                }
-              },
-              {
-                "type": "neoorigins:target_condition",
-                "condition": {
-                  "type": "neoorigins:entity_type",
-                  "entity_type": "minecraft:allay"
-                }
-              }
-            ]
+            "type": "neoorigins:target_condition",
+            "condition": {
+              "type": "neoorigins:entity_type",
+              "entity_type": "#t_origins:vampire_no_drain"
+            }
           }
         },
         "if_action": {

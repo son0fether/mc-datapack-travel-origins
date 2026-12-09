@@ -4,19 +4,41 @@ Minecraft Datapack "Travel Origins for Neo Origins"
 
 # Configuration Options
 
-## Tag: Nosferatu Vampire's Hypnosis and Blood Drain Ability
+## Tags
+
+Obviously there are a lot of mods with additional mobs, some of which would be appropriate for the entity_type tags below.
+I haven't added any modded entities yet, but I'll update here when I do.
+
+
+## Tag: Nosferatu Vampire's Blood Drain
+
+Nosferatu Vampires can drain blood from non-undead mobs.
+
+There is one other exclusion, allays, which have natural regeneration at a fast rate.
+It simply seemed too powerful to be able to drain hp from something that recovered hp so quickly.
+
+These entities are identified by a tag: #t_origins:vampire_no_drain
+
+Any modded non-undead entity with fast hp regen would probably be appropriate to block, but that should be rare.
+
+
+## Tag: Nosferatu Vampire's Hypnosis
 
 Nosferatu Vampires can hypnotize "human-like" entities, giving them Slow and Weakness.
 These entities also provide a better amount of blood when drained (5 per point of damage vs 2 per point of damage).
 
-The logic in the Nosferatu origin use a tag for this: #t_origins:vampire_can_hypnotize
+These entities are identified by a tag: #t_origins:vampire_can_hypnotize
 
-Obviously there are a lot of mods with additional mobs which would be appropriate for this tag.
-I haven't added any yet, but I'll update here when I do.
+Any modded entity that's similar to a villager, illager, or piglin would be appropriate.
+Anything that wears clothes, talks or uses tools and isn't too mystic or too powerful would seem right.
+Good examples for "too mystic" and "too powerful" would be Siren and Cyclops respectively from Ice and Fire.
+
+
+## Adding Mobs to Entity_Type Tags
 
 Feel free to add entities yourself, using a local data pack.
-Copy the file data/t_origins/tags/entity_type/vampire_can_hypnotize.json into your own data pack,
-then add the tags or ids of the additional entities.
+Copy the json file from data/t_origins/tags/entity_type/ into your own data pack at the same location.
+Remove the initial entries and add the ids or tags of the additional entities.
 
 If you're not familiar with making data packs, just copy this one and delete everything but that file and the folders to it.
 Put it in the /datapacks folder and then pick go to the menu option for Resource Packs or whatever and choose it.
