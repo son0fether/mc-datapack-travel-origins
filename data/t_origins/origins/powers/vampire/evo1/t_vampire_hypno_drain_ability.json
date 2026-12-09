@@ -62,16 +62,8 @@
                     "type": "neoorigins:target_condition",
                     "condition": {
                       "type": "neoorigins:command",
-                      "comment1": "Tests for the 'SleepingY' nbt, only present on sleeping villagers",
-                      "comment2": "'return 1' and functions that return a value don't work here for some reason",
-                      "comment3": "So this uses 'seed' as the simplest no-op success command",
-                      "comment4": "Output is suppressed, so no one sees the seed",
-                      "comment5": "Teleporting the entity to its current position also works",
-                      "command": "execute if data entity @s SleepingY run seed",
-                      "command_store_hack2": "execute if data entity @s SleepingY run tp ~ ~ ~",
-                      "command_store_fails": "execute if data entity @s SleepingY run return 1",
-                      "comparison": "==",
-                      "compare_to": 1
+                      "comment": "Tests for the 'SleepingY' nbt, only present on sleeping villagers",
+                      "command": "execute if data entity @s SleepingY run return 1"
                     }
                   },
                   {
@@ -209,8 +201,8 @@
                               "type": "neoorigins:target_condition",
                               "condition": {
                                 "type": "neoorigins:command",
-                                "comment": "see notes above for why this uses 'seed'",
-                                "command": "execute if data entity @s SleepingY run seed"
+                                "comment": "Tests for the 'SleepingY' nbt, only present on sleeping villagers",
+                                "command": "execute if data entity @s SleepingY run return 1"
                               }
                             }
                           },
@@ -849,8 +841,8 @@
                         "type": "neoorigins:target_condition",
                         "condition": {
                           "type": "neoorigins:command",
-                          "comment": "see notes above for why this uses 'seed'",
-                          "command": "execute if data entity @s SleepingY run seed"
+                          "comment": "Tests for the 'SleepingY' nbt, only present on sleeping villagers",
+                          "command": "execute if data entity @s SleepingY run return 1"
                         }
                       }
                     },

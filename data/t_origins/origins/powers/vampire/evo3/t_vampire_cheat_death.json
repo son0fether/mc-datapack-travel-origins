@@ -1,7 +1,20 @@
 {
   "type": "neoorigins:multiple",
   "name": "Cheat Death",
-  "description": "Ascended and Apex Nosferatu Vampires can cheat death, teleporting away when they would die, for 50 blood. 2-second cooldown. Recovers to half health, brief fire resistance. Totems of Undying act first.",
+  "description": "Ascended and Apex Nosferatu Vampires can cheat death, teleporting away when they would die, for 50 blood. Recovers to half health with brief fire resistance. Totems of Undying are not used if the player can cheat death.",
+  "skip_totem": {
+    "type": "neoorigins:action_on_event",
+    "event": "totem_use",
+    "condition": {
+      "type": "neoorigins:resource",
+      "resource": "t_origins:vampire/evo3/t_vampire_blood_pool",
+      "comparison": ">=",
+      "compare_to": 50
+    },
+    "entity_action": {
+      "type": "neoorigins:cancel_event"
+    }
+  },
   "cheat_death": {
     "type": "neoorigins:action_on_event",
     "event": "death",
@@ -11,7 +24,6 @@
       "comparison": ">=",
       "compare_to": 50
     },
-    "cooldown_ticks": 40,
     "entity_action": {
       "type": "neoorigins:and",
       "actions": [
@@ -19,11 +31,9 @@
           "type": "neoorigins:cancel_event"
         },
         {
-          "comment": "normally we'd 'heal' here, but that's bugged for a canceled death - we use instant_damage because this is undead - this gives back about four hearts, plus 1/2 from the 1-hp fix in canceling the death, which is about half normal health",
-          "type": "neoorigins:apply_effect",
-          "effect": "minecraft:instant_damage",
-          "duration": 1,
-          "amplifier": 1
+          "comment": "heal to half health, including the 0 to 1 fix from canceling death",
+          "type": "neoorigins:heal",
+          "amount": 9
         },
         {
           "type": "neoorigins:change_resource",
