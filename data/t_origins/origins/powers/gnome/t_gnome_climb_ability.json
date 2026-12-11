@@ -5,7 +5,6 @@
   "always_show_icon": true,
   "cooldown_ticks": 10,
   "cooldown_icon": "minecraft:oak_log",
-  "entity_action": { "type": "neoorigins:toggle", "power": "t_origins:gnome/t_gnome_climb_toggle" },
   "entity_action": {
     "type": "neoorigins:if_else",
     "condition": {
