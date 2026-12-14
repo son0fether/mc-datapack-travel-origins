@@ -5,6 +5,6 @@
   "description": "HIDDEN GRANTED immune to certain kinds of damage briefly after cheating death",
   "fall": {
     "type": "neoorigins:invulnerability",
-    "damage_type": "fall"
+    "damage_types": ["fall"]
   }
 }

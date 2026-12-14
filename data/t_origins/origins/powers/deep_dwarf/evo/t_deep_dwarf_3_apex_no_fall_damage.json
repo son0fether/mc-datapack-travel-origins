@@ -3,5 +3,5 @@
   "name": "Steel in our Bones",
   "description": "Apex Deep Dwarve take no falling damage when underground.",
   "condition": { "type": "neoorigins:exposed_to_sky", "inverted": true },
-  "damage_type": "fall"
+  "damage_types": ["fall"]
 }

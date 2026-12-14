@@ -2,5 +2,5 @@
   "type": "neoorigins:invulnerability",
   "name": "No Fall Damage",
   "description": "Apex Gnomes take no falling damage.",
-  "damage_type": "fall"
+  "damage_types": ["fall"]
 }
