@@ -1,0 +1,9 @@
+{
+  "comment": "tuned to stack with base power, not replace it, as revocation only affects nearby pets",
+  "type": "neoorigins:tamed_animal_boost",
+  "name": "Additional Pet Improvements",
+  "description": "Tamed mobs owned by an Ascended or Apex House Spirit have additional health and speed.",
+  "health_bonus": 10.0,
+  "speed_bonus": 0.1,
+  "radius": 8.0
+}

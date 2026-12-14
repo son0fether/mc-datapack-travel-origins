@@ -1,0 +1,24 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Housekeeping Magic",
+  "description": "House Spirits can draw items to them like a magnet, with a toggle. 5-block radius.",
+  "pool": {
+    "type": "neoorigins:resource",
+    "max": 120,
+    "regen_rate": 4,
+    "regen_interval": 10,
+    "hud_render": {
+      "label": "Magnet",
+      "color": "#DDAA77",
+      "always_render": false
+    }
+  },
+  "power": {
+    "type": "neoorigins:item_magnetism",
+    "cooldown_icon": "minecraft:iron_ingot",
+    "radius": 5.0,
+    "resource_cost": "t_origins:house_sp/t_house_sp_item_magnetism_pool",
+    "resource_cost_amount": 14,
+    "upkeep_interval": 10
+  }
+}

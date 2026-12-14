@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:twin_breeding",
+  "name": "Livestock Magic",
+  "description": "Mobs bred by a House Spirit have a 50% chance to give birth to twins.",
+  "chance": 0.5
+}

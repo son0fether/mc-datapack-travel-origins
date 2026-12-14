@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Small and Weak",
+  "description": "House Spirits have only 5 hearts of health.",
+  "attribute": "minecraft:max_health",
+  "amount": -10.0,
+  "operation": "add_value"
+}

@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:tamed_potion_diffusal",
+  "name": "Potions for Pets",
+  "description": "A House Spirit shares positive effects with their tamed mobs within 8 blocks.",
+  "radius": 8.0
+}

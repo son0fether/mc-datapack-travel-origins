@@ -1,0 +1,72 @@
+{
+  "name": "House Spirit",
+  "description": {
+    "text": "Small magical humanoids with an affinity for domestic and farming tasks. Cultivate your home and fly from danger. [Cultural names include 'brownies', 'lares', 'hobs', some yokai, and more.]"
+  },
+  "icon": "minecraft:milk_bucket",
+  "impact": "medium",
+  "order": 0,
+  "TODO_add": "t_origins:house_sp/t_house_sp_fly_ability",
+  "powers": [
+    "t_origins:house_sp/t_house_sp_item_magnetism",
+    "t_origins:house_sp/t_house_sp_fly_ceiling_passive",
+    "t_origins:house_sp/t_house_sp_no_fall_damage",
+    "t_origins:house_sp/t_house_sp_tamed_potions",
+    "t_origins:house_sp/t_house_sp_tamed_boost",
+    "t_origins:house_sp/t_house_sp_twin_breeding",
+    "t_origins:house_sp/t_house_sp_crop_boost",
+    "t_origins:house_sp/t_house_sp_base_health",
+    "t_origins:house_sp/t_house_sp_size_scaling"
+  ],
+  "comments": [
+    "An origin with crop and animal powers, magnetism, and temporary flight.",
+    "Negatives:",
+    "1. 5 hp - 3 pt",
+    "2. Less than 1 block tall with powers that focus on animals and crops, which are taller than you - 0.5 pt",
+    "Positives:",
+    "1. Can creative fly, but at most 10 seconds and only low to the ground with recharge of twice that time - 1.5 pt",
+    "2. Can magnet items in a 5 block radius with a recharge, no fall damage and slow fall - 1 pt together",
+    "3. Tamed mobs have minor bonuses and can receive potions - 1 pt together",
+    "2. Crop growth in a good radius and chance of twin breeding for all mobs - 1 pt together",
+    "5. 1 block tall, both a positive and a negative - usually 0 pt, but in this case already counted as -0.5, see above",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, reduce hp to 3."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:house_sp/evo/t_house_sp_2_ascended_boost",
+        "t_origins:house_sp/evo/t_house_sp_2_ascended_twin",
+        "t_origins:house_sp/evo/t_house_sp_2_ascended_crop",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "comment": "intentionally not the base tamed_boost / tamed_animal_boost",
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp",
+        "t_origins:house_sp/t_house_sp_twin_breeding",
+        "t_origins:house_sp/t_house_sp_crop_boost"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:house_sp/evo/t_house_sp_3_apex_fly",
+	       "t_origins:all_evo/t_all_3_apex_hp"
+   ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:house_sp/t_house_sp_fly_ceiling_passive"
+      ]
+    }
+  ]
+}

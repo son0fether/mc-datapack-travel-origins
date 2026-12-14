@@ -1,0 +1,205 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Brief Flight",
+  "description": "Double-jump to use creative flight that stops working a certain height above the ground (not fluids). Has about 10 seconds of charge. Can be toggled off.",
+  "fly_pool": {
+    "type": "neoorigins:resource",
+    "max": 200,
+    "regen_rate": 5,
+    "regen_interval": 10,
+    "hud_render": {
+      "label": "Flight",
+      "color": "#AAFFFF",
+      "always_render": false
+    }
+  },
+  "fly": {
+    "type": "neoorigins:creative_flight",
+    "cooldown_icon": "minecraft:barrier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:resource",
+          "resource": "t_origins:house_sp/t_house_sp_fly_ceiling_passive_fly_pool",
+          "comparison": ">",
+          "compare_to": 0
+        },
+        {
+          "type": "neoorigins:or",
+          "conditions": [
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -1
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -2
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -3
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -4
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -5
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -6
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -7
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -8
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -9
+              }
+            },
+            {
+              "type": "neoorigins:block_collision",
+              "block_condition": {
+                "type": "neoorigins:offset",
+                "condition": { "type": "neoorigins:movement_blocking" },
+                "y": -10
+              }
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "fly_cost": {
+    "type": "neoorigins:condition_passive",
+    "comment": "always-on power, no entity_action, upkeep_condition matching when above power is functioning + not creative mode",
+    "comment2": "intentionally 3 blocks lower than creative mode flight as a visual signal for the flight ceiling",
+    "upkeep_condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:creative_mode"
+          }
+        },
+        {
+          "type": "neoorigins:creative_flying"
+        }
+      ]
+    },
+    "interval": 20,
+    "resource_cost": "t_origins:house_sp/t_house_sp_fly_ceiling_passive_fly_pool",
+    "resource_cost_amount": 15,
+    "upkeep_interval": 10
+  },
+  "slow_fall": {
+    "type": "neoorigins:persistent_effect",
+    "effect": "minecraft:slow_falling",
+    "condition": {
+      "type": "neoorigins:or",
+      "conditions": [
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -1
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -2
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -3
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -4
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -5
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -6
+          }
+        },
+        {
+          "type": "neoorigins:block_collision",
+          "block_condition": {
+            "type": "neoorigins:offset",
+            "condition": { "type": "neoorigins:movement_blocking" },
+            "y": -7
+          }
+        }
+      ]
+    },
+    "toggleable": false
+  }
+}

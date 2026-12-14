@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:size_scaling",
+  "name": "Short",
+  "description": "House Spirits are less than 1 block tall.",
+  "scale": 0.4
+}

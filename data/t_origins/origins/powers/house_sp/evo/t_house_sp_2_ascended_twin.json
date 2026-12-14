@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:twin_breeding",
+  "name": "Ascended Livestock Magic",
+  "description": "Mobs bred by an Ascended or Apex House Spirit have a 90% chance to give birth to twins.",
+  "chance": 0.9
+}

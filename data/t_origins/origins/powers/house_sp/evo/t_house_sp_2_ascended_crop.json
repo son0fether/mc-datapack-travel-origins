@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:crop_growth_accelerator",
+  "name": "Ascended Farming Magic",
+  "description": "Ascended and Apex House Spirits provide faster crop growth within 8 blocks.",
+  "radius": 8.0,
+  "tick_interval": 60,
+  "growths_per_interval": 1
+}

@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:tamed_animal_boost",
+  "name": "Improved Pets",
+  "description": "Tamed mobs owned by a House Spirit have greater health and speed.",
+  "health_bonus": 10.0,
+  "speed_bonus": 0.1,
+  "radius": 8.0
+}

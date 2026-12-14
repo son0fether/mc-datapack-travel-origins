@@ -146,3 +146,17 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
   * https://github.com/CyberDay1/NeoOrigins/issues/174
     * Bug: action_on_event + respawn triggers linger after losing power
 
+* House Spirit
+  * https://github.com/CyberDay1/NeoOrigins/issues/176
+    * Bug: Creative flight from granted power doesn't end at revoke
+  * https://github.com/CyberDay1/NeoOrigins/issues/177
+    * Bug: Revoking a power visually resets keybind cooldowns (but does not actually reset them)
+  * https://github.com/CyberDay1/NeoOrigins/issues/178
+    * Feature: toggleable: false for creative_flight
+  * https://github.com/CyberDay1/NeoOrigins/issues/179
+    * Bug: docs for BlockCondition, FluidCondition
+  * https://github.com/CyberDay1/NeoOrigins/issues/180
+    * Feature request: test block for any fluid
+  * https://github.com/CyberDay1/NeoOrigins/issues/181
+    * Feature request: close_to_ground
+

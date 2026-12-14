@@ -1,0 +1,40 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": false,
+  "name": "HIDDEN TEST Granted Brief Flight TODO hidden",
+  "description": "HIDDEN TEST When granted, gives for creative flight for a brief amount of time. [The creative flight also has a toggle.]",
+  "pool": {
+    "name": "HIDDEN TEST Granted Brief Flight _pool",
+    "type": "neoorigins:resource",
+    "max": 120,
+    "min_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_ability_test_granted_fly"
+        },
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_ability_test_granted_pool"
+        }
+      ]
+    },
+    "hud_render": {
+      "label": "Test",
+      "color": "#FFFFFF"
+    }
+  },
+  "fly": {
+    "name": "HIDDEN TEST Granted Brief Flight _fly",
+    "type": "neoorigins:creative_flight",
+    "condition_DISABLED": {
+      "comment": "When this this makes the create",
+      "type": "neoorigins:power",
+      "power": "t_origins:house_sp/t_house_sp_ability_test_granted_pool"
+    },
+    "resource_cost": "t_origins:house_sp/t_house_sp_ability_test_granted_pool",
+    "resource_cost_amount": 10,
+    "upkeep_interval": 10
+  }
+}

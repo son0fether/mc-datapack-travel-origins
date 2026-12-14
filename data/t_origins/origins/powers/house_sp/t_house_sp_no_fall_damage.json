@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:invulnerability",
+  "name": "No Fall Damage",
+  "description": "House Spirits magically float near the ground and take no falling damage.",
+  "damage_types": ["fall"]
+}

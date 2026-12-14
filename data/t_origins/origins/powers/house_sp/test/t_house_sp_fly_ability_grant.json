@@ -1,0 +1,115 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Brief Flight - TODO grant version",
+  "description": "Activate this for creative flight for a brief amount of time. [Use the first listed keybind. The creative flight also has a toggle - ignore it.]",
+  "slow_fall_cooldown": {
+    "type": "neoorigins:cooldown",
+    "comment": "this 'cooldown' field sets only the displayed amount of ticks for the cooldown",
+    "cooldown": 180,
+    "hidden": true
+  },
+  "key": {
+    "type": "neoorigins:active_ability",
+    "always_show_icon": true,
+    "cooldown_ticks": 400,
+    "cooldown_icon": "minecraft:feather",
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "comment": "turn the toggle back on for creative_flight in case it was turned off",
+          "type": "neoorigins:if_else",
+          "condition": {
+            "type": "neoorigins:not",
+            "condition": {
+              "type": "neoorigins:power_active",
+              "power": "t_origins:house_sp/t_house_sp_fly_ability_fly"
+            }
+          },
+          "if_action": {
+            "type": "neoorigins:activate_power",
+            "power": "t_origins:house_sp/t_house_sp_fly_ability_fly"
+          }
+        },
+        {
+          "type": "neoorigins:grant_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_fly"
+        },
+        {
+          "type": "neoorigins:grant_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_pool"
+        },
+        {
+          "comment": "safety: revoke power even if something goes weird with resource min_action",
+          "type": "neoorigins:delay",
+          "ticks": 120,
+          "action": {
+            "type": "neoorigins:and",
+            "actions": [
+              {
+                "type": "neoorigins:revoke_power",
+                "power": "t_origins:house_sp/t_house_sp_fly_granted_fly"
+              },
+              {
+                "type": "neoorigins:revoke_power",
+                "power": "t_origins:house_sp/t_house_sp_fly_granted_pool"
+              }
+            ]
+          }
+        },
+        {
+          "type": "neoorigins:trigger_cooldown",
+          "power": "t_origins:house_sp/t_house_sp_fly_ability_slow_fall_cooldown",
+          "comment": "this 'cooldown' field sets the actual amount of ticks for the cooldown, skipping it means no cooldown",
+          "cooldown": 180
+        }
+      ]
+    }
+  },
+  "slow_fall": {
+    "type": "neoorigins:persistent_effect",
+    "effect": "minecraft:slow_falling",
+    "condition": {
+      "type": "neoorigins:cooldown",
+      "power": "t_origins:house_sp/t_house_sp_fly_ability_slow_fall_cooldown",
+      "inverted": true
+    },
+    "toggleable": false
+  },
+  "revoke_respawn": {
+    "comment": "safety: revoke granted powers on respawn",
+    "type": "neoorigins:action_on_event",
+    "event": "respawn",
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_fly"
+        },
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_pool"
+        }
+      ]
+    }
+  },
+  "revoke_loss": {
+    "comment": "safety: revoke granted powers on origin loss",
+    "type": "neoorigins:action_on_event",
+    "event": "respawn",
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_fly"
+        },
+        {
+          "type": "neoorigins:revoke_power",
+          "power": "t_origins:house_sp/t_house_sp_fly_granted_pool"
+        }
+      ]
+    }
+  }
+}
