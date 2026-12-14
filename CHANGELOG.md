@@ -1,3 +1,8 @@
+# 1.1.0
+
+Add House Spirit
+
+
 # 1.0.1
 
 Fix invulnerability on several existing origins, which were accidentally invulnerable to all damage.
