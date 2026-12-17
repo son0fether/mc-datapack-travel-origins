@@ -1,7 +1,7 @@
 {
   "type": "neoorigins:multiple",
   "name": "Better Flight",
-  "description": "Ascended and Apex House Spirits can fly for longer and higher. Double-jump to use creative flight that stops working a certain height above the ground. Has about 15 seconds of charge. Can be toggled off.",
+  "description": "Ascended and Apex House Spirits can fly for longer and higher. Double-jump to use creative flight that stops working a certain height above the ground or fluids. Has about 15 seconds of charge. [Can be toggled off.]",
   "fly_pool": {
     "type": "neoorigins:resource",
     "max": 300,
@@ -26,129 +26,9 @@
           "compare_to": 0
         },
         {
-          "type": "neoorigins:or",
-          "conditions": [
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -1
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -2
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -3
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -4
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -5
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -6
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -7
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -8
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -9
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -10
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -11
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -12
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -13
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -14
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -15
-              }
-            }
-          ]
+          "type": "neoorigins:close_to_ground",
+          "distance": 15,
+          "include_fluid": true
         }
       ]
     }
@@ -179,105 +59,9 @@
     "type": "neoorigins:persistent_effect",
     "effect": "minecraft:slow_falling",
     "condition": {
-      "type": "neoorigins:or",
-      "conditions": [
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -1
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -2
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -3
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -4
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -5
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -6
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -7
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -8
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -9
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -10
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -11
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -12
-          }
-        }
-      ]
+      "type": "neoorigins:close_to_ground",
+      "distance": 12,
+      "include_fluid": true
     },
     "toggleable": false
   }

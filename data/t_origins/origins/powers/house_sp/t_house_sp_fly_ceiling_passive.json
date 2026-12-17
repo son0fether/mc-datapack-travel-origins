@@ -1,7 +1,7 @@
 {
   "type": "neoorigins:multiple",
   "name": "Brief Flight",
-  "description": "Double-jump to use creative flight that stops working a certain height above the ground (not fluids). Has about 10 seconds of charge. Can be toggled off.",
+  "description": "Double-jump to use creative flight that stops working a certain height above the ground or fluids. Has about 10 seconds of charge. [Can be toggled off in case some other ability needs the double-jump.]",
   "fly_pool": {
     "type": "neoorigins:resource",
     "max": 200,
@@ -26,89 +26,9 @@
           "compare_to": 0
         },
         {
-          "type": "neoorigins:or",
-          "conditions": [
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -1
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -2
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -3
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -4
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -5
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -6
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -7
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -8
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -9
-              }
-            },
-            {
-              "type": "neoorigins:block_collision",
-              "block_condition": {
-                "type": "neoorigins:offset",
-                "condition": { "type": "neoorigins:movement_blocking" },
-                "y": -10
-              }
-            }
-          ]
+          "type": "neoorigins:close_to_ground",
+          "distance": 10,
+          "include_fluid": true
         }
       ]
     }
@@ -140,65 +60,9 @@
     "type": "neoorigins:persistent_effect",
     "effect": "minecraft:slow_falling",
     "condition": {
-      "type": "neoorigins:or",
-      "conditions": [
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -1
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -2
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -3
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -4
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -5
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -6
-          }
-        },
-        {
-          "type": "neoorigins:block_collision",
-          "block_condition": {
-            "type": "neoorigins:offset",
-            "condition": { "type": "neoorigins:movement_blocking" },
-            "y": -7
-          }
-        }
-      ]
+      "type": "neoorigins:close_to_ground",
+      "distance": 7,
+      "include_fluid": true
     },
     "toggleable": false
   }
