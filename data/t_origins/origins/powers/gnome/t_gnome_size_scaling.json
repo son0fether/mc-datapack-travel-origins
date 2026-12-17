@@ -1,8 +1,8 @@
 {
-  "type": "neoorigins:attribute_modifier",
+  "type": "neoorigins:size_scaling",
   "name": "Short",
-  "description": "Gnomes are just under 1 block tall.",
-  "attribute": "minecraft:generic.scale",
-  "amount": -0.5,
-  "operation": "add_value"
+  "description": "Gnomes are just under 1 block tall. Slightly decreased reach (4 blocks vs 5).",
+  "scale": 0.5,
+  "modify_reach": false,
+  "reach_bonus": -1
 }

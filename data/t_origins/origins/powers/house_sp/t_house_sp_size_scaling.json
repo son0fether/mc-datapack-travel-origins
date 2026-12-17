@@ -1,8 +1,8 @@
 {
   "type": "neoorigins:size_scaling",
   "name": "Short",
-  "description": "House Spirits are less than 1 block tall. Slightly decreased reach.",
+  "description": "House Spirits are less than 1 block tall. Marginally decreased reach (3.5 blocks vs 5).",
   "scale": 0.4,
   "modify_reach": false,
-  "reach_bonus": -1
+  "reach_bonus": -1.5
 }
