@@ -1,3 +1,14 @@
+# 1.1.1
+
+Set reach increases and decreases properly for size-changed origins
+* Ogre +1
+* Deep Dwarf 0 (human reach)
+* Gnome -1
+* House Spirit -1.5
+
+Update flight power for house spirit to work above fluids, using new close_to_ground
+
+
 # 1.1.0
 
 Add House Spirit
