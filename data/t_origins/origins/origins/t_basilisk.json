@@ -1,7 +1,7 @@
 {
   "name": "Basilisk",
   "description": {
-    "text": "Reptilian humanoids with a stun a attack and an affinity for shores and swamps. With or without legs, whatever you want to imagine. Weak in snowy biomes. Slimes won't hurt them on purpose. TODO evolutions"
+    "text": "Reptilian humanoids with a stun a attack and an affinity for shores and swamps. With or without legs, whatever you want to imagine. Weak in snowy biomes. Slimes won't hurt them on purpose."
   },
   "icon": "minecraft:turtle_scute",
   "impact": "low",
