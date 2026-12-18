@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Water Walk Toggle",
+  "description": "HIDDEN: When active, Basilsk walks on water.",
+  "default": false
+}

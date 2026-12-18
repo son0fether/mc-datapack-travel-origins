@@ -1,0 +1,17 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Slick Skin",
+  "description": "Basilisks are mostly unimpeded by water, soul sand, and other slowing terrain.",
+  "water": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:water_movement_efficiency",
+    "amount": 0.9,
+    "operation": "add_value"
+  },
+  "blocks": {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:movement_efficiency",
+    "amount": 0.8,
+    "operation": "add_value"
+  }
+}

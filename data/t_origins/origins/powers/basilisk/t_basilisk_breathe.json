@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:breath_in_fluid",
+  "name": "Slower Oxygen Use",
+  "description": "Basilisks hold their breath longer underwater.",
+  "fluid": "water",
+  "air_loss_per_second": 10
+}

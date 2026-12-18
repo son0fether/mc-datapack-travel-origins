@@ -1,0 +1,39 @@
+{
+  "type": "neoorigins:persistent_effect",
+  "name": "Weak in the Cold",
+  "description": "Basilisks have Weakness when outdoors or underwater in snowy biomes.",
+  "toggleable": false,
+  "show_icon": true,
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:or",
+        "conditions": [
+          {
+            "type": "neoorigins:exposed_to_sky",
+            "at": "eyes"
+          },
+          {
+            "type": "neoorigins:submerged_in",
+            "at": "head",
+            "fluid": "water"
+          }
+        ]
+      },
+      {
+        "comment": "A 'snowy' biome is usually a temperature of -0.2 or lower (down to -1), but Snowy Beach is 0.05. Windswept biomes (not snowy) are 0.2, so this isn't all 'cold' biomes.",
+        "type": "neoorigins:biome",
+        "condition": {
+          "type": "neoorigins:temperature",
+          "comparison": "<",
+          "compare_to": 0.15
+        }
+      }
+    ]
+  },
+  "effect": "minecraft:weakness",
+  "amplifier": 0,
+  "ambient": true,
+  "show_particles": false
+}

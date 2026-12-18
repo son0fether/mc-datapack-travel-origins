@@ -1,0 +1,67 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Apex Stun",
+  "description": "Apex Basilisks can stun enemies at a higher range (8 blocks) with less hunger cost. Enemies with a helmet receive only a mild stun.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ender_eye",
+  "cooldown_ticks": 240,
+  "hunger_cost": 3,
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:area_of_effect",
+        "radius": 8.0,
+        "include_source": false,
+        "entity_action": {
+          "type": "neoorigins:if_else",
+          "condition": {
+            "comment": "TODO target action?",
+            "type": "neoorigins:equipped_item",
+            "equipment_slot": "head"
+          },
+          "if_action": {
+            "type": "neoorigins:and",
+            "actions": [
+              {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:weakness",
+                "duration": 100,
+                "amplifier": 0
+              },
+              {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:slowness",
+                "duration": 100,
+                "amplifier": 2
+              }
+            ]
+          },
+          "else_action": {
+            "type": "neoorigins:and",
+            "actions": [
+              {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:weakness",
+                "duration": 140,
+                "amplifier": 1
+              },
+              {
+                "type": "neoorigins:apply_effect",
+                "effect": "minecraft:slowness",
+                "duration": 140,
+                "amplifier": 4
+              }
+            ]
+          }
+        }
+      },
+      {
+        "type": "neoorigins:play_sound",
+        "sound": "minecraft:block.note_block.bass",
+        "volume": 1.0,
+        "pitch": 1.4
+      }
+    ]
+  }
+}

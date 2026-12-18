@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:breath_in_fluid",
+  "name": "Ascended Oxygen Use",
+  "description": "Improved breath control for spending longer underwater.",
+  "fluid": "water",
+  "air_loss_per_second": 6
+}

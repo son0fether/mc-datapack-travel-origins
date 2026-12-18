@@ -1,0 +1,47 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Walk on Water",
+  "description": "Basilisks can walk on shallow water if they choose. (Up to 8 blocks deep.) Shift to sink. Can also be toggled.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:chainmail_boots",
+  "cooldown_ticks": 10,
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:basilisk/t_basilisk_water_walk_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:basilisk/t_basilisk_water_walk_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 0.7
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:basilisk/t_basilisk_water_walk_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.5
+        }
+      ]
+    }
+  }
+}

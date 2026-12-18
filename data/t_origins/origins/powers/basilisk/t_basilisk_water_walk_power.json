@@ -1,0 +1,39 @@
+{
+  "type": "neoorigins:walk_on_fluid",
+  "hidden": true,
+  "name": "HIDDEN Water walking",
+  "description": "HIDDEN When active, can walk in shallow water. Cancels itself when in a fluid in order to prevent getting stuck. Does not work if fall distance is > 3, to avoid fall damage (and doesn't make sense).",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:power_active",
+        "power": "t_origins:basilisk/t_basilisk_water_walk_toggle"
+      },
+      {
+        "type": "neoorigins:close_to_ground",
+        "distance": 8
+      },
+      {
+        "type": "neoorigins:fall_distance",
+        "comparison": "<",
+        "compare_to": 2.9
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:sneaking"
+        }
+      },
+      {
+        "comment": "Without this, water is treated as solid blocks while you're in it, locking the player in place",
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:submerged_in",
+          "at": "feet"
+        }
+      }
+    ]
+  },
+  "fluid": "water"
+}

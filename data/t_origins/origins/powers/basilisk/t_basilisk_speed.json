@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Swift Footed",
+  "description": "Basilisks move 10% more quickly than humans.",
+  "attribute": "minecraft:movement_speed",
+  "amount": 0.1,
+  "operation": "add_multiplied_base"
+}

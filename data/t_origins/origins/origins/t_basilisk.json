@@ -1,0 +1,77 @@
+{
+  "name": "Basilisk",
+  "description": {
+    "text": "Reptilian humanoids with a stun a attack and an affinity for shores and swamps. With or without legs, whatever you want to imagine. Weak in snowy biomes. Slimes won't hurt them on purpose. TODO evolutions"
+  },
+  "icon": "minecraft:turtle_scute",
+  "impact": "low",
+  "order": 0,
+  "powers": [
+    "t_origins:basilisk/t_basilisk_stun_ability",
+    "t_origins:basilisk/t_basilisk_water_walk_ability",
+    "t_origins:basilisk/t_basilisk_water_walk_toggle",
+    "t_origins:basilisk/t_basilisk_water_walk_power",
+    "t_origins:basilisk/t_basilisk_move_efficiency",
+    "t_origins:basilisk/t_basilisk_speed",
+    "t_origins:basilisk/t_basilisk_breathe",
+    "t_origins:basilisk/t_basilisk_weak_cold",
+    "t_origins:basilisk/t_basilisk_slime_friendly",
+    "t_origins:basilisk/t_basilisk_base_health"
+  ],
+  "comments": [
+    "An aquatic origin that lives at the surface of the water, not underwater, with one notable power.",
+    "Negatives:",
+    "1. 8 hp - 1.5 pt",
+    "1. Weakness outdoors or underwater in cold biomes - 0.5 pt",
+    "Positives:",
+    "1. Area stun attack, costs hunger, less useful against armored opponents - 1 pt",
+    "2. Smooth movement of walking on and in water, with safeguards, longer water breathing - 1 pt together",
+    "3. 10% movement bonus, mostly normal speed on soul sand - 1 pt together",
+    "4. Not attacked intentionally by slimes - 0 pt, just cute",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "This origin has less obvious 'what could be changed to balance with human' choices than others.",
+    "The base hp could drop to 8.5 or 8 for even balance with human, but that feels rough in the early days.",
+    "It could have 8 hp and start with a bow and arrows, but then it would be fairly high power early on and less so later.",
+    "Also if the player died and lost their bow it would be really rough for them.",
+    "Instead I've left it fairly even at the start and slightly more powerful than human once they have good gear.",
+    "That power curves aligns with origins having evolutions and getting more powerful later, so it fits with others."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:basilisk/evo/t_basilisk_2_ascended_movement",
+        "t_origins:basilisk/evo/t_basilisk_2_ascended_breathe",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp",
+        "t_origins:basilisk/t_basilisk_speed",
+        "t_origins:basilisk/t_basilisk_breathe"
+      ]
+    },
+    {
+      "comment": "Removes and re-adds water walk to keep the skill slot keys the same",
+      "tier": 3,
+      "add": [
+        "t_origins:basilisk/evo/t_basilisk_3_apex_stun_ability",
+        "t_origins:basilisk/t_basilisk_water_walk_ability",
+        "t_origins:all_evo/t_all_3_apex_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:basilisk/t_basilisk_stun_ability",
+        "t_origins:basilisk/t_basilisk_water_walk_ability"
+      ]
+    }
+  ]
+}

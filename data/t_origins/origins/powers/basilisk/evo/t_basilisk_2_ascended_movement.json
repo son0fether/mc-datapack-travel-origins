@@ -1,0 +1,25 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Ascended Swiftness",
+  "description": "Additional movement speed and moderate enhancements to sprint and swim speeds.",
+  "move" : {
+    "type": "neoorigins:attribute_modifier",
+    "attribute": "minecraft:movement_speed",
+    "amount": 0.15,
+    "operation": "add_multiplied_base"
+  },
+  "sprint": {
+    "type": "neoorigins:attribute_modifier",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        { "type": "neoorigins:sprinting" },
+        { "type": "neoorigins:fall_flying", "inverted": true },
+        { "type": "neoorigins:creative_flying", "inverted": true }
+      ]
+    },
+    "attribute": "minecraft:generic.movement_speed",
+    "amount": 0.125,
+    "operation": "add_multiplied_base"
+  }
+}

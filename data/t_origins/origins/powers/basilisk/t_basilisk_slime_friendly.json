@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:mobs_ignore_player",
+  "name": "Swamp Native",
+  "description": "Basilisks are not pursued by Slimes, but can still be hurt by them.",
+  "entity_types": ["minecraft:slime"]
+}
