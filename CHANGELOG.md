@@ -1,3 +1,12 @@
+# 1.2.0
+
+Add Basilisk
+
+Tiny fix to Elf Archer's reach
+
+Removed unused power files made for testing
+
+
 # 1.1.1
 
 Set reach increases and decreases properly for size-changed origins
