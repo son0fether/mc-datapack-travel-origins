@@ -1,6 +1,0 @@
-{
-  "type": "neoorigins:stealth",
-  "name": "Crouch for Invisibility",
-  "description": "A House Spirit can crouch for 5 seconds to become invisible until they stop crouching. Mobs that have noticed you already still attack. Does not show armor, but does show items in hands.",
-  "activation_ticks": 100
-}
