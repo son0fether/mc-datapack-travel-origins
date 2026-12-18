@@ -162,3 +162,8 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
   * https://github.com/CyberDay1/NeoOrigins/issues/181
     * Feature request: close_to_ground
 
+* Basilisk
+  * https://github.com/CyberDay1/NeoOrigins/issues/183
+    * Bug: Waterlogged blocks cause walk_on_fluid to fail
+  * https://github.com/CyberDay1/NeoOrigins/issues/184
+    * Bug: stuck if in water with walk_on_fluid
