@@ -145,6 +145,8 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
     * Feature request: skip totem of undying if death would be canceled, or catch and cancel totem of undying events
   * https://github.com/CyberDay1/NeoOrigins/issues/174
     * Bug: action_on_event + respawn triggers linger after losing power
+  * https://github.com/CyberDay1/NeoOrigins/issues/182
+    * Bug/feature request: 'origin' condition is only usable on self, unlike 'power' and related
 
 * House Spirit
   * https://github.com/CyberDay1/NeoOrigins/issues/176
