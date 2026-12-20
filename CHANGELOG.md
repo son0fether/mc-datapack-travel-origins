@@ -1,3 +1,8 @@
+# 1.3.0
+
+Add Elf Swordmage
+
+
 # 1.2.0
 
 Add Basilisk
