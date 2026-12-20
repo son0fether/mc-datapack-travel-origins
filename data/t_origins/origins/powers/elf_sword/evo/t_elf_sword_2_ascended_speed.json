@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Ascended Swiftness",
+  "description": "Enhanced movement speed.",
+  "attribute": "minecraft:movement_speed",
+  "amount": 0.15,
+  "operation": "add_multiplied_base"
+}

@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Hop Toggle",
+  "description": "HIDDEN: When active, the elf swordmage hop back is allowed to work.",
+  "default": true
+}

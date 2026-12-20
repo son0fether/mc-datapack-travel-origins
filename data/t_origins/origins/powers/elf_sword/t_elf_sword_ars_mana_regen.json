@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "[Ars] Magical Being",
+  "description": "Elf Swordmages have slightly faster regeneration of mana from Ars Nouveau.",
+  "required_mods": ["ars_nouveau"],
+  "attribute": "ars_nouveau:ars_nouveau.perk.mana_regen",
+  "amount": 0.1,
+  "operation": "add_multiplied_base"
+}

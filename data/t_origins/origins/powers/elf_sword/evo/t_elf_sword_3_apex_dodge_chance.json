@@ -1,0 +1,6 @@
+{
+  "type": "neoorigins:dodge_chance",
+  "name": "Apex Dodging",
+  "description": "Improved dodging to 20%, or ~30% without Ars or Iron's.",
+  "chance": 0.2
+}

@@ -1,0 +1,47 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Hop Ability Toggle",
+  "description": "When disabled, the right-click hop ability won't happen.",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:iron_sword",
+  "cooldown_ticks": 10,
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:elf_sword/t_elf_sword_hop_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:elf_sword/t_elf_sword_hop_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 0.3
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:elf_sword/t_elf_sword_hop_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.4
+        }
+      ]
+    }
+  }
+}

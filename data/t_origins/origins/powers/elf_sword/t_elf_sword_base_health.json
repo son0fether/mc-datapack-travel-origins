@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Slim Frame",
+  "description": "Elves have only 9 hearts.",
+  "attribute": "minecraft:max_health",
+  "amount": -2.0,
+  "operation": "add_value"
+}

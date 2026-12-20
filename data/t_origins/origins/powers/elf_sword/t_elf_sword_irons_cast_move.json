@@ -1,0 +1,9 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "[Iron's] Casting Practice",
+  "description": "Elf Swordmages can move slightly more quickly while casting spells from Iron's Spells and Spellbooks.",
+  "required_mods": ["irons_spellbooks"],
+  "attribute": "irons_spellbooks:casting_movespeed",
+  "amount": 0.1,
+  "operation": "add_multiplied_base"
+}

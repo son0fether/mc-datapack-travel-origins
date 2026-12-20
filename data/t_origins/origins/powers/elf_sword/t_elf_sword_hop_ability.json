@@ -1,0 +1,66 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Right-Click Weapon to Hop Back",
+  "description": "When an Elf Swordmage is standing on the ground and holding a weapon, they can right-click to hop backward. Can be toggled off. Being slightly short helps with hopping backward in an enclosed space. TODO toggle condition TODO fix values after bugfix",
+  "cooldown_ticks": 5,
+  "cooldown_icon": "minecraft:iron_sword",
+  "always_show_icon": true,
+  "key": "key.use",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:power_active",
+        "power": "t_origins:elf_sword/t_elf_sword_hop_toggle"
+      },
+      {
+        "type": "neoorigins:on_ground"
+      },
+      {
+        "type": "neoorigins:equipped_item",
+        "equipment_slot": "mainhand",
+        "item_condition": { "tag": "t_origins:elf_sword_melee_weapon" }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:equipped_item",
+          "equipment_slot": "mainhand",
+          "item_condition": { "tag": "t_origins:elf_sword_melee_weapon_hop_deny" }
+        }
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:add_velocity",
+        "space": "local_horizontal_normalized",
+        "comment_space": "space: local means +z is forward, _horizontal ignores looking up vs down, _normalized ignores base vector",
+        "set": false,
+        "comment_z_y": "should hop back 2 spaces, over a gap, under 2-block tall roof.",
+        "comment_bug": "TODO redo numbers after bugfix, plans: z -0.63, y 0.175 for skill key, z -1.15, y 0.3 for minecraft use key",
+        "z": -1.15,
+        "y": 0.3
+      },
+      {
+        "comment": "cancel the movement if they're still moving, e.g. on ice, but not if they're still in the air",
+        "type": "neoorigins:delay",
+        "ticks": 10,
+        "action": {
+          "type": "neoorigins:if_else",
+          "condition": {
+            "type": "neoorigins:on_ground"
+          },
+          "if_action": {
+            "type": "neoorigins:add_velocity",
+            "space": "local_horizontal_normalized",
+            "set": true,
+            "z": 0
+          }
+        }
+      }
+    ]
+  }
+}

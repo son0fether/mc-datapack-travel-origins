@@ -1,16 +1,29 @@
 # mc-datapack-travel-origins
 Minecraft Datapack "Travel Origins for Neo Origins"
 
+See full description on Modrinth:
+https://modrinth.com/datapack/travel-origins
+
+The source code is available on GitHub:
+https://github.com/son0fether/mc-datapack-travel-origins
+
+I've made this so that people can have fun.
+I'm not really aiming for fame or anything.
+The code is all under MIT license.
+Go nuts copying this.
+Some credit would be nice, but if people are having fun, that's the main thing.
+- son0fether
+
 
 # Configuration Options
 
-## Tags
+## Entity_Type Tags
 
 Obviously there are a lot of mods with additional mobs, some of which would be appropriate for the entity_type tags below.
 I haven't added any modded entities yet, but I'll update here when I do.
 
 
-## Tag: Nosferatu Vampire's Blood Drain
+### Entity_Type Tag: Nosferatu Vampire's Blood Drain
 
 Nosferatu Vampires can drain blood from non-undead mobs.
 
@@ -22,7 +35,7 @@ These entities are identified by a tag: #t_origins:vampire_no_drain
 Any modded non-undead entity with fast hp regen would probably be appropriate to block, but that should be rare.
 
 
-## Tag: Nosferatu Vampire's Hypnosis
+### Entity_Type Tag: Nosferatu Vampire's Hypnosis
 
 Nosferatu Vampires can hypnotize "human-like" entities, giving them Slow and Weakness.
 These entities also provide a better amount of blood when drained (5 per point of damage vs 2 per point of damage).
@@ -34,7 +47,7 @@ Anything that wears clothes, talks or uses tools and isn't too mystic or too pow
 Good examples for "too mystic" and "too powerful" would be Siren and Cyclops respectively from Ice and Fire.
 
 
-## Adding Mobs to Entity_Type Tags
+### Adding Mobs to Entity_Type Tags
 
 Feel free to add entities yourself, using a local data pack.
 Copy the json file from data/t_origins/tags/entity_type/ into your own data pack at the same location.
@@ -46,6 +59,35 @@ Put it in the /datapacks folder and then pick go to the menu option for Resource
 You can also file a pull request to this pack (apologies if I don't notice) or put up a compat data pack.
 
 If you're making a modpack, I recommend the Global Packs mod for forcing the loading of specific datapacks.
+
+
+## Item Tags
+
+Similarly, there are plenty of mods that add items.
+I haven't added any modded item yet, but I'll update here when I do.
+
+
+### Item Tag: Elf Swordmage's Hop Back and Apex Damage
+
+The Elf Swordmage's hop back ability is condiitoned on 'holding a melee weapon'.
+So is the +2 damage at Apex evolution.
+
+These items are identified by a tag: #t_origins:elf_sword_melee_weapon
+
+There are a few broad tags included, such as '#c:/tools/melee_weapon' and 'minecraft:swords'.
+Add additional items to that tag as needed.
+
+There is also a deny tag for the hop ability: #t_origins:elf_sword_melee_weapon_hop_deny
+
+If there's a weapon where the hop back clashes with a right-click ability, use the deny tag to block an item that's in that tag.
+You can also simply toggle the ability off.
+The deny tag doesn't alter the apex +2 damage.
+
+
+### Adding Mobs to Item Tags
+
+See the entity_type tags instructions above.
+Copy the json file from data/t_origins/tags/item/ into your own data pack at the same location.
 
 
 # Design Choices for Origins
@@ -167,3 +209,9 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
     * Bug: Waterlogged blocks cause walk_on_fluid to fail
   * https://github.com/CyberDay1/NeoOrigins/issues/184
     * Bug: stuck if in water with walk_on_fluid
+
+* Elf Swordmage
+  * https://github.com/CyberDay1/NeoOrigins/issues/185
+    * Bug: powers disabled by 'required_mods' still show as unparsed powers in the origin view
+  * https://github.com/CyberDay1/NeoOrigins/issues/186
+    * Bug: 'add_velocity' gives less velocity when using a Minecraft keybind

@@ -1,0 +1,23 @@
+{
+  "type": "neoorigins:dodge_chance",
+  "name": "Extra Dodge Chance",
+  "description": "If neither Iron's nor Ars is installed, Elf Swordmages have ~10% more dodge chance.",
+  "condition": {
+    "type": "neoorigins:not",
+    "condition": {
+      "type": "neoorigins:or",
+      "conditions": [
+        {
+          "type": "neoorigins:power",
+          "power": "t_origins:elf_sword/t_elf_sword_ars_mana_regen"
+        },
+        {
+          "type": "neoorigins:power",
+          "power": "t_origins:elf_sword/t_elf_sword_irons_cast_move"
+        }
+      ]
+    }
+  },
+  "chance": 0.1,
+  "teleport": false
+}
