@@ -1,7 +1,7 @@
 {
   "type": "neoorigins:active_ability",
   "name": "Right-Click Weapon to Hop Back",
-  "description": "When an Elf Swordmage is standing on the ground and holding a weapon, they can right-click to hop backward. Can be toggled off. Being slightly short helps with hopping backward in an enclosed space. TODO toggle condition TODO fix values after bugfix",
+  "description": "When an Elf Swordmage is standing on the ground and holding a weapon, they can right-click to hop backward. Can be toggled off. Being slightly short helps with hopping backward in an enclosed space. TODO toggle condition",
   "cooldown_ticks": 5,
   "cooldown_icon": "minecraft:iron_sword",
   "always_show_icon": true,
@@ -40,9 +40,9 @@
         "comment_space": "space: local means +z is forward, _horizontal ignores looking up vs down, _normalized ignores base vector",
         "set": false,
         "comment_z_y": "should hop back 2 spaces, over a gap, under 2-block tall roof.",
-        "comment_bug": "TODO redo numbers after bugfix, plans: z -0.63, y 0.175 for skill key, z -1.15, y 0.3 for minecraft use key",
-        "z": -1.15,
-        "y": 0.3
+        "comment_bug": "3.0.1 bugfix: was z -1.15, y 0.3 before 3.0.1",
+        "z": -0.6,
+        "y": 0.2
       },
       {
         "comment": "cancel the movement if they're still moving, e.g. on ice, but not if they're still in the air",
