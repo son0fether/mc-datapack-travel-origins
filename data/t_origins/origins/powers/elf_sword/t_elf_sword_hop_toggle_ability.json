@@ -1,9 +1,9 @@
 {
   "type": "neoorigins:active_ability",
   "name": "Hop Ability Toggle",
-  "description": "When disabled, the right-click hop ability won't happen.",
+  "description": "When disabled, the right-click hop ability won't happen. (The skill slot ability will still work.)",
   "always_show_icon": true,
-  "cooldown_icon": "minecraft:iron_sword",
+  "cooldown_icon": "minecraft:barrier",
   "cooldown_ticks": 10,
   "entity_action": {
     "type": "neoorigins:if_else",

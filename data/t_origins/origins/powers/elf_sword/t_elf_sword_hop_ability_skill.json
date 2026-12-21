@@ -1,0 +1,76 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Hop Back With Skill Key",
+  "description": "This origin also includes a skill key for the hop in case it's more natural for some players or with some weapons. [The toggle and the weapon exclude tag does not apply to this.]",
+  "cooldown_ticks": 5,
+  "cooldown_icon": "minecraft:iron_sword",
+  "always_show_icon": true,
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:on_ground"
+      },
+      {
+        "type": "neoorigins:equipped_item",
+        "equipment_slot": "mainhand",
+        "item_condition": {
+          "type": "neoorigins:and",
+          "conditions": [
+            { "tag": "t_origins:elf_sword_melee_weapon" },
+            {
+              "type": "neoorigins:not",
+              "condition": { "tag": "t_origins:elf_sword_melee_weapon_exclude" }
+            }
+          ]
+        }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:equipped_item",
+          "equipment_slot": "offhand",
+          "comment": "no check of elf_sword_hop_prevent_exclude here",
+          "item_condition": { "tag": "t_origins:elf_sword_hop_prevent" }
+        }
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:trigger_cooldown",
+        "power": "t_origins:elf_sword/t_elf_sword_hop_ability_use",
+        "cooldown": 5
+      },
+      {
+        "type": "neoorigins:add_velocity",
+        "space": "local_horizontal_normalized",
+        "comment_space": "space: local means +z is forward, _horizontal ignores looking up vs down, _normalized ignores base vector",
+        "set": false,
+        "comment_z_y": "should hop back 2 spaces, over a gap, under 2-block tall roof.",
+        "comment_bug": "3.0.1 bugfix: was z -1.15, y 0.3 before 3.0.1",
+        "z": -0.6,
+        "y": 0.2
+      },
+      {
+        "comment": "cancel the movement if they're still moving, e.g. on ice, but not if they're still in the air",
+        "type": "neoorigins:delay",
+        "ticks": 10,
+        "action": {
+          "type": "neoorigins:if_else",
+          "condition": {
+            "type": "neoorigins:on_ground"
+          },
+          "if_action": {
+            "type": "neoorigins:add_velocity",
+            "space": "local_horizontal_normalized",
+            "set": true,
+            "z": 0
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,13 +1,14 @@
 {
   "name": "Elf Swordmage",
   "description": {
-    "text": "Elegant humanoids with good eyesight and a flair for swordplay. They can hop backwards out of danger. They dodge some attacks. They have some bonuses for Iron's and Ars if those are installed, or some extra dodge chance if not. Slightly shorter than humans."
+    "text": "Elegant humanoids with good eyesight and a flair for swordplay. They can hop backwards out of danger. They also automatically dodge some attacks. If Iron's or Ars are installed, they get some bonuses for them, or some extra automatic dodge chance if not. Slightly shorter than humans."
   },
   "icon": "minecraft:diamond_sword",
   "impact": "low",
   "order": 0,
   "powers": [
-    "t_origins:elf_sword/t_elf_sword_hop_ability",
+    "t_origins:elf_sword/t_elf_sword_hop_ability_use",
+    "t_origins:elf_sword/t_elf_sword_hop_ability_skill",
     "t_origins:elf_sword/t_elf_sword_hop_toggle_ability",
     "t_origins:elf_sword/t_elf_sword_hop_toggle",
     "t_origins:elf_sword/t_elf_sword_ars_mana_regen",

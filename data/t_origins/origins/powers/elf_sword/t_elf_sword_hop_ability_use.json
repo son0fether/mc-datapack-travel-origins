@@ -1,10 +1,8 @@
 {
   "type": "neoorigins:active_ability",
   "name": "Right-Click Weapon to Hop Back",
-  "description": "When an Elf Swordmage is standing on the ground and holding a weapon, they can right-click to hop backward. Can be toggled off. Being slightly short helps with hopping backward in an enclosed space. TODO toggle condition",
+  "description": "An Elf Swordmage can right-click to hop backward out of danger. They must be standing on the ground, holding a weapon, and not holding a shield. Can be toggled off. [There are tags for 'weapon' and 'shield', plus exclude tags.]",
   "cooldown_ticks": 5,
-  "cooldown_icon": "minecraft:iron_sword",
-  "always_show_icon": true,
   "key": "key.use",
   "condition": {
     "type": "neoorigins:and",
@@ -19,14 +17,32 @@
       {
         "type": "neoorigins:equipped_item",
         "equipment_slot": "mainhand",
-        "item_condition": { "tag": "t_origins:elf_sword_melee_weapon" }
+        "item_condition": {
+          "type": "neoorigins:and",
+          "conditions": [
+            { "tag": "t_origins:elf_sword_melee_weapon" },
+            {
+              "type": "neoorigins:not",
+              "condition": { "tag": "t_origins:elf_sword_melee_weapon_exclude" }
+            }
+          ]
+        }
       },
       {
         "type": "neoorigins:not",
         "condition": {
           "type": "neoorigins:equipped_item",
-          "equipment_slot": "mainhand",
-          "item_condition": { "tag": "t_origins:elf_sword_melee_weapon_hop_deny" }
+          "equipment_slot": "offhand",
+          "item_condition": {
+            "type": "neoorigins:and",
+            "conditions": [
+              { "tag": "t_origins:elf_sword_hop_prevent" },
+              {
+                "type": "neoorigins:not",
+                "condition": { "tag": "t_origins:elf_sword_hop_prevent_exclude" }
+              }
+            ]
+          }
         }
       }
     ]
@@ -34,6 +50,11 @@
   "entity_action": {
     "type": "neoorigins:and",
     "actions": [
+      {
+        "type": "neoorigins:trigger_cooldown",
+        "power": "t_origins:elf_sword/t_elf_sword_hop_ability_skill",
+        "cooldown": 5
+      },
       {
         "type": "neoorigins:add_velocity",
         "space": "local_horizontal_normalized",
