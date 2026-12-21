@@ -59,9 +59,21 @@
     "type": "neoorigins:persistent_effect",
     "effect": "minecraft:slow_falling",
     "condition": {
-      "type": "neoorigins:close_to_ground",
-      "distance": 12,
-      "include_fluid": true
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:close_to_ground",
+          "distance": 12,
+          "include_fluid": true
+        },
+        {
+          "comment": "cancel the slow fall while using an elytra, since that gets awkward",
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:fall_flying"
+          }
+        }
+      ]
     },
     "toggleable": false
   }
