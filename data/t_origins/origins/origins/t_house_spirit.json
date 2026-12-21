@@ -6,7 +6,6 @@
   "icon": "minecraft:milk_bucket",
   "impact": "medium",
   "order": 0,
-  "TODO_add": "t_origins:house_sp/t_house_sp_fly_ability",
   "powers": [
     "t_origins:house_sp/t_house_sp_item_magnetism",
     "t_origins:house_sp/t_house_sp_fly_ceiling_passive",
