@@ -24,14 +24,6 @@
         "condition": {
           "type": "neoorigins:sneaking"
         }
-      },
-      {
-        "comment": "Without this, water is treated as solid blocks while you're in it, locking the player in place",
-        "type": "neoorigins:not",
-        "condition": {
-          "type": "neoorigins:submerged_in",
-          "at": "feet"
-        }
       }
     ]
   },
