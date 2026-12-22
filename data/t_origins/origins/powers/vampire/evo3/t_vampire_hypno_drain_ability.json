@@ -11,6 +11,7 @@
     "block": false,
     "entity": true,
     "shape_type": "outline",
+    "stop_at_hit": true,
     "bientity_action": {
 
       "type": "neoorigins:if_else",

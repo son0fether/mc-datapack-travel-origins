@@ -16,6 +16,7 @@
     "type": "neoorigins:raycast",
     "distance": 5.0,
     "shape_type": "outline",
+    "stop_at_hit": true,
     "block_action": {
       "type": "neoorigins:grow"
     }
