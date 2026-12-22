@@ -6,7 +6,7 @@
     "comment": "intentionally not using the 'deny' tag for this, as weapons with right-click abilities should still get +2 damage",
     "type": "neoorigins:equipped_item",
     "equipment_slot": "mainhand",
-    "item_condition": { "tag": "t_origins:elf_sword_hop_weapon" }
+    "item_condition": { "tag": "t_origins:elf_sword_melee_weapon" }
   },
   "attribute": "minecraft:attack_damage",
   "amount": 2.0,
