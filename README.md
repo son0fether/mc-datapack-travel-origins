@@ -67,21 +67,31 @@ Similarly, there are plenty of mods that add items.
 I haven't added any modded item yet, but I'll update here when I do.
 
 
-### Item Tag: Elf Swordmage's Hop Back and Apex Damage
+### Item Tags: Elf Swordmage's Hop Back and Apex Damage
 
 The Elf Swordmage's hop back ability is condiitoned on 'holding a melee weapon'.
 So is the +2 damage at Apex evolution.
 
 These items are identified by a tag: #t_origins:elf_sword_melee_weapon
 
+There is also a tag to exclude items if needed: #t_origins:elf_sword_melee_weapon_exclude
+
+The apex +2 damage and the skill key trigger for the hop back don't check the exclude tag, just the right-click hop.
+
 There are a few broad tags included, such as '#c:/tools/melee_weapon' and 'minecraft:swords'.
 Add additional items to that tag as needed.
 
-There is also a deny tag for the hop ability: #t_origins:elf_sword_melee_weapon_hop_deny
-
-If there's a weapon where the hop back clashes with a right-click ability, use the deny tag to block an item that's in that tag.
+If there's a weapon where the hop back clashes with a right-click ability, use the exclude tag to block an item that's in that tag.
 You can also simply toggle the ability off.
-The deny tag doesn't alter the apex +2 damage.
+
+
+### Item Tags: Elf Swordmage's Hop Back and Apex Damage
+
+The Elf Swordmage's hop back ability is condiitoned on 'not holding a shield'.
+
+These items are identified by a tag: #t_origins:elf_sword_hop_prevent
+
+There is also a tag to exclude items if needed: #t_origins:elf_sword_hop_prevent_exclude
 
 
 ### Adding Mobs to Item Tags
