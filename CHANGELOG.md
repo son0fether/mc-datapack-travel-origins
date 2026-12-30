@@ -1,3 +1,18 @@
+# 1.4.0
+
+Add Snow Sylph
+
+Update raycasts with stop_at_hit for Neo Origins v3.x.x
+
+Update Elf Swordmage after bugfix in add_velocity
+
+Update Elf Swordmage hop key
+
+Use new tags for Elf Swordmage
+
+Remove workaround in walk_on_fluid for Basilisk that's not needed after bugfix
+
+
 # 1.3.0
 
 Add Elf Swordmage
