@@ -1,0 +1,47 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Frost Walk",
+  "description": "Snow Sylphs can walk on water, leaving frosted ice. This costs ice power when moving. [Keybind is only to toggle it off. Resets automatically when waking up.]",
+  "always_show_icon": true,
+  "cooldown_icon": "minecraft:ice",
+  "cooldown_ticks": 10,
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:power_active",
+      "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle"
+    },
+    "if_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle",
+          "value": false
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 0.6
+        }
+      ]
+    },
+    "else_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:toggle",
+          "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle",
+          "value": true
+        },
+        {
+          "type": "neoorigins:play_sound",
+          "sound": "minecraft:block.note_block.bass",
+          "volume": 0.5,
+          "pitch": 1.6
+        }
+      ]
+    }
+  }
+}

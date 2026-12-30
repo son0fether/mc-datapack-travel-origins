@@ -1,0 +1,119 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN Frost Walk",
+  "description": "HIDDEN Snow Sylphs can walk on water, leaving frosted ice. This takes ice power and can be toggled off.",
+  "water_walk": {
+    "type": "neoorigins:walk_on_fluid",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:power_active",
+          "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle"
+        },
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:sneaking"
+          }
+        },
+        {
+          "type": "neoorigins:resource",
+          "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+          "comparison": ">",
+          "compare_to": 10
+        }
+      ]
+    },
+    "fluid": "water"
+  },
+  "convert_blocks": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:power_active",
+          "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle"
+        },
+        {
+          "type": "neoorigins:on_block",
+          "block_condition": {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:block",
+                "block": "minecraft:water"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "interval": 10,
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:offset",
+          "y": -1,
+          "action": {
+            "type": "neoorigins:transform_block",
+            "from": "minecraft:water",
+            "to": "minecraft:frosted_ice"
+          }
+        }
+      ]
+    }
+  },
+  "cost": {
+    "type": "neoorigins:condition_passive",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:power_active",
+          "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle"
+        },
+        {
+          "type": "neoorigins:moving"
+        },
+        {
+          "type": "neoorigins:on_block",
+          "block_condition": {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:block",
+                "block": "minecraft:water"
+              },
+              {
+                "type": "neoorigins:block",
+                "block": "minecraft:frosted_ice"
+              }
+            ]
+          }
+        },
+        {
+          "type": "neoorigins:resource",
+          "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+          "comparison": ">",
+          "compare_to": 0
+        }
+      ]
+    },
+    "interval": 20,
+    "entity_action": {
+      "type": "neoorigins:and",
+      "actions": [
+        {
+          "type": "neoorigins:change_resource",
+          "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+          "operation": "add",
+          "change": -25
+        }
+      ]
+    }
+  }
+}

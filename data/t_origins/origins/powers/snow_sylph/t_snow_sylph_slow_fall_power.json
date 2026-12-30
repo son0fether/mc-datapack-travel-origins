@@ -1,0 +1,39 @@
+{
+  "type": "neoorigins:multiple",
+  "hidden": true,
+  "name": "HIDDEN Snowfall",
+  "description": "HIDDEN Snow Sylphs fall slowly. This can be toggled off. They also take less fall damage, if they take any.",
+  "slow_fall": {
+    "type": "neoorigins:persistent_effect",
+    "effect": "minecraft:slow_falling",
+    "condition": {
+      "type": "neoorigins:and",
+      "conditions": [
+        {
+          "type": "neoorigins:power_active",
+          "power": "t_origins:snow_sylph/t_snow_sylph_slow_fall_toggle"
+        },
+        {
+          "comment": "cancel the slow fall while using an elytra, since that gets awkward",
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:fall_flying"
+          }
+        },
+        {
+          "type": "neoorigins:not",
+          "condition": {
+            "type": "neoorigins:submerged_in",
+            "at": "feet"
+          }
+        }
+      ]
+    }
+  },
+  "less_fall": {
+    "type": "neoorigins:modify_damage",
+    "damage_type": "fall",
+    "direction": "in",
+    "multiplier": 0.25
+  }
+}

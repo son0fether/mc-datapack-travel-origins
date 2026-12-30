@@ -1,0 +1,8 @@
+{
+  "type": "neoorigins:attribute_modifier",
+  "name": "Brittle Body",
+  "description": "Snow Sylphs have only 7 hearts.",
+  "attribute": "minecraft:max_health",
+  "amount": -6.0,
+  "operation": "add_value"
+}

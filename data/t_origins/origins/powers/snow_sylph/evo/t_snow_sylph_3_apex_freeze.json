@@ -1,0 +1,40 @@
+{
+  "type": "neoorigins:action_on_event",
+  "name": "Apex Freezing Touch",
+  "description": "Apex Snow Sylphs have a 33% chance to inflict Slowness III on nearby enemies they hit, for slightly longer.",
+  "event": "attack",
+  "entity_action": {
+    "type": "neoorigins:if_else",
+    "condition": {
+      "type": "neoorigins:distance",
+      "comparison": "<=",
+      "compare_to": 4
+    },
+    "if_action": {
+      "type": "neoorigins:chance",
+      "chance": 0.33,
+      "action": {
+        "type": "neoorigins:target_action",
+        "action": {
+          "type": "neoorigins:and",
+          "actions": [
+            {
+              "type": "neoorigins:apply_effect",
+              "effect": "minecraft:slowness",
+              "amplifier": 2,
+              "duration": 240
+            },
+            {
+              "type": "neoorigins:execute_command",
+              "command": "particle minecraft:falling_dust{block_state:{Name:light_blue_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 2 force"
+            },
+            {
+              "type": "neoorigins:execute_command",
+              "command": "particle minecraft:falling_dust{block_state:{Name:white_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 2 force"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

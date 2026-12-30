@@ -1,0 +1,15 @@
+{
+  "type": "origins:multiple",
+  "name": "Snowy Steps",
+  "description": "Snow Slyphs do not sink into powder snow. They do not take damage from powder snow or berry bushes.",
+  "stand": {
+    "comment": "This is an older 'origins' power, the exact example in the docs",
+    "comment_link": "https://github.com/CyberDay1/NeoOrigins/blob/v3.0.1/docs/COMPATIBILITY.md#entity-type-tags-and-powder-snow",
+    "type": "origins:modify_type_tag",
+    "tag": "powder_snow_walkable_mobs"
+  },
+  "damage": {
+    "type": "neoorigins:invulnerability",
+    "damage_types": [ "freeze", "sweet_berry_bush" ]
+  }
+}

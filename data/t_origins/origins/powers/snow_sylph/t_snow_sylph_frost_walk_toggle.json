@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Frost Walk Toggle",
+  "description": "HIDDEN: When active, Snow Slyph walk on water, leaving frosted ice, using ice power.",
+  "default": true
+}

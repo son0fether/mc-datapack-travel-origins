@@ -1,0 +1,34 @@
+{
+  "type": "origins:entity_glow",
+  "name": "Snow Sight",
+  "description": "Snow Slyphs can see entities within 16 blocks which are in contact with powder snow or berry bushes.",
+  "bientity_condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+      {
+        "type": "neoorigins:distance",
+        "comparison": "<=",
+        "compare_to": 16
+      },
+      {
+        "type": "neoorigins:target_condition",
+        "condition": {
+          "type": "neoorigins:in_block_anywhere",
+          "block_condition": {
+            "type": "neoorigins:or",
+            "conditions": [
+              {
+                "type": "neoorigins:block",
+                "block": "minecraft:powder_snow"
+              },
+              {
+                "type": "neoorigins:block",
+                "block": "minecraft:sweet_berry_bush"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "type": "neoorigins:multiple",
+  "name": "Melting",
+  "description": "Snow Sylphs take 50% extra damage from fire.",
+  "in_fire": {
+    "type": "neoorigins:modify_damage",
+    "direction": "in",
+    "multiplier": 1.5,
+    "damage_type": "in_fire"
+  },
+  "on_fire": {
+    "type": "neoorigins:modify_damage",
+    "direction": "in",
+    "multiplier": 1.5,
+    "damage_type": "on_fire"
+  }
+}

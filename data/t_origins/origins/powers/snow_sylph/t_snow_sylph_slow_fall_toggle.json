@@ -1,0 +1,7 @@
+{
+  "type": "neoorigins:toggle",
+  "hidden": true,
+  "name": "HIDDEN: Snowfall Toggle",
+  "description": "HIDDEN: When active, Snow Slyph falls slowly.",
+  "default": true
+}

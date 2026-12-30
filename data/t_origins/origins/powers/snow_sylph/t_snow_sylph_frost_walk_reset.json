@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:action_on_event",
+  "hidden": true,
+  "name": "HIDDEN: Frostwalk Reset",
+  "description": "HIDDEN: When waking, Snow Slyph frost walk turns back on, so the player doesn't forget they have it.",
+  "event": "wake_up",
+  "entity_action": {
+    "type": "neoorigins:toggle",
+    "power": "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle",
+    "value": true
+  }
+}

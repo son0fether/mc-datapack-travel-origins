@@ -225,3 +225,9 @@ Ongoing list of issues fixed, listed by origin they benefited, in the order I cr
     * Bug: powers disabled by 'required_mods' still show as unparsed powers in the origin view
   * https://github.com/CyberDay1/NeoOrigins/issues/186
     * Bug: 'add_velocity' gives less velocity when using a Minecraft keybind
+
+* Snow Sylph
+  * https://github.com/CyberDay1/NeoOrigins/issues/191
+    * Bug: 'offset' action and condition appear not to work
+  * https://github.com/CyberDay1/NeoOrigins/issues/192
+    * Bug: (minor) 'climbing' conditon doesn't count in powder snow with leather boots or entity tag

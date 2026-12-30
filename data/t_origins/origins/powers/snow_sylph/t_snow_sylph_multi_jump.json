@@ -1,0 +1,352 @@
+{
+  "type": "neoorigins:active_ability",
+  "name": "Sky Dancer",
+  "description": "Snow Sylphs can jump repeatedly, using up a resource bar. Air jumps cost less in cold and high places. [Biome temperature cutoffs are >= 0.15 and >= 1.1, high is >= y=128.]",
+  "cooldown_ticks": 5,
+  "key": "key.jump",
+  "comment_biome_temperatures": "See temperature by biome on the wiki: https://minecraft.wiki/w/Biome#List_of_biome_climates",
+  "condition": {
+    "type": "neoorigins:and",
+    "conditions": [
+
+      {
+        "type": "neoorigins:or",
+        "conditions": [
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": ">=",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 0.15
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 10
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": ">=",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": ">=",
+                  "compare_to": 0.15
+                }
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 1.1
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 20
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": ">=",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": ">=",
+                  "compare_to": 1.1
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 30
+              }
+            ]
+          },
+
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": "<",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 0.15
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 20
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": "<",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": ">=",
+                  "compare_to": 0.15
+                }
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 1.1
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 30
+              }
+            ]
+          },
+          {
+            "type": "neoorigins:and",
+            "conditions": [
+              {
+                "type": "neoorigins:height",
+                "comparison": "<",
+                "compare_to": 128
+              },
+              {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": ">=",
+                  "compare_to": 1.1
+                }
+              },
+              {
+                "type": "neoorigins:resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "comparison": ">=",
+                "compare_to": 50
+              }
+            ]
+          }
+        ]
+      },
+
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:on_ground"
+        }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:climbing"
+        }
+      },
+      {
+        "comment": "being in powder snow does not count as 'climbing'",
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:block",
+          "block": "minecraft:powder_snow"
+        }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:submerged_in",
+          "at": "feet"
+        }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:fall_flying"
+        }
+      },
+      {
+        "type": "neoorigins:not",
+        "condition": {
+          "type": "neoorigins:creative_flying"
+        }
+      }
+    ]
+  },
+  "entity_action": {
+    "type": "neoorigins:and",
+    "actions": [
+      {
+        "type": "neoorigins:if_else",
+        "condition": {
+          "comment": "using '128' as a cutoff for 'high' also excludes all the nether from being 'high', which is useful",
+          "type": "neoorigins:height",
+          "comparison": ">=",
+          "compare_to": 128
+        },
+        "if_action": {
+          "type": "neoorigins:if_else_list",
+          "actions": [
+            {
+              "condition": {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 0.15
+                }
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -10
+              }
+            },
+            {
+              "condition": {
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 1.1
+                }
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -20
+              }
+            },
+            {
+              "condition": {
+                "type": "neoorigins:always_active"
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -30
+              }
+            }
+          ]
+        },
+        "else_action": {
+          "comment": "this is easier to write than the conditions since it can stop early at the first match",
+          "type": "neoorigins:if_else_list",
+          "actions": [
+            {
+              "condition": {
+                "comment": "A 'snowy' biome is usually a temperature of -0.2 or lower (down to -1), but Snowy Beach is 0.05. Windswept biomes (not snowy) are 0.2, so this isn't all 'cold' biomes.",
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 0.15
+                }
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -20
+              }
+            },
+            {
+              "condition": {
+                "comment": "This includes Windswept biomes (not snowy) at 0.2 up to The End at 0.5, Forest at 0.7, Plains at 0.8, and Stony Peaks at 1.0, so this is the 'temperate' biomes.",
+                "type": "neoorigins:biome",
+                "condition": {
+                  "type": "neoorigins:temperature",
+                  "comparison": "<",
+                  "compare_to": 1.1
+                }
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -30
+              }
+            },
+            {
+              "condition": {
+                "comment": "The 'hot' biomes start at 1.2 in Bedrock edition, so they might start there in Java edition someday, and this is chosen with that in mind, but all are currently at 2.0.",
+                "type": "neoorigins:always_active"
+              },
+              "action": {
+                "type": "neoorigins:change_resource",
+                "resource": "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+                "operation": "add",
+                "change": -50
+              }
+            }
+          ]
+        }
+      },
+
+
+      {
+        "type": "neoorigins:add_velocity",
+        "space": "local_horizontal_normalized",
+        "comment_space": "space: local means +z is forward, _horizontal ignores looking up vs down, _normalized ignores base vector",
+        "set": false,
+        "comment_z_y": "should launch up 1.5 blocks, slightly more powerful than a vanilla jump",
+        "y": 0.5
+      },
+      {
+        "type": "neoorigins:execute_command",
+        "command": "particle minecraft:falling_dust{block_state:{Name:light_blue_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 2 force"
+      },
+      {
+        "type": "neoorigins:execute_command",
+        "command": "particle minecraft:falling_dust{block_state:{Name:white_wool}} ~0 ~0.3 ~0 -0.25 -0.75 -0.25 0.1 2 force"
+      }
+    ]
+  }
+}

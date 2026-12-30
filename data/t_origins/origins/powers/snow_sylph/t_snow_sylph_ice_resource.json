@@ -1,0 +1,13 @@
+{
+  "type": "neoorigins:resource",
+  "name": "Ice Power",
+  "description": "Snow Sylphs jump and walk on water by drawing from a pool of energy that replenishes over time.",
+  "min": 0,
+  "max": 100,
+  "regen_rate": 10,
+  "hud_render": {
+    "label": "Ice",
+    "color": "#BBDDFF",
+    "always_render": true
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "neoorigins:action_on_event",
+  "hidden": true,
+  "name": "HIDDEN: Snowfall Reset",
+  "description": "HIDDEN: When waking, Snow Slyph slow fall turns back on, so the player doesn't forget they have it.",
+  "event": "wake_up",
+  "entity_action": {
+    "type": "neoorigins:toggle",
+    "power": "t_origins:snow_sylph/t_snow_sylph_slow_fall_toggle",
+    "value": true
+  }
+}

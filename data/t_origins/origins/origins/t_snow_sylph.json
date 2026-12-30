@@ -1,0 +1,78 @@
+{
+  "name": "Snow Sylph",
+  "description": {
+    "text": "Transparent humanoids who flit around high and cold places with multi-jump. Their attacks may freeze enemies. They can walk on water with a frost walking effect and can walk on powder snow. They are immune to powder snow and sweet berry bushes and see highlights around others damaged by them. Slightly fragile and vulnerable to fire."
+  },
+  "icon": "minecraft:ice",
+  "impact": "medium",
+  "order": 0,
+  "powers": [
+    "t_origins:snow_sylph/t_snow_sylph_multi_jump",
+
+    "t_origins:snow_sylph/t_snow_sylph_slow_fall_ability",
+    "t_origins:snow_sylph/t_snow_sylph_slow_fall_toggle",
+    "t_origins:snow_sylph/t_snow_sylph_slow_fall_power",
+    "t_origins:snow_sylph/t_snow_sylph_slow_fall_reset",
+
+    "t_origins:snow_sylph/t_snow_sylph_freeze_on_hit",
+
+    "t_origins:snow_sylph/t_snow_sylph_frost_walk_ability",
+    "t_origins:snow_sylph/t_snow_sylph_frost_walk_toggle",
+    "t_origins:snow_sylph/t_snow_sylph_frost_walk_power",
+    "t_origins:snow_sylph/t_snow_sylph_frost_walk_reset",
+
+    "t_origins:snow_sylph/t_snow_sylph_ice_resource",
+
+    "t_origins:snow_sylph/t_snow_sylph_blocks_defenses",
+    "t_origins:snow_sylph/t_snow_sylph_blocks_vision",
+
+    "t_origins:snow_sylph/t_snow_sylph_transparent",
+    "t_origins:snow_sylph/t_snow_sylph_vulnerable",
+    "t_origins:snow_sylph/t_snow_sylph_base_health"
+  ],
+  "comments": [
+    "An origin that exists comfortably in the high peaks. They have specific abilities that counter some difficulties there, such as being able to find villagers who have pathed into powder snow and berry bushes. The vulnerability to fire and low hp make the nether particularly dangerous without adding a nether-specific effect.",
+    "Negatives:",
+    "1. 7 hp - 2 pt",
+    "2. +50% fire damage - 1 pt given the lower hp",
+    "Positives:",
+    "1. Multi-jump with a resource usage that costs less in cold and/or high places, toggleable slow fall, no fall damage - 1.5 pt",
+    "2. 20% Chance to freeze enemies on hit in close range - 1 pt",
+    "3. Walk on water using a resource bar and a frostwalker effect - 0.5 pt",
+    "4. Walk on powder snow, immune to powder snow+berry, highlight entities in contact with powder snow+berry bushes - 1 pt together",
+    "",
+    "An origin is supposed to be a little more powerful than human, so this seems right.",
+    "For even balance with human, remove the chance to freeze enemies."
+  ],
+  "upgrades": [],
+  "tier_powers": [
+    {
+      "tier": 1,
+      "add": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ],
+      "remove": []
+    },
+    {
+      "tier": 2,
+      "add": [
+        "t_origins:snow_sylph/evo/t_snow_sylph_2_ascended_speed",
+        "t_origins:all_evo/t_all_2_ascended_hp"
+      ],
+      "remove": [
+        "t_origins:all_evo/t_all_1_evolved_hp"
+      ]
+    },
+    {
+      "tier": 3,
+      "add": [
+        "t_origins:snow_sylph/evo/t_snow_sylph_3_apex_freeze",
+	       "t_origins:all_evo/t_all_3_apex_hp"
+   ],
+      "remove": [
+        "t_origins:all_evo/t_all_2_ascended_hp",
+        "t_origins:snow_sylph/t_snow_sylph_freeze_on_hit",
+      ]
+    }
+  ]
+}
